@@ -1,0 +1,91 @@
+{
+  "number": 68,
+  "deletion_slots": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "observations": [
+    [
+      88,
+      706
+    ],
+    [
+      486,
+      707
+    ],
+    []
+  ],
+  "compensation_bits": [
+    [
+      3,
+      "OR",
+      [
+        88,
+        706
+      ]
+    ],
+    [
+      4,
+      "OR",
+      [
+        486,
+        707
+      ]
+    ],
+    [
+      4,
+      "ONE",
+      []
+    ]
+  ],
+  "proxy_score": 0.2979776300043169,
+  "proxy": {
+    "projected_rmse": 0.2968776300043169,
+    "residual_bias": -0.02227438170077973,
+    "residual_variance": 0.08764017911682806,
+    "rounding_boundary_crossings": 0,
+    "removed_slot_count": 4,
+    "compensation_complexity": 3
+  },
+  "gate_cost": 1064,
+  "partial_product_count": 99,
+  "screen_rmse": 0.31175920453482164,
+  "source": "/home/guoliang/multiplier/experiments/2/candidate_g0002_0003/trial_068/candidate.py",
+  "validation_rmse": 0.3108913518282195,
+  "full_eval": {
+    "avg_abs_error": 0.2636859365838778,
+    "bias": 0.14662945990906356,
+    "error_cases": 1038524,
+    "error_rate": 0.9884830348440545,
+    "evm_db": -57.78165943413498,
+    "mae": 0.2636859365838778,
+    "max_abs_error": 0.734375,
+    "mse": 0.04538791331863775,
+    "rmse": 0.31157082204630154,
+    "runtime_seconds": 25.7945648659952,
+    "total_cases": 1050624
+  },
+  "full_gate_cost": {
+    "counts": {
+      "AND": 582,
+      "NOT": 274,
+      "OR": 482
+    },
+    "gate_cost": 1064,
+    "partial_product_count": 99
+  }
+}

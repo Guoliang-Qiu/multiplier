@@ -1,0 +1,37 @@
+{
+  "id": 59,
+  "deletions": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "compensation": null,
+  "proxy_mse": 0.18413748009300232,
+  "proxy_parent_mse": 0.10499677062034607,
+  "seed": 10003,
+  "cost": {
+    "gate_cost": 915.4,
+    "counts": {
+      "AND": 429,
+      "NOT": 226,
+      "OR": 376,
+      "MUX_XOR": 23
+    },
+    "partial_product_count": 86
+  },
+  "screen_mse": 0.31515607237815857,
+  "screen_bias": 0.4022636413574219
+}

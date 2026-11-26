@@ -1,0 +1,524 @@
+[
+  {
+    "column": 4,
+    "position": 0,
+    "node": 0,
+    "kind": "ZERO",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 4,
+    "position": 1,
+    "node": 390,
+    "kind": "MUX_XOR",
+    "mean_weighted": 5.9296875,
+    "variance_weighted": 59.71380615234375,
+    "score": 3.106696549819029
+  },
+  {
+    "column": 4,
+    "position": 2,
+    "node": 679,
+    "kind": "OR",
+    "mean_weighted": 9.60546875,
+    "variance_weighted": 61.42247009277344,
+    "score": 1.1362712315270957
+  },
+  {
+    "column": 5,
+    "position": 0,
+    "node": 88,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 5,
+    "position": 1,
+    "node": 151,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 5,
+    "position": 2,
+    "node": 211,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 5,
+    "position": 3,
+    "node": 391,
+    "kind": "MUX_XOR",
+    "mean_weighted": 11.9609375,
+    "variance_weighted": 239.68597412109375,
+    "score": 3.2143963470756964
+  },
+  {
+    "column": 5,
+    "position": 4,
+    "node": 454,
+    "kind": "MUX_XOR",
+    "mean_weighted": 11.7109375,
+    "variance_weighted": 237.60394287109375,
+    "score": 3.211916753832619
+  },
+  {
+    "column": 5,
+    "position": 5,
+    "node": 514,
+    "kind": "OR",
+    "mean_weighted": 11.625,
+    "variance_weighted": 236.859375,
+    "score": 1.2110565340075072
+  },
+  {
+    "column": 5,
+    "position": 6,
+    "node": 87,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 5,
+    "position": 7,
+    "node": 678,
+    "kind": "OR",
+    "mean_weighted": 12.7890625,
+    "variance_weighted": 245.68988037109375,
+    "score": 1.2223715646166915
+  },
+  {
+    "column": 6,
+    "position": 0,
+    "node": 89,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 6,
+    "position": 1,
+    "node": 152,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 6,
+    "position": 2,
+    "node": 206,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 6,
+    "position": 3,
+    "node": 278,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 6,
+    "position": 4,
+    "node": 392,
+    "kind": "MUX_XOR",
+    "mean_weighted": 24.296875,
+    "variance_weighted": 964.661865234375,
+    "score": 3.4324678217621525
+  },
+  {
+    "column": 6,
+    "position": 5,
+    "node": 455,
+    "kind": "MUX_XOR",
+    "mean_weighted": 23.546875,
+    "variance_weighted": 952.544677734375,
+    "score": 3.4250796682212963
+  },
+  {
+    "column": 6,
+    "position": 6,
+    "node": 509,
+    "kind": "OR",
+    "mean_weighted": 26.625,
+    "variance_weighted": 995.109375,
+    "score": 1.4544558926080926
+  },
+  {
+    "column": 6,
+    "position": 7,
+    "node": 581,
+    "kind": "OR",
+    "mean_weighted": 21.734375,
+    "variance_weighted": 918.616943359375,
+    "score": 1.4065864780283721
+  },
+  {
+    "column": 7,
+    "position": 0,
+    "node": 90,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 7,
+    "position": 1,
+    "node": 153,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 7,
+    "position": 2,
+    "node": 216,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 7,
+    "position": 3,
+    "node": 276,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 7,
+    "position": 4,
+    "node": 393,
+    "kind": "MUX_XOR",
+    "mean_weighted": 46.875,
+    "variance_weighted": 3802.734375,
+    "score": 3.847979021494126
+  },
+  {
+    "column": 7,
+    "position": 5,
+    "node": 456,
+    "kind": "MUX_XOR",
+    "mean_weighted": 49.1875,
+    "variance_weighted": 3876.58984375,
+    "score": 3.87070130166166
+  },
+  {
+    "column": 7,
+    "position": 6,
+    "node": 519,
+    "kind": "MUX_XOR",
+    "mean_weighted": 48.9375,
+    "variance_weighted": 3869.12109375,
+    "score": 3.868279371523589
+  },
+  {
+    "column": 7,
+    "position": 7,
+    "node": 579,
+    "kind": "OR",
+    "mean_weighted": 47.15625,
+    "variance_weighted": 3812.2880859375,
+    "score": 1.8507810868935723
+  },
+  {
+    "column": 8,
+    "position": 0,
+    "node": 91,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 8,
+    "position": 1,
+    "node": 154,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 8,
+    "position": 2,
+    "node": 217,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 8,
+    "position": 3,
+    "node": 271,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 8,
+    "position": 4,
+    "node": 314,
+    "kind": "OR",
+    "mean_weighted": 128.625,
+    "variance_weighted": 16383.609375,
+    "score": 3.0048708914999898
+  },
+  {
+    "column": 8,
+    "position": 5,
+    "node": 394,
+    "kind": "MUX_XOR",
+    "mean_weighted": 99.5,
+    "variance_weighted": 15571.75,
+    "score": 4.7522407672976925
+  },
+  {
+    "column": 8,
+    "position": 6,
+    "node": 457,
+    "kind": "MUX_XOR",
+    "mean_weighted": 93.3125,
+    "variance_weighted": 15180.77734375,
+    "score": 4.691584353367144
+  },
+  {
+    "column": 8,
+    "position": 7,
+    "node": 520,
+    "kind": "MUX_XOR",
+    "mean_weighted": 96.25,
+    "variance_weighted": 15375.9375,
+    "score": 4.720701156121991
+  },
+  {
+    "column": 8,
+    "position": 8,
+    "node": 574,
+    "kind": "OR",
+    "mean_weighted": 107.125,
+    "variance_weighted": 15948.234375,
+    "score": 2.8235259299482616
+  },
+  {
+    "column": 8,
+    "position": 9,
+    "node": 617,
+    "kind": "OR",
+    "mean_weighted": 88.75,
+    "variance_weighted": 14843.4375,
+    "score": 2.645184740862672
+  },
+  {
+    "column": 9,
+    "position": 0,
+    "node": 95,
+    "kind": "NOT",
+    "mean_weighted": 512.0,
+    "variance_weighted": 0.0,
+    "score": 5.0
+  },
+  {
+    "column": 9,
+    "position": 1,
+    "node": 155,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 9,
+    "position": 2,
+    "node": 218,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 9,
+    "position": 3,
+    "node": 282,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 9,
+    "position": 4,
+    "node": 311,
+    "kind": "OR",
+    "mean_weighted": 259.625,
+    "variance_weighted": 65522.859375,
+    "score": 5.0281197924229
+  },
+  {
+    "column": 9,
+    "position": 5,
+    "node": 398,
+    "kind": "NOT",
+    "mean_weighted": 317.875,
+    "variance_weighted": 61707.484375,
+    "score": 5.424100874923769
+  },
+  {
+    "column": 9,
+    "position": 6,
+    "node": 458,
+    "kind": "MUX_XOR",
+    "mean_weighted": 189.125,
+    "variance_weighted": 61063.734375,
+    "score": 6.408091980393374
+  },
+  {
+    "column": 9,
+    "position": 7,
+    "node": 521,
+    "kind": "MUX_XOR",
+    "mean_weighted": 187.875,
+    "variance_weighted": 60894.984375,
+    "score": 6.395656962552651
+  },
+  {
+    "column": 9,
+    "position": 8,
+    "node": 585,
+    "kind": "OR",
+    "mean_weighted": 193.25,
+    "variance_weighted": 61598.4375,
+    "score": 4.4487525402648656
+  },
+  {
+    "column": 9,
+    "position": 9,
+    "node": 614,
+    "kind": "OR",
+    "mean_weighted": 129.75,
+    "variance_weighted": 49596.9375,
+    "score": 3.753544522590617
+  },
+  {
+    "column": 10,
+    "position": 0,
+    "node": 156,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 10,
+    "position": 1,
+    "node": 219,
+    "kind": "MUX_XOR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 3.0
+  },
+  {
+    "column": 10,
+    "position": 2,
+    "node": 285,
+    "kind": "OR",
+    "mean_weighted": 0.0,
+    "variance_weighted": 0.0,
+    "score": 1.0
+  },
+  {
+    "column": 10,
+    "position": 3,
+    "node": 648,
+    "kind": "AND",
+    "mean_weighted": 507.0,
+    "variance_weighted": 262119.0,
+    "score": 8.960746760589029
+  },
+  {
+    "column": 10,
+    "position": 4,
+    "node": 315,
+    "kind": "AND",
+    "mean_weighted": 248.25,
+    "variance_weighted": 192579.9375,
+    "score": 6.367885212110336
+  },
+  {
+    "column": 10,
+    "position": 5,
+    "node": 459,
+    "kind": "MUX_XOR",
+    "mean_weighted": 391.75,
+    "variance_weighted": 247683.9375,
+    "score": 9.948660534080421
+  },
+  {
+    "column": 10,
+    "position": 6,
+    "node": 522,
+    "kind": "MUX_XOR",
+    "mean_weighted": 376.75,
+    "variance_weighted": 243851.4375,
+    "score": 9.801274691540737
+  },
+  {
+    "column": 10,
+    "position": 7,
+    "node": 588,
+    "kind": "OR",
+    "mean_weighted": 396.25,
+    "variance_weighted": 248745.9375,
+    "score": 7.992143444299813
+  },
+  {
+    "column": 10,
+    "position": 8,
+    "node": 663,
+    "kind": "AND",
+    "mean_weighted": 251.25,
+    "variance_weighted": 194153.4375,
+    "score": 6.405300448697218
+  },
+  {
+    "column": 10,
+    "position": 9,
+    "node": 618,
+    "kind": "AND",
+    "mean_weighted": 65.0,
+    "variance_weighted": 62335.0,
+    "score": 3.4583576711877244
+  },
+  {
+    "column": 10,
+    "position": 10,
+    "node": 1,
+    "kind": "ONE",
+    "mean_weighted": 1024.0,
+    "variance_weighted": 0.0,
+    "score": 9.0
+  }
+]

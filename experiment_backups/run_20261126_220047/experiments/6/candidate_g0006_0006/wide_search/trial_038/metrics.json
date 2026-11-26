@@ -1,0 +1,138 @@
+{
+  "broad": {
+    "avg_abs_error": 0.7105662027994791,
+    "bias": 0.5050303141276041,
+    "error_cases": 1530,
+    "error_rate": 0.99609375,
+    "evm_db": -48.97118537121528,
+    "mae": 0.7105662027994791,
+    "max_abs_error": 2.796875,
+    "mse": 0.8913787603378296,
+    "rmse": 0.8806441016524948,
+    "total_cases": 1536
+  },
+  "compensation": [
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "c0"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b1"
+      ]
+    },
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "d0"
+      ]
+    },
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "d1"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "slot",
+        9,
+        0
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b0"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b5"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "a0"
+      ]
+    }
+  ],
+  "deleted": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      4
+    ]
+  ],
+  "gate_cost": 954.6,
+  "gate_counts": {
+    "AND": 450,
+    "MUX_XOR": 22,
+    "NOT": 248,
+    "OR": 399
+  },
+  "name": "trial_038",
+  "partial_product_count": 97,
+  "proxy_score": 1.3406234383583069,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0006/wide_search/trial_038/candidate.py",
+  "validation": {
+    "avg_abs_error": 0.7055587768554688,
+    "bias": 0.5152002970377604,
+    "error_cases": 3055,
+    "error_rate": 0.9944661458333334,
+    "evm_db": -48.8444482405134,
+    "mae": 0.7055587768554688,
+    "max_abs_error": 3.1328125,
+    "mse": 0.915860911210378,
+    "rmse": 0.8874514629183383,
+    "total_cases": 3072
+  }
+}

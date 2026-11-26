@@ -1,0 +1,85 @@
+{
+  "trial": 12,
+  "deletions": [
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "observations": [
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "one",
+      []
+    ],
+    [
+      6,
+      "signal",
+      [
+        [
+          5,
+          3
+        ]
+      ]
+    ],
+    [
+      4,
+      "signal",
+      [
+        [
+          5,
+          4
+        ]
+      ]
+    ],
+    [
+      4,
+      "signal",
+      [
+        [
+          5,
+          2
+        ]
+      ]
+    ]
+  ],
+  "proxy_evm_db": -55.18176852758401,
+  "gate_cost": 936.8,
+  "partial_product_count": 89,
+  "screen_evm_db": -52.19925600834149,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0007/trial_012/candidate.py"
+}

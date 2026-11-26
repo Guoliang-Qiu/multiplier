@@ -1,0 +1,5744 @@
+{
+  "seed": 260006,
+  "budget_seconds": 1800,
+  "start_monotonic": 55317.721813818,
+  "baseline": {
+    "gate_cost": 965.2,
+    "evm_db": -57.65277192275167,
+    "partial_product_count": 91,
+    "subset_mse": 0.10062795122232121
+  },
+  "original_column_lengths": [
+    0,
+    0,
+    0,
+    0,
+    3,
+    8,
+    8,
+    8,
+    10,
+    10,
+    11,
+    9,
+    6,
+    7,
+    4,
+    5,
+    2,
+    0,
+    0
+  ],
+  "trials": [
+    {
+      "index": 0,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 4
+        },
+        {
+          "node": 237,
+          "original_slot": [
+            9,
+            2
+          ],
+          "invert": true,
+          "column": 4
+        }
+      ],
+      "proxy": 0.10058478974571303,
+      "proxy_mse": 0.10058226408781828,
+      "proxy_bias": -15.256578947368421,
+      "proxy_variance": 766.96608732174,
+      "cost": 972.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 1,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 230,
+          "original_slot": [
+            5,
+            7
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 230,
+          "original_slot": [
+            5,
+            7
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10062629052544012,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -3.3930311890838207,
+      "proxy_variance": 952.645477751464,
+      "cost": 961.2,
+      "partial_product_count": 91,
+      "screen_mse": 0.17815140395136606,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 2,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10062766362485533,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -17.124025341130604,
+      "proxy_variance": 755.4327171299622,
+      "cost": 959.2,
+      "partial_product_count": 91,
+      "screen_mse": 0.1181413527817754,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 3,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.1006282585566292,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -23.073343079922026,
+      "proxy_variance": 715.038236777033,
+      "cost": 959.2,
+      "partial_product_count": 91,
+      "screen_mse": 0.1181413527817754,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 4,
+      "deletions": [
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.10062993302056683,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -9.817982456140351,
+      "proxy_variance": 934.837483648815,
+      "cost": 971.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 5,
+      "deletions": [
+        [
+          5,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 337,
+          "original_slot": [
+            10,
+            4
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.10063021840068379,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -12.671783625730994,
+      "proxy_variance": 921.2760459414862,
+      "cost": 971.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 6,
+      "deletions": [
+        [
+          5,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10063046050594694,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -15.092836257309942,
+      "proxy_variance": 708.4268102792312,
+      "cost": 966.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 7,
+      "deletions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10063046284512824,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -15.116228070175438,
+      "proxy_variance": 878.7143175464246,
+      "cost": 967.4,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 8,
+      "deletions": [
+        [
+          5,
+          3
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10063046986267209,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -15.18640350877193,
+      "proxy_variance": 907.1687137709039,
+      "cost": 969.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 9,
+      "deletions": [
+        [
+          5,
+          4
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10063047376130757,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -15.225389863547758,
+      "proxy_variance": 931.1058758226653,
+      "cost": 967.4,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 10,
+      "deletions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.10063049403421205,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -15.428118908382066,
+      "proxy_variance": 883.7375231671473,
+      "cost": 969.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 11,
+      "deletions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 4
+        },
+        {
+          "node": 554,
+          "original_slot": [
+            5,
+            5
+          ],
+          "invert": true,
+          "column": 4
+        }
+      ],
+      "proxy": 0.10063070144161945,
+      "proxy_mse": 0.10062795122232121,
+      "proxy_bias": -17.50219298245614,
+      "proxy_variance": 762.8528217015491,
+      "cost": 970.2,
+      "partial_product_count": 92,
+      "status": "not_reduced"
+    },
+    {
+      "index": 12,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.11980811562290603,
+      "proxy_mse": 0.11981274045234071,
+      "proxy_bias": -3.7517056530214425,
+      "proxy_variance": 1007.4863518665762,
+      "cost": 948.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.18840816564727247,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 13,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.12424344876130758,
+      "proxy_mse": 0.12424819976033291,
+      "proxy_bias": 2.490009746588694,
+      "proxy_variance": 806.8858651071175,
+      "cost": 956.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.22345019781101516,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 14,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 97,
+          "original_slot": [
+            6,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.1410839577769021,
+      "proxy_mse": 0.14109152334707756,
+      "proxy_bias": -4.344298245614035,
+      "proxy_variance": 1155.1175698291781,
+      "cost": 939.2,
+      "partial_product_count": 89,
+      "screen_mse": 0.1923106083860639,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 15,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.15325177965799375,
+      "proxy_mse": 0.1532633374308982,
+      "proxy_bias": -4.422270955165692,
+      "proxy_variance": 1369.7400595601114,
+      "cost": 923.2,
+      "partial_product_count": 88,
+      "screen_mse": 0.3209160847505863,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 16,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        }
+      ],
+      "proxy": 0.155495543205752,
+      "proxy_mse": 0.1555020070215415,
+      "proxy_bias": -15.361842105263158,
+      "proxy_variance": 1330.0432905637633,
+      "cost": 938.2,
+      "partial_product_count": 89,
+      "screen_mse": 0.1757071422554596,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 17,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 431,
+          "original_slot": [
+            9,
+            5
+          ],
+          "invert": true,
+          "column": 4
+        }
+      ],
+      "proxy": 0.15690591523304245,
+      "proxy_mse": 0.15691069366871496,
+      "proxy_bias": -2.215643274853801,
+      "proxy_variance": 1259.8650476856128,
+      "cost": 951.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.2015127587271945,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 18,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.15908166981393912,
+      "proxy_mse": 0.159088447080021,
+      "proxy_bias": -12.227339181286549,
+      "proxy_variance": 1355.5547983781332,
+      "cost": 937.2,
+      "partial_product_count": 89,
+      "screen_mse": 0.2615380389416195,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 19,
+      "deletions": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.17109233852738945,
+      "proxy_mse": 0.17109654893187287,
+      "proxy_bias": -7.8959551656920075,
+      "proxy_variance": 1355.6521863683602,
+      "cost": 943.4,
+      "partial_product_count": 90,
+      "screen_mse": 0.18106015151471888,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 20,
+      "deletions": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.17205137381004051,
+      "proxy_mse": 0.17205597875643427,
+      "proxy_bias": -3.9505360623781676,
+      "proxy_variance": 1245.4324948393428,
+      "cost": 948.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.18978258694356878,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 21,
+      "deletions": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        }
+      ],
+      "proxy": 0.17293210051569352,
+      "proxy_mse": 0.17293926335682414,
+      "proxy_bias": -8.371588693957115,
+      "proxy_variance": 1390.6438419204958,
+      "cost": 938.4,
+      "partial_product_count": 89,
+      "screen_mse": 0.2839551929377208,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 22,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        }
+      ],
+      "proxy": 0.1803439357008787,
+      "proxy_mse": 0.18034819366871496,
+      "proxy_bias": -7.420321637426901,
+      "proxy_variance": 1409.533612372183,
+      "cost": 946.4,
+      "partial_product_count": 90,
+      "screen_mse": 0.19063160619308145,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 23,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.18411315860536215,
+      "proxy_mse": 0.18411738226520621,
+      "proxy_bias": -7.763401559454191,
+      "proxy_variance": 1529.7668769284187,
+      "cost": 946.4,
+      "partial_product_count": 90,
+      "screen_mse": 0.19558104576423155,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 24,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.1849279351160834,
+      "proxy_mse": 0.1849321361638417,
+      "proxy_bias": -7.989522417153996,
+      "proxy_variance": 1556.7389253079768,
+      "cost": 946.4,
+      "partial_product_count": 90,
+      "screen_mse": 0.19468253211900738,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 25,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 4
+        },
+        {
+          "node": 493,
+          "original_slot": [
+            7,
+            5
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.1921812617730035,
+      "proxy_mse": 0.192192583288598,
+      "proxy_bias": -6.784844054580897,
+      "proxy_variance": 1840.5099944688584,
+      "cost": 925.4,
+      "partial_product_count": 88,
+      "screen_mse": 0.2820401405498066,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 26,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.20864061221159996,
+      "proxy_mse": 0.20865137349327637,
+      "proxy_bias": -12.387183235867447,
+      "proxy_variance": 2084.3610540541436,
+      "cost": 911.6,
+      "partial_product_count": 88,
+      "screen_mse": 0.21875203747963115,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 27,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.20926839393674618,
+      "proxy_mse": 0.2092795715926916,
+      "proxy_bias": -8.223440545808966,
+      "proxy_variance": 2006.856750735744,
+      "cost": 921.4,
+      "partial_product_count": 88,
+      "screen_mse": 0.3227892572652062,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 28,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.2203213231277793,
+      "proxy_mse": 0.2203320508811906,
+      "proxy_bias": -12.72246588693957,
+      "proxy_variance": 2317.8759475256393,
+      "cost": 917.6,
+      "partial_product_count": 88,
+      "screen_mse": 0.23581998947768185,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 29,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 0.22790319188996255,
+      "proxy_mse": 0.227916115208676,
+      "proxy_bias": 10.766812865497077,
+      "proxy_variance": 2552.748499003967,
+      "cost": 914.2,
+      "partial_product_count": 87,
+      "screen_mse": 0.3276930097018534,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 30,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.24845209963850057,
+      "proxy_mse": 0.2484715184737832,
+      "proxy_bias": 5.811647173489279,
+      "proxy_variance": 2611.443324382336,
+      "cost": 888.6,
+      "partial_product_count": 86,
+      "screen_mse": 0.3147064417193972,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 31,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.2535355829718339,
+      "proxy_mse": 0.25355040492602493,
+      "proxy_bias": 11.780458089668617,
+      "proxy_variance": 2501.5270937472687,
+      "cost": 908.6,
+      "partial_product_count": 87,
+      "screen_mse": 0.3476087930839197,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 32,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.2679456584591633,
+      "proxy_mse": 0.26796088860048883,
+      "proxy_bias": 7.6985867446393765,
+      "proxy_variance": 2808.694968762943,
+      "cost": 904.6,
+      "partial_product_count": 87,
+      "screen_mse": 0.2980268303646214,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 33,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 495,
+          "original_slot": [
+            9,
+            6
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.28277804052544014,
+      "proxy_mse": 0.28279397826910485,
+      "proxy_bias": 0.6225633528265108,
+      "proxy_variance": 3590.1097345598264,
+      "cost": 907.4,
+      "partial_product_count": 87,
+      "screen_mse": 0.35058987861023544,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 34,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.3005250095312881,
+      "proxy_mse": 0.30053581550107367,
+      "proxy_bias": 11.940302144249513,
+      "proxy_variance": 2911.146777296623,
+      "cost": 915.6,
+      "partial_product_count": 88,
+      "screen_mse": 0.3497522811443485,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 35,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.314322700174563,
+      "proxy_mse": 0.314348559165791,
+      "proxy_bias": 1.4100877192982457,
+      "proxy_variance": 3930.091818315892,
+      "cost": 863.6,
+      "partial_product_count": 84,
+      "screen_mse": 0.3804235774406448,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 36,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.33171675792310096,
+      "proxy_mse": 0.331728706582945,
+      "proxy_bias": 0.5134015594541911,
+      "proxy_variance": 3993.57097049567,
+      "cost": 919.8,
+      "partial_product_count": 88,
+      "screen_mse": 0.3710957874796312,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 37,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.34795941986267204,
+      "proxy_mse": 0.347974290159943,
+      "proxy_bias": 11.297027290448343,
+      "proxy_variance": 4596.005098375474,
+      "cost": 906.4,
+      "partial_product_count": 87,
+      "screen_mse": 0.46802865785000153,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 38,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 168,
+          "original_slot": [
+            7,
+            1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 0.37084064101276953,
+      "proxy_mse": 0.37085212276228224,
+      "proxy_bias": -5.182504873294347,
+      "proxy_variance": 4647.139937585259,
+      "cost": 916.8,
+      "partial_product_count": 88,
+      "screen_mse": 0.40223537690458244,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 39,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 20,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 0.39464426810828607,
+      "proxy_mse": 0.3946551198383056,
+      "proxy_bias": -11.482699805068226,
+      "proxy_variance": 5197.47533423152,
+      "cost": 920.6,
+      "partial_product_count": 88,
+      "screen_mse": 0.491785967791522,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 40,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 6,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": true,
+          "column": 4
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 0.4000649456911321,
+      "proxy_mse": 0.40008046706052786,
+      "proxy_bias": 4.78630604288499,
+      "proxy_variance": 5390.231869005753,
+      "cost": 897.8,
+      "partial_product_count": 87,
+      "screen_mse": 0.47606959352251615,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 41,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 0.4378138398431789,
+      "proxy_mse": 0.43782946194356875,
+      "proxy_bias": -3.7789961013645224,
+      "proxy_variance": 6000.84808710135,
+      "cost": 902.8,
+      "partial_product_count": 87,
+      "screen_mse": 0.5902912370410347,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 42,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 170,
+          "original_slot": [
+            9,
+            1
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.4450367063636468,
+      "proxy_mse": 0.44505564371744794,
+      "proxy_bias": 10.626461988304094,
+      "proxy_variance": 6194.807594110153,
+      "cost": 885.4,
+      "partial_product_count": 86,
+      "screen_mse": 0.5626505206667657,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 43,
+      "deletions": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 0.47474749710438746,
+      "proxy_mse": 0.47475608840555705,
+      "proxy_bias": -34.086988304093566,
+      "proxy_variance": 6881.307491514483,
+      "cost": 915.4,
+      "partial_product_count": 88,
+      "screen_mse": 0.47475608840555705,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 44,
+      "deletions": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 0.48177428842992354,
+      "proxy_mse": 0.4817842925965902,
+      "proxy_bias": -19.958333333333332,
+      "proxy_variance": 6771.288955896686,
+      "cost": 913.6,
+      "partial_product_count": 88,
+      "screen_mse": 0.4817842925965902,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 45,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 12,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 495,
+          "original_slot": [
+            9,
+            6
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.6460454789269995,
+      "proxy_mse": 0.646082842791522,
+      "proxy_bias": 6.36135477582846,
+      "proxy_variance": 9293.126001673352,
+      "cost": 815.0,
+      "partial_product_count": 80,
+      "screen_mse": 0.8140135201794362,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 46,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        }
+      ],
+      "proxy": 0.7662085057301186,
+      "proxy_mse": 0.7662323920117949,
+      "proxy_bias": 21.137183235867447,
+      "proxy_variance": 11376.668071598004,
+      "cost": 869.6,
+      "partial_product_count": 83,
+      "screen_mse": 1.1118784080936663,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 47,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 236,
+          "original_slot": [
+            8,
+            2
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.7929799822895727,
+      "proxy_mse": 0.7930012455692997,
+      "proxy_bias": 27.367202729044834,
+      "proxy_variance": 10519.981877555392,
+      "cost": 869.0,
+      "partial_product_count": 84,
+      "screen_mse": 0.9043103342632569,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 48,
+      "deletions": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.8610473095800211,
+      "proxy_mse": 0.8610598469338222,
+      "proxy_bias": 34.626461988304094,
+      "proxy_variance": 9210.062954733936,
+      "cost": 908.6,
+      "partial_product_count": 87,
+      "screen_mse": 0.9835165964464927,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 49,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": true,
+          "column": 4
+        }
+      ],
+      "proxy": 0.8831353367242706,
+      "proxy_mse": 0.8831457692047774,
+      "proxy_bias": 55.67519493177388,
+      "proxy_variance": 10001.647181979546,
+      "cost": 899.0,
+      "partial_product_count": 87,
+      "screen_mse": 1.1300047787077012,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 50,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 3,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.9415377085566292,
+      "proxy_mse": 0.9415567706667657,
+      "proxy_bias": 9.378898635477583,
+      "proxy_variance": 13788.677829586217,
+      "cost": 890.0,
+      "partial_product_count": 86,
+      "screen_mse": 1.0650300589221262,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 51,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 170,
+          "original_slot": [
+            9,
+            1
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.9422702996872334,
+      "proxy_mse": 0.9422953793412296,
+      "proxy_bias": 9.203460038986355,
+      "proxy_variance": 14693.840426624622,
+      "cost": 863.6,
+      "partial_product_count": 84,
+      "screen_mse": 1.0675123932301185,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 52,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 0.9636246453987345,
+      "proxy_mse": 0.9636388856765122,
+      "proxy_bias": 17.59722222222222,
+      "proxy_variance": 13444.624563434048,
+      "cost": 904.8,
+      "partial_product_count": 87,
+      "screen_mse": 1.2306002343607227,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 53,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        }
+      ],
+      "proxy": 1.1037679956911322,
+      "proxy_mse": 1.10378797802544,
+      "proxy_bias": -0.1766569200779727,
+      "proxy_variance": 16637.756560363778,
+      "cost": 888.0,
+      "partial_product_count": 86,
+      "screen_mse": 1.135281642742789,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 54,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 337,
+          "original_slot": [
+            10,
+            4
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 337,
+          "original_slot": [
+            10,
+            4
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 100,
+          "original_slot": [
+            7,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 1.175794608849027,
+      "proxy_mse": 1.1758442036589685,
+      "proxy_bias": -4.051900584795321,
+      "proxy_variance": 19118.609635763994,
+      "cost": 778.2,
+      "partial_product_count": 76,
+      "screen_mse": 1.1758442036589685,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 55,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": true,
+          "column": 5
+        },
+        {
+          "node": 2,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 1.2162069684494168,
+      "proxy_mse": 1.216231630559553,
+      "proxy_bias": 13.378898635477583,
+      "proxy_variance": 18553.303560580367,
+      "cost": 862.0,
+      "partial_product_count": 84,
+      "screen_mse": 1.3261168035615025,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 56,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 1.2378290565585788,
+      "proxy_mse": 1.2378568742242706,
+      "proxy_bias": 1.8233430799220274,
+      "proxy_variance": 19294.66591708892,
+      "cost": 862.8,
+      "partial_product_count": 83,
+      "screen_mse": 1.3214833666706642,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 57,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        }
+      ],
+      "proxy": 1.3151740952525357,
+      "proxy_mse": 1.315193771154095,
+      "proxy_bias": -3.24098440545809,
+      "proxy_variance": 20095.213612676172,
+      "cost": 888.0,
+      "partial_product_count": 86,
+      "screen_mse": 1.3318048518071166,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 58,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 721,
+          "original_slot": [
+            4,
+            2
+          ],
+          "invert": true,
+          "column": 5
+        }
+      ],
+      "proxy": 1.3446752117242706,
+      "proxy_mse": 1.3447000455205669,
+      "proxy_bias": -11.662037037037036,
+      "proxy_variance": 20844.490313199407,
+      "cost": 865.2,
+      "partial_product_count": 84,
+      "screen_mse": 1.4359410603841145,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 59,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 9
+        },
+        {
+          "node": 168,
+          "original_slot": [
+            7,
+            1
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 168,
+          "original_slot": [
+            7,
+            1
+          ],
+          "invert": true,
+          "column": 4
+        }
+      ],
+      "proxy": 2.40575274929737,
+      "proxy_mse": 2.4058142024406446,
+      "proxy_bias": 5.468567251461988,
+      "proxy_variance": 39471.45369034489,
+      "cost": 725.4,
+      "partial_product_count": 72,
+      "screen_mse": 2.4058142024406446,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 60,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 103,
+          "original_slot": [
+            8,
+            0
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 9,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 10,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 2.4221420574845047,
+      "proxy_mse": 2.4221549675478573,
+      "proxy_bias": 20.899366471734893,
+      "proxy_variance": 38810.283001547956,
+      "cost": 915.4,
+      "partial_product_count": 87,
+      "screen_mse": 2.6128302233958105,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 61,
+      "deletions": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 3.1143735368704695,
+      "proxy_mse": 3.1143797787077014,
+      "proxy_bias": 97.5816276803119,
+      "proxy_variance": 34807.785247253196,
+      "cost": 907.0,
+      "partial_product_count": 87,
+      "screen_mse": 3.2009454768071164,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 62,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 549,
+          "original_slot": [
+            6,
+            6
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 9
+        },
+        {
+          "node": 307,
+          "original_slot": [
+            10,
+            2
+          ],
+          "invert": false,
+          "column": 6
+        },
+        {
+          "node": 29,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 3.3793593548041927,
+      "proxy_mse": 3.379395616914329,
+      "proxy_bias": 17.378898635477583,
+      "proxy_variance": 54163.05989586302,
+      "cost": 821.0,
+      "partial_product_count": 80,
+      "screen_mse": 3.533764829877292,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 63,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 103,
+          "original_slot": [
+            8,
+            0
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 3.611009672591717,
+      "proxy_mse": 3.611017967060528,
+      "proxy_bias": 77.05531189083821,
+      "proxy_variance": 52320.38363650116,
+      "cost": 909.6,
+      "partial_product_count": 87,
+      "screen_mse": 4.300394946836357,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 64,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 431,
+          "original_slot": [
+            9,
+            5
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 9
+        },
+        {
+          "node": 224,
+          "original_slot": [
+            6,
+            2
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 4.059868457533237,
+      "proxy_mse": 4.059905485335381,
+      "proxy_bias": 9.721978557504872,
+      "proxy_variance": 65224.57304520812,
+      "cost": 822.4,
+      "partial_product_count": 80,
+      "screen_mse": 4.153693557947467,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 65,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 9
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 549,
+          "original_slot": [
+            6,
+            6
+          ],
+          "invert": false,
+          "column": 6
+        }
+      ],
+      "proxy": 4.5832290194728085,
+      "proxy_mse": 4.5832630328500015,
+      "proxy_bias": 39.86622807017544,
+      "proxy_variance": 72901.54765087976,
+      "cost": 816.2,
+      "partial_product_count": 80,
+      "screen_mse": 4.813891687820762,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 66,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 337,
+          "original_slot": [
+            10,
+            4
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 431,
+          "original_slot": [
+            9,
+            5
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 106,
+          "original_slot": [
+            9,
+            0
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 9
+        }
+      ],
+      "proxy": 5.621910153732068,
+      "proxy_mse": 5.6219409994679355,
+      "proxy_bias": 71.54264132553607,
+      "proxy_variance": 83422.68970218519,
+      "cost": 814.4,
+      "partial_product_count": 80,
+      "screen_mse": 5.767203243619982,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 67,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 10
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 9
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 5
+        },
+        {
+          "node": 689,
+          "original_slot": [
+            4,
+            0
+          ],
+          "invert": false,
+          "column": 4
+        }
+      ],
+      "proxy": 9.600654044472808,
+      "proxy_mse": 9.600673638356824,
+      "proxy_bias": 184.06115984405457,
+      "proxy_variance": 117909.13295537992,
+      "cost": 831.4,
+      "partial_product_count": 80,
+      "screen_mse": 10.218097188551756,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 68,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 10
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 10
+        },
+        {
+          "node": 307,
+          "original_slot": [
+            10,
+            2
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 496,
+          "original_slot": [
+            10,
+            5
+          ],
+          "invert": false,
+          "column": 4
+        },
+        {
+          "node": 168,
+          "original_slot": [
+            7,
+            1
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 11.135543710700878,
+      "proxy_mse": 11.135590030900683,
+      "proxy_bias": 36.79800194931774,
+      "proxy_variance": 181063.1256197895,
+      "cost": 778.4,
+      "partial_product_count": 76,
+      "screen_mse": 11.39756006014045,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 69,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 10
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 10
+        },
+        {
+          "node": 431,
+          "original_slot": [
+            9,
+            5
+          ],
+          "invert": true,
+          "column": 7
+        },
+        {
+          "node": 106,
+          "original_slot": [
+            9,
+            0
+          ],
+          "invert": true,
+          "column": 6
+        },
+        {
+          "node": 632,
+          "original_slot": [
+            10,
+            7
+          ],
+          "invert": false,
+          "column": 5
+        }
+      ],
+      "proxy": 11.272263567718422,
+      "proxy_mse": 11.27229355185585,
+      "proxy_bias": 80.15862573099415,
+      "proxy_variance": 174752.4370698463,
+      "cost": 819.2,
+      "partial_product_count": 80,
+      "screen_mse": 11.431277165403607,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 70,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 10
+        },
+        {
+          "node": 428,
+          "original_slot": [
+            8,
+            5
+          ],
+          "invert": true,
+          "column": 9
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 10
+        },
+        {
+          "node": 307,
+          "original_slot": [
+            10,
+            2
+          ],
+          "invert": false,
+          "column": 7
+        },
+        {
+          "node": 428,
+          "original_slot": [
+            8,
+            5
+          ],
+          "invert": false,
+          "column": 7
+        }
+      ],
+      "proxy": 12.882082754852926,
+      "proxy_mse": 12.882125423200879,
+      "proxy_bias": 73.31652046783626,
+      "proxy_variance": 205660.54966859458,
+      "cost": 777.4,
+      "partial_product_count": 76,
+      "screen_mse": 13.542098924662866,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 71,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "observation_bits": [
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": true,
+          "column": 10
+        },
+        {
+          "node": 30,
+          "original_slot": [
+            -1,
+            -1
+          ],
+          "invert": false,
+          "column": 8
+        },
+        {
+          "node": 431,
+          "original_slot": [
+            9,
+            5
+          ],
+          "invert": true,
+          "column": 8
+        },
+        {
+          "node": 662,
+          "original_slot": [
+            10,
+            9
+          ],
+          "invert": false,
+          "column": 10
+        },
+        {
+          "node": 106,
+          "original_slot": [
+            9,
+            0
+          ],
+          "invert": true,
+          "column": 7
+        }
+      ],
+      "proxy": 14.91514194218236,
+      "proxy_mse": 14.915187679536162,
+      "proxy_bias": 42.626461988304094,
+      "proxy_variance": 240397.965488847,
+      "cost": 774.6,
+      "partial_product_count": 76,
+      "screen_mse": 15.37500203747963,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 72,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "observations": [],
+      "proxy": "direct rounded-output subset",
+      "cost": 957.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.20450526603713604,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 73,
+      "deletions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [],
+      "proxy": "direct rounded-output subset",
+      "cost": 955.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.1930720606277793,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 74,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "observations": [
+        {
+          "column": 4,
+          "node": 689,
+          "invert": false
+        }
+      ],
+      "proxy": "direct rounded-output subset",
+      "cost": 965.2,
+      "partial_product_count": 91,
+      "screen_mse": 0.10062795122232121,
+      "validation_mse": 0.1001527815999111,
+      "status": "validated"
+    },
+    {
+      "index": 75,
+      "deletions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [
+        {
+          "column": 4,
+          "node": 720,
+          "invert": false
+        }
+      ],
+      "proxy": "direct rounded-output subset",
+      "cost": 965.2,
+      "partial_product_count": 91,
+      "screen_mse": 0.10062795122232121,
+      "validation_mse": 0.1001527815999111,
+      "status": "validated"
+    },
+    {
+      "index": 76,
+      "deletions": [
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "proxy": "direct rounded-output subset",
+      "cost": 954.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.16080552188508923,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 77,
+      "deletions": [
+        [
+          5,
+          7
+        ]
+      ],
+      "observations": [],
+      "proxy": "direct rounded-output subset",
+      "cost": 960.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.167369240208676,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 78,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [
+        {
+          "column": 4,
+          "node": 689,
+          "invert": false
+        }
+      ],
+      "proxy": "direct rounded-output subset",
+      "cost": 955.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.1930720606277793,
+      "status": "screen_rejected"
+    },
+    {
+      "index": 79,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [
+        {
+          "column": 4,
+          "node": 720,
+          "invert": false
+        }
+      ],
+      "proxy": "direct rounded-output subset",
+      "cost": 957.2,
+      "partial_product_count": 90,
+      "screen_mse": 0.20450526603713604,
+      "status": "screen_rejected"
+    }
+  ],
+  "elapsed_seconds": 192.50527276999492,
+  "best_validation": null,
+  "complete_verification": {
+    "chosen": "parent.py",
+    "gate_cost": 965.2,
+    "evm_db": -57.65277192275167,
+    "partial_product_count": 91,
+    "mae": 0.26661009165743405,
+    "rmse": 0.31622860753601084,
+    "max_abs_error": 0.9609375,
+    "total_cases": 1050624,
+    "eval_command": "python eval.py experiments/2/candidate_g0002_0006/parent.py --stimulus-file /home/guoliang/multiplier/stimulus.npy",
+    "gate_cost_command": "python gate_cost.py experiments/2/candidate_g0002_0006/parent.py",
+    "archive_dominance": "matches existing nondominated (965.2,-57.65277192275167,91); no eligible improvement"
+  },
+  "final_outcome": "verified no improvement; restore frozen parent",
+  "trial_count": 80
+}

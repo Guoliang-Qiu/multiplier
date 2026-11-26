@@ -1,0 +1,29 @@
+{
+  "index": 69,
+  "deletions": [
+    [
+      4,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      [
+        "one"
+      ]
+    ]
+  ],
+  "observations": [],
+  "seed": 15000,
+  "proxy": [
+    -57.645580774122614,
+    -57.650580774122616,
+    19.992202729044834,
+    47.93756103492433
+  ],
+  "remaining_at_start": 1603.319023848002,
+  "gate_cost": 967.0,
+  "partial_product_count": 92,
+  "status": "screened_cost"
+}

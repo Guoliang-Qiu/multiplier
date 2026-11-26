@@ -1,0 +1,33 @@
+{
+  "index": 69,
+  "family": "random-restart",
+  "seed": 120001,
+  "deletions": [
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "compensation": [],
+  "cost": 912.2,
+  "partial_product_count": 88,
+  "small": {
+    "evm_db": -47.98171510436613,
+    "rmse": 1.3515001734656908,
+    "bias": 1.1501121520996094,
+    "boundary_crossings": 2148
+  },
+  "proxy": -278.8085468690161
+}

@@ -1,0 +1,24 @@
+{
+  "name": "union_parity_merged",
+  "gate_cost": 949.0,
+  "counts": {
+    "AND": 422,
+    "NOT": 230,
+    "OR": 383,
+    "MUX_XOR": 30
+  },
+  "partial_product_count": 89,
+  "evaluation": {
+    "avg_abs_error": 0.2675718415317944,
+    "bias": 0.21161845692417078,
+    "error_cases": 1038524,
+    "error_rate": 0.9884830348440545,
+    "evm_db": -57.6112034511327,
+    "mae": 0.2675718415317944,
+    "max_abs_error": 0.875,
+    "mse": 0.08177630309937758,
+    "rmse": 0.3177456248298704,
+    "runtime_seconds": 33.925610089994734,
+    "total_cases": 1050624
+  }
+}

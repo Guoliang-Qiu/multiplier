@@ -1,0 +1,819 @@
+{
+  "parent_slots": [
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "position": 0,
+        "node": 65,
+        "kind": "MUX_XOR",
+        "mean": 0.3725633528265107
+      },
+      {
+        "position": 1,
+        "node": 135,
+        "kind": "OR",
+        "mean": 0.3477095516569201
+      },
+      {
+        "position": 2,
+        "node": 254,
+        "kind": "MUX_XOR",
+        "mean": 0.37475633528265107
+      },
+      {
+        "position": 3,
+        "node": 279,
+        "kind": "MUX_XOR",
+        "mean": 0.4183723196881092
+      },
+      {
+        "position": 4,
+        "node": 324,
+        "kind": "OR",
+        "mean": 0.33528265107212474
+      },
+      {
+        "position": 5,
+        "node": 1,
+        "kind": "ONE",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 66,
+        "kind": "MUX_XOR",
+        "mean": 0.385233918128655
+      },
+      {
+        "position": 1,
+        "node": 103,
+        "kind": "MUX_XOR",
+        "mean": 0.37548732943469787
+      },
+      {
+        "position": 2,
+        "node": 133,
+        "kind": "OR",
+        "mean": 0.3742690058479532
+      },
+      {
+        "position": 3,
+        "node": 255,
+        "kind": "MUX_XOR",
+        "mean": 0.3776803118908382
+      },
+      {
+        "position": 4,
+        "node": 292,
+        "kind": "MUX_XOR",
+        "mean": 0.37889863547758285
+      },
+      {
+        "position": 5,
+        "node": 322,
+        "kind": "OR",
+        "mean": 0.38133528265107214
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 67,
+        "kind": "MUX_XOR",
+        "mean": 0.3730506822612086
+      },
+      {
+        "position": 1,
+        "node": 104,
+        "kind": "MUX_XOR",
+        "mean": 0.37597465886939574
+      },
+      {
+        "position": 2,
+        "node": 128,
+        "kind": "MUX_XOR",
+        "mean": 0.40253411306042886
+      },
+      {
+        "position": 3,
+        "node": 173,
+        "kind": "OR",
+        "mean": 0.33893762183235865
+      },
+      {
+        "position": 4,
+        "node": 256,
+        "kind": "MUX_XOR",
+        "mean": 0.3679337231968811
+      },
+      {
+        "position": 5,
+        "node": 293,
+        "kind": "MUX_XOR",
+        "mean": 0.37524366471734893
+      },
+      {
+        "position": 6,
+        "node": 317,
+        "kind": "MUX_XOR",
+        "mean": 0.4037524366471735
+      },
+      {
+        "position": 7,
+        "node": 362,
+        "kind": "OR",
+        "mean": 0.351364522417154
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 68,
+        "kind": "MUX_XOR",
+        "mean": 0.3757309941520468
+      },
+      {
+        "position": 1,
+        "node": 105,
+        "kind": "MUX_XOR",
+        "mean": 0.36915204678362573
+      },
+      {
+        "position": 2,
+        "node": 141,
+        "kind": "MUX_XOR",
+        "mean": 0.3815789473684211
+      },
+      {
+        "position": 3,
+        "node": 171,
+        "kind": "OR",
+        "mean": 0.3776803118908382
+      },
+      {
+        "position": 4,
+        "node": 257,
+        "kind": "MUX_XOR",
+        "mean": 0.3732943469785575
+      },
+      {
+        "position": 5,
+        "node": 294,
+        "kind": "MUX_XOR",
+        "mean": 0.37792397660818716
+      },
+      {
+        "position": 6,
+        "node": 330,
+        "kind": "MUX_XOR",
+        "mean": 0.3706140350877193
+      },
+      {
+        "position": 7,
+        "node": 360,
+        "kind": "OR",
+        "mean": 0.36915204678362573
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 69,
+        "kind": "MUX_XOR",
+        "mean": 0.3684210526315789
+      },
+      {
+        "position": 1,
+        "node": 106,
+        "kind": "MUX_XOR",
+        "mean": 0.3645224171539961
+      },
+      {
+        "position": 2,
+        "node": 142,
+        "kind": "MUX_XOR",
+        "mean": 0.3737816764132554
+      },
+      {
+        "position": 3,
+        "node": 166,
+        "kind": "MUX_XOR",
+        "mean": 0.4030214424951267
+      },
+      {
+        "position": 4,
+        "node": 200,
+        "kind": "OR",
+        "mean": 0.3206627680311891
+      },
+      {
+        "position": 5,
+        "node": 258,
+        "kind": "MUX_XOR",
+        "mean": 0.3823099415204678
+      },
+      {
+        "position": 6,
+        "node": 295,
+        "kind": "MUX_XOR",
+        "mean": 0.36915204678362573
+      },
+      {
+        "position": 7,
+        "node": 331,
+        "kind": "MUX_XOR",
+        "mean": 0.3793859649122807
+      },
+      {
+        "position": 8,
+        "node": 355,
+        "kind": "MUX_XOR",
+        "mean": 0.4074074074074074
+      },
+      {
+        "position": 9,
+        "node": 389,
+        "kind": "OR",
+        "mean": 0.35428849902534115
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 72,
+        "kind": "NOT",
+        "mean": 0.6257309941520468
+      },
+      {
+        "position": 1,
+        "node": 107,
+        "kind": "MUX_XOR",
+        "mean": 0.3820662768031189
+      },
+      {
+        "position": 2,
+        "node": 143,
+        "kind": "MUX_XOR",
+        "mean": 0.3723196881091618
+      },
+      {
+        "position": 3,
+        "node": 179,
+        "kind": "MUX_XOR",
+        "mean": 0.38377192982456143
+      },
+      {
+        "position": 4,
+        "node": 197,
+        "kind": "OR",
+        "mean": 0.25
+      },
+      {
+        "position": 5,
+        "node": 261,
+        "kind": "NOT",
+        "mean": 0.6228070175438597
+      },
+      {
+        "position": 6,
+        "node": 296,
+        "kind": "MUX_XOR",
+        "mean": 0.3689083820662768
+      },
+      {
+        "position": 7,
+        "node": 332,
+        "kind": "MUX_XOR",
+        "mean": 0.3598927875243665
+      },
+      {
+        "position": 8,
+        "node": 368,
+        "kind": "MUX_XOR",
+        "mean": 0.38596491228070173
+      },
+      {
+        "position": 9,
+        "node": 386,
+        "kind": "OR",
+        "mean": 0.26193957115009747
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 108,
+        "kind": "MUX_XOR",
+        "mean": 0.3684210526315789
+      },
+      {
+        "position": 1,
+        "node": 144,
+        "kind": "MUX_XOR",
+        "mean": 0.3635477582846004
+      },
+      {
+        "position": 2,
+        "node": 180,
+        "kind": "MUX_XOR",
+        "mean": 0.36988304093567254
+      },
+      {
+        "position": 3,
+        "node": 193,
+        "kind": "OR",
+        "mean": 0.25462962962962965
+      },
+      {
+        "position": 4,
+        "node": 201,
+        "kind": "AND",
+        "mean": 0.1111111111111111
+      },
+      {
+        "position": 5,
+        "node": 297,
+        "kind": "MUX_XOR",
+        "mean": 0.37792397660818716
+      },
+      {
+        "position": 6,
+        "node": 333,
+        "kind": "MUX_XOR",
+        "mean": 0.3723196881091618
+      },
+      {
+        "position": 7,
+        "node": 369,
+        "kind": "MUX_XOR",
+        "mean": 0.37451267056530213
+      },
+      {
+        "position": 8,
+        "node": 382,
+        "kind": "OR",
+        "mean": 0.24975633528265107
+      },
+      {
+        "position": 9,
+        "node": 390,
+        "kind": "AND",
+        "mean": 0.0148635477582846
+      },
+      {
+        "position": 10,
+        "node": 1,
+        "kind": "ONE",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 110,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 1,
+        "node": 145,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 2,
+        "node": 181,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 3,
+        "node": 205,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 4,
+        "node": 299,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 5,
+        "node": 334,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 6,
+        "node": 370,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 7,
+        "node": 394,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 8,
+        "node": 1,
+        "kind": "ONE",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 146,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 1,
+        "node": 182,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 2,
+        "node": 209,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 3,
+        "node": 335,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 4,
+        "node": 371,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 5,
+        "node": 398,
+        "kind": "OR",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 148,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 1,
+        "node": 183,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 2,
+        "node": 213,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 3,
+        "node": 337,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 4,
+        "node": 372,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 5,
+        "node": 402,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 6,
+        "node": 1,
+        "kind": "ONE",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 184,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 1,
+        "node": 217,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 2,
+        "node": 373,
+        "kind": "MUX_XOR",
+        "mean": null
+      },
+      {
+        "position": 3,
+        "node": 406,
+        "kind": "OR",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 186,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 1,
+        "node": 221,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 2,
+        "node": 375,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 3,
+        "node": 410,
+        "kind": "OR",
+        "mean": null
+      },
+      {
+        "position": 4,
+        "node": 1,
+        "kind": "ONE",
+        "mean": null
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 226,
+        "kind": "NOT",
+        "mean": null
+      },
+      {
+        "position": 1,
+        "node": 415,
+        "kind": "NOT",
+        "mean": null
+      }
+    ],
+    [],
+    []
+  ],
+  "baseline_subset_mse": 1587.9320175438597,
+  "eligible_positions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      4
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      9,
+      6
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      8
+    ],
+    [
+      10,
+      9
+    ]
+  ]
+}

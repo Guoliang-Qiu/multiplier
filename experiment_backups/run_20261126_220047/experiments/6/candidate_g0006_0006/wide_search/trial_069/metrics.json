@@ -1,0 +1,185 @@
+{
+  "broad": {
+    "avg_abs_error": 1.9245961507161458,
+    "bias": 2.1147308349609375,
+    "error_cases": 1533,
+    "error_rate": 0.998046875,
+    "evm_db": -40.51331423993621,
+    "mae": 1.9245961507161458,
+    "max_abs_error": 6.6015625,
+    "mse": 6.6918599208196,
+    "rmse": 2.3318144390251474,
+    "total_cases": 1536
+  },
+  "compensation": [
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "c0"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b1"
+      ]
+    },
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "d0"
+      ]
+    },
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "d1"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "slot",
+        9,
+        0
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b0"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b5"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "a0"
+      ]
+    }
+  ],
+  "deleted": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      2
+    ]
+  ],
+  "gate_cost": 875.4,
+  "gate_counts": {
+    "AND": 419,
+    "MUX_XOR": 18,
+    "NOT": 231,
+    "OR": 370
+  },
+  "name": "trial_069",
+  "official_full_eval": {
+    "avg_abs_error": 1.9565598262913277,
+    "bias": 2.154443387632017,
+    "error_cases": 1048599,
+    "error_rate": 0.9980725740131579,
+    "evm_db": -40.14009765926755,
+    "mae": 1.9565598262913277,
+    "max_abs_error": 7.5546875,
+    "mse": 6.877923097468724,
+    "rmse": 2.374842808721295,
+    "runtime_seconds": 26.52936480900098,
+    "total_cases": 1050624
+  },
+  "official_gate_cost": {
+    "counts": {
+      "AND": 419,
+      "MUX_XOR": 18,
+      "NOT": 231,
+      "OR": 370
+    },
+    "gate_cost": 875.4,
+    "partial_product_count": 91
+  },
+  "partial_product_count": 91,
+  "proxy_score": 10.34448899825414,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0006/wide_search/trial_069/candidate.py",
+  "validation": {
+    "avg_abs_error": 1.904040018717448,
+    "bias": 2.1074854532877603,
+    "error_cases": 3065,
+    "error_rate": 0.9977213541666666,
+    "evm_db": -40.51785790773294,
+    "mae": 1.904040018717448,
+    "max_abs_error": 6.625,
+    "mse": 6.58054393529892,
+    "rmse": 2.314590286933441,
+    "total_cases": 3072
+  }
+}

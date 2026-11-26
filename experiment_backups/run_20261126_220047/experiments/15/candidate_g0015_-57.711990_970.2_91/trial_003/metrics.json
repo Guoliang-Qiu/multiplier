@@ -1,0 +1,17 @@
+{
+  "index": 3,
+  "deletions": [
+    [
+      6,
+      0
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.089887890625,
+  "seed": 150002,
+  "screen": {
+    "cost": 955.4,
+    "slots": 90,
+    "evm_db": -54.717589983172836
+  }
+}

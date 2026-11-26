@@ -1,0 +1,24 @@
+{
+  "name": "col5_or_1-2",
+  "gate_cost": 952.0,
+  "counts": {
+    "AND": 424,
+    "NOT": 231,
+    "OR": 384,
+    "MUX_XOR": 30
+  },
+  "partial_product_count": 93,
+  "evaluation": {
+    "avg_abs_error": 0.2752504925049304,
+    "bias": 0.18649909928528188,
+    "error_cases": 1038524,
+    "error_rate": 0.9884830348440545,
+    "evm_db": -57.292860167625854,
+    "mae": 0.2752504925049304,
+    "max_abs_error": 0.96875,
+    "mse": 0.07686182786846718,
+    "rmse": 0.3296072406238381,
+    "runtime_seconds": 36.26976533798734,
+    "total_cases": 1050624
+  }
+}

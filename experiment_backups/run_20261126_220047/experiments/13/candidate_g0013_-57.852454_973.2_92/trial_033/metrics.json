@@ -1,0 +1,49 @@
+{
+  "deletion_slots": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      0
+    ]
+  ],
+  "observations": [],
+  "compensation": [
+    [
+      7,
+      "one"
+    ]
+  ],
+  "proxy": 0.321507126417253,
+  "uncompensated_proxy": 1.1911646227622823,
+  "subset_evm_db": -51.4238728227329,
+  "validation_evm_db": null,
+  "gate_cost": 891.6,
+  "partial_product_count": 85
+}

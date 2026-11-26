@@ -1,0 +1,15 @@
+{
+  "index": 72,
+  "deletions": [
+    [
+      4,
+      0
+    ]
+  ],
+  "observations": [],
+  "proxy": "direct rounded-output subset",
+  "cost": 957.2,
+  "partial_product_count": 90,
+  "screen_mse": 0.20450526603713604,
+  "status": "screen_rejected"
+}

@@ -1,0 +1,20 @@
+{
+  "index": 78,
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "compensation": [],
+  "metrics": {
+    "gate_cost": 958.4,
+    "partial_product_count": 89,
+    "screen_evm": -55.423767967678856
+  },
+  "seed": 150002
+}

@@ -1,0 +1,168 @@
+"""Deterministic wide-slot mutation search. Run with OPEN_QUESTION_SOLVER_ROOT set."""
+import json
+import pathlib
+import random
+import sys
+import time
+import importlib.util
+import numpy as np
+from tools.circuit_kit.circuit.simulation import _simulate_packed_values
+from tools.circuit_kit.circuit.multiplier.tap2_9bit_multiplier import INPUT_WIDTH
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+clockfile = HERE / 'search_clock.json'
+if clockfile.exists():
+    clock = json.loads(clockfile.read_text())
+else:
+    start = time.monotonic()
+    clock = {'start': start, 'deadline': start + 30 * 60, 'budget_seconds': 1800}
+    clockfile.write_text(json.dumps(clock, indent=2) + '\n')
+def remaining():
+    return clock['deadline'] - time.monotonic()
+
+def load(path, name):
+    spec = importlib.util.spec_from_file_location(name, path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
+
+parent_source = (HERE / 'parent.py').read_text()
+anchor = '        return cols\n\n    def _compress_columns(self):'
+assert parent_source.count(anchor) == 1
+parent = load(HERE / 'parent.py', 'frozen_parent').Candidate()
+a,b,c,d,z,o = parent.setup()
+columns = parent._product_columns(a,b,c,d,z,o)
+original = {(k,i): node for k in range(4,11) for i,node in enumerate(columns[k])}
+parent._columns = columns
+parent.partial_product_count = sum(map(len,columns))
+parent._compress_columns()
+parent._build_outputs()
+parent.validate()
+samples = np.load(ROOT / 'stimulus.npy', mmap_mode='r')
+# Fixed deterministic subset of the externally supplied workload, not new stimuli.
+seed = 150003
+rng = random.Random(seed)
+ix = np.array(rng.sample(range(len(samples)), 4096))
+inputs = [tuple(map(int,x)) for x in samples[ix]]
+ref = np.array([(x[0]*x[1]+x[2]*x[3])/128 for x in inputs])
+parent_raw = np.array(parent.simulate_many(inputs),dtype=np.int64)
+values = {key: np.zeros(len(inputs),dtype=np.int16) for key in original}
+for begin in range(0,len(inputs),64):
+    sub = inputs[begin:begin+64]
+    packed = _simulate_packed_values(parent,sub,input_width=INPUT_WIDTH)
+    for key,node in original.items():
+        word = packed[node]
+        values[key][begin:begin+len(sub)] = [(word>>j)&1 for j in range(len(sub))]
+base_error = ref-np.floor(parent_raw/128+0.5)
+archive = json.loads((ROOT / 'generations/pareto_archive/archive.json').read_text())
+population = [tuple(item['objectives']) for item in archive['records']]
+for path in sorted((ROOT / 'generations/15').glob('*.json')):
+    try:
+        info = json.loads(path.read_text())
+        if 'objectives' in info: population.append(tuple(info['objectives']))
+    except (ValueError,KeyError): pass
+
+manifest = {'clock':clock,'seed':seed,'parent':{'cost':parent.gatecost().total,'evm_db':-58.026732013627964,'slots':parent.partial_product_count},'population':population,'original_columns':{str(k):[(i,parent.nodes[n].kind,n) for i,n in enumerate(columns[k])] for k in range(4,11)},'trials':[]}
+(HERE / 'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+
+# Additive signed contribution and quantization-boundary-sensitive proxy. Cone
+# savings are measured by actual output-reachable gatecost, not gate count.
+keys = list(original)
+rank = sorted(keys,key=lambda k:(k[0], -abs(float(np.mean(values[k]-.5))),k[1]))
+trialsets=[]
+def enqueue(ds):
+    ds=tuple(sorted(set(ds)))
+    if ds and len(ds)<=24 and ds not in trialsets: trialsets.append(ds)
+for k in rank: enqueue([k])
+for lo,hi in [(4,5),(4,6),(4,7),(4,8),(5,8),(6,9),(7,10),(4,10)]:
+    group=[k for k in keys if lo<=k[0]<=hi]
+    for count in [2,4,6,8,12,16,20,24]:
+        enqueue(group[:count]);enqueue(group[-count:])
+for count in [4,8,12,16,20,24]:
+    enqueue(sorted(keys,key=lambda k:(abs(float(values[k].mean()-.5))*(1<<k[0]),k[0]))[:count])
+    enqueue(sorted(keys,key=lambda k:((k[0]+2*k[1])%11,k[0]))[:count])
+    enqueue([k for k in keys if k[1]%2==0][:count])
+    for j in range(3): enqueue(rng.sample(keys,min(count,len(keys))))
+
+# Shared existing semantic signals and constants are permitted observations;
+# greedy corrected bits are inserted as genuine separate column slots.
+observations = [(k,original[k]) for k in keys if k[0]<=8 and original[k] not in (z,o)]
+
+def corrected_proxy(ds, comp):
+    delta=-sum((values[k].astype(np.int32)*(1<<k[0]) for k in ds),np.zeros(len(inputs),dtype=np.int32))
+    for col,kind,obs in comp:
+        if kind=='one': delta += 1<<col
+        else: delta += values[obs].astype(np.int32)*(1<<col)
+    err=ref-np.floor((parent_raw+delta)/128+0.5)
+    return float(np.mean(err*err)),float(err.mean()),float(np.mean((err-base_error)**2))
+
+def compensate(ds):
+    # Coordinate-greedy compensation using threshold crossings and bias,
+    # permitting repeated and nonconsecutive columns with shared predicates.
+    selected=[]
+    best,_,_=corrected_proxy(ds,selected)
+    available=[(col,'one',None) for col in range(4,10)]
+    available += [(col,'signal',k) for col in range(4,9) for k,node in observations if k not in ds and (k[0]<=col+1)]
+    for _ in range(3):
+        if remaining()<75: break
+        scored=[]
+        for action in available:
+            score,bias,bound=corrected_proxy(ds,selected+[action])
+            score += (0.000018 if action[1]=='one' else 0.000045) + .000003*len(selected)
+            scored.append((score,abs(bias),action))
+        score,_,action=min(scored)
+        if score >= best-0.00002:break
+        selected.append(action)
+        best=score
+    return selected
+
+def source_for(ds, comp):
+    script='        # Explicit original-position deletion before compression.\n'
+    for col in range(4,11):
+        for _,pos in sorted((k for k in ds if k[0]==col),reverse=True):
+            script+=f'        del cols[{col}][{pos}]\n'
+    for col,kind,obs in comp:
+        if kind=='one': script+=f'        cols[{col}].append(one)\n'
+        else:
+            # Capture original semantic node before deletion, using a retained
+            # column's original index after earlier deletions.
+            oldcol,oldpos=obs
+            newpos=oldpos-sum(k[0]==oldcol and k[1]<oldpos for k in ds)
+            script+=f'        cols[{col}].append(cols[{oldcol}][{newpos}])\n'
+    return parent_source.replace(anchor,script+anchor)
+
+best=None
+for idx,ds in enumerate(trialsets):
+    if len(manifest['trials'])>=80 or remaining()<110: break
+    comp=compensate(ds)
+    proxy,bias,bound=corrected_proxy(ds,comp)
+    if proxy>0.19 and len(ds)>2:continue
+    trialdir=HERE / 'trials' / f'{len(manifest["trials"]):03d}'
+    trialdir.mkdir(parents=True,exist_ok=True)
+    path=trialdir/'candidate.py'
+    path.write_text(source_for(ds,comp))
+    try:
+        circuit=load(path,f'wide_{idx}').build_circuit()
+        circuit.validate()
+        cost=circuit.gatecost().total
+        small=[inputs[i] for i in range(0,1024)]
+        raw=np.array(circuit.simulate_many(small),dtype=np.int64)
+        error=ref[:1024]-np.floor(raw/128+.5)
+        mse=float(np.mean(error**2))
+        info={'deletions':ds,'compensation':comp,'proxy_mse':proxy,'proxy_bias':bias,'proxy_boundary':bound,'cost':cost,'slots':circuit.partial_product_count,'screen_mse':mse,'source':str(path)}
+        if mse<.13 and remaining()>95:
+            raw=np.array(circuit.simulate_many(inputs),dtype=np.int64)
+            err=ref-np.floor(raw/128+.5)
+            info['validation_mse']=float(np.mean(err*err))
+            info['validation_bias']=float(np.mean(err))
+            if info['validation_mse']<.103 and (cost<969 or circuit.partial_product_count<93):
+                if best is None or (cost,info['validation_mse'],circuit.partial_product_count)<(best['cost'],best['validation_mse'],best['slots']):best=info
+    except Exception as ex:
+        info={'deletions':ds,'error':repr(ex)}
+    manifest['trials'].append(info)
+    manifest['best_screened']=best
+    (HERE/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    print(len(manifest['trials']),len(ds),round(proxy,5),info.get('cost'),info.get('validation_mse'),round(remaining()),flush=True)
+print('FINAL',json.dumps({'best':best,'trials':len(manifest['trials']),'remaining':remaining()}),flush=True)

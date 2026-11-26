@@ -1,0 +1,28 @@
+{
+  "index": 63,
+  "deletions": [
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "ONE",
+      []
+    ]
+  ],
+  "observations": [],
+  "seed": 731008,
+  "tag": "contiguous-one",
+  "proxy": 0.4822570419446925,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_063/candidate.py",
+  "gate_cost": 940.4,
+  "partial_product_count": 91,
+  "screen_evm": -53.85086561186219
+}

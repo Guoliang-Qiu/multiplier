@@ -1,0 +1,28 @@
+{
+  "index": 80,
+  "family": "conditional-mean-boundary",
+  "seed": 120001,
+  "deletions": [
+    [
+      4,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      4,
+      [
+        "one"
+      ]
+    ]
+  ],
+  "cost": 955.2,
+  "partial_product_count": 92,
+  "small": {
+    "evm_db": -57.122099857236954,
+    "rmse": 0.3319973636460616,
+    "bias": 0.1933270132797271,
+    "boundary_crossings": 513
+  },
+  "proxy": -13.887004282891429
+}

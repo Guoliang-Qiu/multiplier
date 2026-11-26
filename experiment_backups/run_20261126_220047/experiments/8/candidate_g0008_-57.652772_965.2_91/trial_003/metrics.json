@@ -1,0 +1,29 @@
+{
+  "trial": 3,
+  "deletions": [
+    [
+      10,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      [
+        "ONE"
+      ]
+    ]
+  ],
+  "observations": [],
+  "seed": 80707,
+  "proxy": {
+    "proxy_rmse": 4.636876185757214,
+    "bias_raw": -320.2495126705653,
+    "residual_std_raw": 495.8062252403573,
+    "boundary_crossings": 698,
+    "proxy_score": 4.6369821562951
+  },
+  "gate_cost": 953.4,
+  "partial_product_count": 91,
+  "broad_evm_db": -34.14225393561943
+}

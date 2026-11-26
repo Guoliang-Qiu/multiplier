@@ -1,0 +1,65 @@
+{
+  "trial": 39,
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      0
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      [
+        "ONE"
+      ]
+    ]
+  ],
+  "observations": [],
+  "seed": 80707,
+  "proxy": {
+    "proxy_rmse": 2.487219897510588,
+    "bias_raw": -237.80116959064327,
+    "residual_std_raw": 170.278522665905,
+    "boundary_crossings": 889,
+    "proxy_score": 2.4869134903542944
+  },
+  "gate_cost": 854.8,
+  "partial_product_count": 82,
+  "broad_evm_db": -40.10791145362734
+}

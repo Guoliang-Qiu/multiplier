@@ -1,0 +1,104 @@
+[
+  {
+    "stage": "parent",
+    "file": "/home/guoliang/multiplier/experiments/manual_structural_reencoding_20261126/parent.py",
+    "sha256": "35f1bf2213c0984d0ee56d408ed8273d7ef546345865f89ee0f87c664a55a09d",
+    "column_heights": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      6,
+      8,
+      8,
+      10,
+      10,
+      11,
+      9,
+      6,
+      7,
+      4,
+      5,
+      2,
+      0,
+      0
+    ],
+    "gate_cost": 950.0,
+    "counts": {
+      "AND": 423,
+      "NOT": 231,
+      "OR": 383,
+      "MUX_XOR": 30
+    },
+    "partial_product_count": 93
+  },
+  {
+    "stage": "reencoded",
+    "file": "/home/guoliang/multiplier/experiments/manual_structural_reencoding_20261126/reencoded.py",
+    "sha256": "9fa06ceb62ec38ac8824e0df5892005a0cee5821a1a16054932b3e8c145601d9",
+    "column_heights": [
+      0,
+      0,
+      0,
+      0,
+      6,
+      7,
+      8,
+      8,
+      10,
+      10,
+      11,
+      9,
+      6,
+      7,
+      4,
+      5,
+      2,
+      0,
+      0
+    ],
+    "gate_cost": 941.0,
+    "counts": {
+      "AND": 418,
+      "NOT": 229,
+      "OR": 379,
+      "MUX_XOR": 30
+    },
+    "partial_product_count": 93
+  },
+  {
+    "stage": "merged",
+    "file": "/home/guoliang/multiplier/experiments/manual_structural_reencoding_20261126/merged.py",
+    "sha256": "d2554cc3dc1247878866cd03d98c94597810f07b31373cd0b34e3fa2b7bf3e3d",
+    "column_heights": [
+      0,
+      0,
+      0,
+      0,
+      5,
+      7,
+      8,
+      8,
+      10,
+      10,
+      11,
+      9,
+      6,
+      7,
+      4,
+      5,
+      2,
+      0,
+      0
+    ],
+    "gate_cost": 950.0,
+    "counts": {
+      "AND": 423,
+      "NOT": 231,
+      "OR": 383,
+      "MUX_XOR": 30
+    },
+    "partial_product_count": 92
+  }
+]

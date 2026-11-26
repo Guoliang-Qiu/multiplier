@@ -1,0 +1,126 @@
+{
+  "id": 59,
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 8,
+      "observation": 716,
+      "mode": "or",
+      "other": 233
+    },
+    {
+      "column": 7,
+      "observation": 546,
+      "mode": "or",
+      "other": 97
+    },
+    {
+      "column": 6,
+      "observation": 621,
+      "mode": "or",
+      "other": 489
+    },
+    {
+      "column": 5,
+      "observation": 621,
+      "mode": "and",
+      "other": 417
+    },
+    {
+      "column": 4,
+      "observation": 685,
+      "mode": "and",
+      "other": 94
+    }
+  ],
+  "proxy_score": 0.993527447982788,
+  "cost": 825.8,
+  "slots": 78,
+  "small_evm": -46.54071760776486,
+  "large_evm": null,
+  "small_mse": 1.1389545599619548,
+  "large_mse": null,
+  "eligible_subset": false,
+  "source": "/home/guoliang/multiplier/experiments/5/candidate_g0005_0001/trials/059/candidate.py"
+}

@@ -1,0 +1,21 @@
+{
+  "width": 1,
+  "deleted": [
+    [
+      6,
+      5
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 6,
+      "observation": "columns[8][6]"
+    }
+  ],
+  "proxy_mse": 0.1841997355222702,
+  "screen_mse": 0.1841997355222702,
+  "screen_evm_db": -54.94856824349775,
+  "gate_cost": 992.0,
+  "partial_product_count": 92,
+  "source": "/home/guoliang/multiplier/experiments/5/candidate_g0005_0007/trials/010/candidate.py"
+}

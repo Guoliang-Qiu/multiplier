@@ -1,0 +1,10 @@
+All measurements use gate_cost.py and eval.py --stimulus-file /home/guoliang/multiplier/stimulus.npy. Objectives [cost, EVM dB, partial product slots]:
+parent one: [1020, -58.286088839628775, 98]
+parent two: [1040, -58.361045012361075, 98]
+fused zero correction slots plus both parent-one column-three deletions: [1019, -54.25342355442835, 96], REJECT EVM
+parent-two zero-slot layout plus one parent-one column-three deletion: [1037, -58.31559376435905, 97], ELIGIBLE
+optimized fused exact step-zero sign-cone factoring: [1037, -58.31559376435905, 97], raw-identical on 1050624 configured stimulus rows; no cost reduction.
+Additional specialized compressor at col4 index0: [1036, -58.2568297750213, 97], ELIGIBLE but dominated by parent one [1020, -58.286088839628775, 98] only on cost/EVM (not slots), and by existing parent two on EVM, not cost.
+Deep compressor approximation col4..7: [1019, -49.78541331364637, 97], REJECT EVM.
+Single col3 roundup on parent one: [1009, -58.18330682718984, 99], ELIGIBLE but larger partial-product count.
+Chosen fusion trades 17 weighted cost for 1 fewer partial-product slots compared with parent one, and saves 3 cost and one slot over parent two at EVM +0.04545 dB. Equal EVM on local factoring is a stimulus-based check, not a formal proof. No whole-circuit post-build DAG pass was used.

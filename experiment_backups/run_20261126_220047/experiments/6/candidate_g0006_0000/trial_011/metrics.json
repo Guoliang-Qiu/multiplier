@@ -1,0 +1,47 @@
+{
+  "trial": 11,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0000/trial_011/candidate.py",
+  "tag": "contiguous",
+  "deletion_slots": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "observations": [
+    [
+      5,
+      "one",
+      1
+    ]
+  ],
+  "compensation_bits": 1,
+  "seed": 6000,
+  "budget_seconds": 1800,
+  "proxy": 0.08812032719698008,
+  "proxy_mse": 0.08813632719698009,
+  "elapsed_seconds": 6.208815259000403,
+  "gate_cost": 1039,
+  "partial_product_count": 95,
+  "broad_evm_db": -56.81909400239632
+}

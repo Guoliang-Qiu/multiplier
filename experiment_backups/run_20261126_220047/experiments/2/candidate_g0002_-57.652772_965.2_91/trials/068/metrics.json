@@ -1,0 +1,140 @@
+{
+  "index": 68,
+  "deletions": [
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      3
+    ]
+  ],
+  "observation_bits": [
+    {
+      "node": 662,
+      "original_slot": [
+        10,
+        9
+      ],
+      "invert": true,
+      "column": 10
+    },
+    {
+      "node": 662,
+      "original_slot": [
+        10,
+        9
+      ],
+      "invert": false,
+      "column": 10
+    },
+    {
+      "node": 307,
+      "original_slot": [
+        10,
+        2
+      ],
+      "invert": false,
+      "column": 7
+    },
+    {
+      "node": 496,
+      "original_slot": [
+        10,
+        5
+      ],
+      "invert": false,
+      "column": 4
+    },
+    {
+      "node": 168,
+      "original_slot": [
+        7,
+        1
+      ],
+      "invert": false,
+      "column": 5
+    }
+  ],
+  "proxy": 11.135543710700878,
+  "proxy_mse": 11.135590030900683,
+  "proxy_bias": 36.79800194931774,
+  "proxy_variance": 181063.1256197895,
+  "cost": 778.4,
+  "partial_product_count": 76,
+  "screen_mse": 11.39756006014045,
+  "status": "screen_rejected"
+}

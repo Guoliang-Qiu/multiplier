@@ -1,0 +1,27 @@
+{
+  "trial": 61,
+  "deletions": [
+    [
+      4,
+      2
+    ]
+  ],
+  "observations": [
+    {
+      "kind": "input",
+      "index": 27
+    }
+  ],
+  "compensation": [
+    {
+      "column": 6,
+      "kind": "obs",
+      "observation": 85
+    }
+  ],
+  "proxy": 0.1727312158706665,
+  "gate_cost": 990.0,
+  "partial_product_count": 92,
+  "screen_evm_db": -55.15283039349531,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0004/trial_061/candidate.py"
+}

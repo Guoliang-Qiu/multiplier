@@ -1,0 +1,350 @@
+[
+  {
+    "column": 4,
+    "position": 0,
+    "node": 0,
+    "kind": "ZERO"
+  },
+  {
+    "column": 4,
+    "position": 1,
+    "node": 390,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 4,
+    "position": 2,
+    "node": 679,
+    "kind": "OR"
+  },
+  {
+    "column": 5,
+    "position": 0,
+    "node": 88,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 5,
+    "position": 1,
+    "node": 151,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 5,
+    "position": 2,
+    "node": 211,
+    "kind": "OR"
+  },
+  {
+    "column": 5,
+    "position": 3,
+    "node": 391,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 5,
+    "position": 4,
+    "node": 454,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 5,
+    "position": 5,
+    "node": 514,
+    "kind": "OR"
+  },
+  {
+    "column": 5,
+    "position": 6,
+    "node": 87,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 5,
+    "position": 7,
+    "node": 678,
+    "kind": "OR"
+  },
+  {
+    "column": 6,
+    "position": 0,
+    "node": 89,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 6,
+    "position": 1,
+    "node": 152,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 6,
+    "position": 2,
+    "node": 206,
+    "kind": "OR"
+  },
+  {
+    "column": 6,
+    "position": 3,
+    "node": 278,
+    "kind": "OR"
+  },
+  {
+    "column": 6,
+    "position": 4,
+    "node": 392,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 6,
+    "position": 5,
+    "node": 455,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 6,
+    "position": 6,
+    "node": 509,
+    "kind": "OR"
+  },
+  {
+    "column": 6,
+    "position": 7,
+    "node": 581,
+    "kind": "OR"
+  },
+  {
+    "column": 7,
+    "position": 0,
+    "node": 90,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 7,
+    "position": 1,
+    "node": 153,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 7,
+    "position": 2,
+    "node": 216,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 7,
+    "position": 3,
+    "node": 276,
+    "kind": "OR"
+  },
+  {
+    "column": 7,
+    "position": 4,
+    "node": 393,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 7,
+    "position": 5,
+    "node": 456,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 7,
+    "position": 6,
+    "node": 519,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 7,
+    "position": 7,
+    "node": 579,
+    "kind": "OR"
+  },
+  {
+    "column": 8,
+    "position": 0,
+    "node": 91,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 8,
+    "position": 1,
+    "node": 154,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 8,
+    "position": 2,
+    "node": 217,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 8,
+    "position": 3,
+    "node": 271,
+    "kind": "OR"
+  },
+  {
+    "column": 8,
+    "position": 4,
+    "node": 314,
+    "kind": "OR"
+  },
+  {
+    "column": 8,
+    "position": 5,
+    "node": 394,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 8,
+    "position": 6,
+    "node": 457,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 8,
+    "position": 7,
+    "node": 520,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 8,
+    "position": 8,
+    "node": 574,
+    "kind": "OR"
+  },
+  {
+    "column": 8,
+    "position": 9,
+    "node": 617,
+    "kind": "OR"
+  },
+  {
+    "column": 9,
+    "position": 0,
+    "node": 95,
+    "kind": "NOT"
+  },
+  {
+    "column": 9,
+    "position": 1,
+    "node": 155,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 9,
+    "position": 2,
+    "node": 218,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 9,
+    "position": 3,
+    "node": 282,
+    "kind": "OR"
+  },
+  {
+    "column": 9,
+    "position": 4,
+    "node": 311,
+    "kind": "OR"
+  },
+  {
+    "column": 9,
+    "position": 5,
+    "node": 398,
+    "kind": "NOT"
+  },
+  {
+    "column": 9,
+    "position": 6,
+    "node": 458,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 9,
+    "position": 7,
+    "node": 521,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 9,
+    "position": 8,
+    "node": 585,
+    "kind": "OR"
+  },
+  {
+    "column": 9,
+    "position": 9,
+    "node": 614,
+    "kind": "OR"
+  },
+  {
+    "column": 10,
+    "position": 0,
+    "node": 156,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 10,
+    "position": 1,
+    "node": 219,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 10,
+    "position": 2,
+    "node": 285,
+    "kind": "OR"
+  },
+  {
+    "column": 10,
+    "position": 3,
+    "node": 648,
+    "kind": "AND"
+  },
+  {
+    "column": 10,
+    "position": 4,
+    "node": 315,
+    "kind": "AND"
+  },
+  {
+    "column": 10,
+    "position": 5,
+    "node": 459,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 10,
+    "position": 6,
+    "node": 522,
+    "kind": "MUX_XOR"
+  },
+  {
+    "column": 10,
+    "position": 7,
+    "node": 588,
+    "kind": "OR"
+  },
+  {
+    "column": 10,
+    "position": 8,
+    "node": 663,
+    "kind": "AND"
+  },
+  {
+    "column": 10,
+    "position": 9,
+    "node": 618,
+    "kind": "AND"
+  },
+  {
+    "column": 10,
+    "position": 10,
+    "node": 1,
+    "kind": "ONE"
+  }
+]

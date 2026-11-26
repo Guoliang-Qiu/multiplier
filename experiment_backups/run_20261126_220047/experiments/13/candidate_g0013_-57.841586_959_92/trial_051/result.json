@@ -1,0 +1,38 @@
+{
+  "index": 51,
+  "deletions": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "COPY",
+      [
+        [
+          6,
+          3
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      3
+    ]
+  ],
+  "seed": 731008,
+  "tag": "sparse-copy",
+  "proxy": 0.4400884587913103,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_051/candidate.py",
+  "gate_cost": 949.2,
+  "partial_product_count": 91,
+  "screen_evm": -54.19560032535291
+}

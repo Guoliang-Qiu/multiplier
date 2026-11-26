@@ -1,0 +1,3241 @@
+{
+  "seed": 10010001,
+  "start": 105471.190486018,
+  "deadline": 107271.190486018,
+  "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "parent": {
+    "gate_cost": 1021.0,
+    "evm_db": -58.22801352282732,
+    "partial_product_count": 98
+  },
+  "original_columns": [
+    [],
+    [],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      88,
+      420
+    ],
+    [
+      152,
+      234,
+      486,
+      568,
+      91,
+      425
+    ],
+    [
+      94,
+      163,
+      232,
+      428,
+      497,
+      566
+    ],
+    [
+      97,
+      166,
+      227,
+      309,
+      431,
+      500,
+      561,
+      643
+    ],
+    [
+      100,
+      169,
+      238,
+      307,
+      434,
+      503,
+      572,
+      641
+    ],
+    [
+      103,
+      172,
+      241,
+      302,
+      345,
+      437,
+      506,
+      575,
+      636,
+      679
+    ],
+    [
+      106,
+      175,
+      244,
+      313,
+      342,
+      440,
+      509,
+      578,
+      647,
+      676
+    ],
+    [
+      178,
+      247,
+      316,
+      707,
+      346,
+      512,
+      581,
+      650,
+      722,
+      680,
+      1
+    ],
+    [
+      181,
+      250,
+      319,
+      709,
+      515,
+      584,
+      653,
+      724,
+      1
+    ],
+    [
+      253,
+      322,
+      711,
+      587,
+      656,
+      726
+    ],
+    [
+      256,
+      325,
+      713,
+      590,
+      659,
+      728,
+      1
+    ],
+    [
+      328,
+      715,
+      662,
+      730
+    ],
+    [
+      331,
+      717,
+      665,
+      732,
+      1
+    ],
+    [
+      720,
+      735
+    ],
+    [],
+    []
+  ],
+  "observations": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ]
+  ],
+  "trials": [
+    {
+      "index": 0,
+      "deletions": [
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.1860512597960633,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1013,
+      "slots": 98,
+      "screen_evm": -57.619993008340025,
+      "validation_evm": -57.89789013901824,
+      "seconds": 0.023084305008524098
+    },
+    {
+      "index": 1,
+      "deletions": [
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.1860512597960633,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1012,
+      "slots": 97,
+      "screen_evm": -54.93236056738944,
+      "validation_evm": null,
+      "seconds": 0.009666600992204621
+    },
+    {
+      "index": 2,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.2481563475073682,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1011,
+      "slots": 98,
+      "screen_evm": -57.43555183234413,
+      "validation_evm": -57.853953126131955,
+      "seconds": 0.035500106008839794
+    },
+    {
+      "index": 3,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.2481563475073682,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1010,
+      "slots": 97,
+      "screen_evm": -54.98022327781581,
+      "validation_evm": null,
+      "seconds": 0.011049402004573494
+    },
+    {
+      "index": 4,
+      "deletions": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.2501300096587036,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1011,
+      "slots": 98,
+      "screen_evm": -57.53182573388485,
+      "validation_evm": -57.89166128555456,
+      "seconds": 0.04158740700222552
+    },
+    {
+      "index": 5,
+      "deletions": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.2501300096587036,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1010,
+      "slots": 97,
+      "screen_evm": -54.96272378341227,
+      "validation_evm": null,
+      "seconds": 0.00975150200247299
+    },
+    {
+      "index": 6,
+      "deletions": [
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.2666044603478645,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1013,
+      "slots": 98,
+      "screen_evm": -56.5919291167335,
+      "validation_evm": null,
+      "seconds": 0.009769801996299066
+    },
+    {
+      "index": 7,
+      "deletions": [
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.2666044603478645,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1012,
+      "slots": 97,
+      "screen_evm": -55.18494483211804,
+      "validation_evm": null,
+      "seconds": 0.011109402010333724
+    },
+    {
+      "index": 8,
+      "deletions": [
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.27108948181403714,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1014,
+      "slots": 98,
+      "screen_evm": -56.51156900103707,
+      "validation_evm": null,
+      "seconds": 0.010954701996524818
+    },
+    {
+      "index": 9,
+      "deletions": [
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.27108948181403714,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1013,
+      "slots": 97,
+      "screen_evm": -55.345078706839004,
+      "validation_evm": null,
+      "seconds": 0.010367501992732286
+    },
+    {
+      "index": 10,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.27853315393587447,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1002,
+      "slots": 97,
+      "screen_evm": -56.79221855627936,
+      "validation_evm": null,
+      "seconds": 0.005123501003254205
+    },
+    {
+      "index": 11,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.27853315393587447,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1001,
+      "slots": 96,
+      "screen_evm": -55.30067094758704,
+      "validation_evm": null,
+      "seconds": 0.005106900993268937
+    },
+    {
+      "index": 12,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.29265544787568265,
+      "compensation_proxy": 0.09235392481039839,
+      "gate_cost": 992,
+      "slots": 97,
+      "screen_evm": -55.947387389768465,
+      "validation_evm": null,
+      "seconds": 0.004898899991530925
+    },
+    {
+      "index": 13,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.29265544787568265,
+      "compensation_proxy": 0.09235392481039839,
+      "gate_cost": 991,
+      "slots": 95,
+      "screen_evm": -55.840566712647195,
+      "validation_evm": null,
+      "seconds": 0.005058499998995103
+    },
+    {
+      "index": 14,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.2983651549052741,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 1000,
+      "slots": 97,
+      "screen_evm": -56.81549677193328,
+      "validation_evm": null,
+      "seconds": 0.00512270099716261
+    },
+    {
+      "index": 15,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.2983651549052741,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 999,
+      "slots": 96,
+      "screen_evm": -55.33089964967849,
+      "validation_evm": null,
+      "seconds": 0.004981701000360772
+    },
+    {
+      "index": 16,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.3214307066143502,
+      "compensation_proxy": 0.09235392481039839,
+      "gate_cost": 990,
+      "slots": 97,
+      "screen_evm": -55.99896824018229,
+      "validation_evm": null,
+      "seconds": 0.005144299997482449
+    },
+    {
+      "index": 17,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.3214307066143502,
+      "compensation_proxy": 0.09235392481039839,
+      "gate_cost": 989,
+      "slots": 95,
+      "screen_evm": -55.76660992883748,
+      "validation_evm": null,
+      "seconds": 0.007821700986823998
+    },
+    {
+      "index": 18,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.35146214522689945,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 998,
+      "slots": 97,
+      "screen_evm": -56.797317730879755,
+      "validation_evm": null,
+      "seconds": 0.004912901000352576
+    },
+    {
+      "index": 19,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.35146214522689945,
+      "compensation_proxy": 0.09230392481039838,
+      "gate_cost": 997,
+      "slots": 96,
+      "screen_evm": -55.415851837782526,
+      "validation_evm": null,
+      "seconds": 0.005104801006382331
+    },
+    {
+      "index": 20,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.38261500946610033,
+      "compensation_proxy": 0.15442319868954069,
+      "gate_cost": 985,
+      "slots": 96,
+      "screen_evm": -54.66407664008134,
+      "validation_evm": null,
+      "seconds": 0.005193901000893675
+    },
+    {
+      "index": 21,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.38261500946610033,
+      "compensation_proxy": 0.15442319868954069,
+      "gate_cost": 979,
+      "slots": 95,
+      "screen_evm": -55.03881738234118,
+      "validation_evm": null,
+      "seconds": 0.004895899997791275
+    },
+    {
+      "index": 22,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.4039342079056453,
+      "compensation_proxy": 0.13049836925484284,
+      "gate_cost": 1005,
+      "slots": 97,
+      "screen_evm": -54.64918604818125,
+      "validation_evm": null,
+      "seconds": 0.004959201003657654
+    },
+    {
+      "index": 23,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.4039342079056453,
+      "compensation_proxy": 0.13049836925484284,
+      "gate_cost": 997,
+      "slots": 96,
+      "screen_evm": -55.217921147328795,
+      "validation_evm": null,
+      "seconds": 0.00525390099210199
+    },
+    {
+      "index": 24,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.5225779505627075,
+      "compensation_proxy": 0.1620681791963633,
+      "gate_cost": 995,
+      "slots": 96,
+      "screen_evm": -52.850955971409626,
+      "validation_evm": null,
+      "seconds": 0.005003101003239863
+    },
+    {
+      "index": 25,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.5225779505627075,
+      "compensation_proxy": 0.1620681791963633,
+      "gate_cost": 990,
+      "slots": 95,
+      "screen_evm": -53.895728561581265,
+      "validation_evm": null,
+      "seconds": 0.005008801002986729
+    },
+    {
+      "index": 26,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ],
+        [
+          6,
+          "OBS",
+          [
+            8,
+            4
+          ]
+        ]
+      ],
+      "proxy": -0.6242428207729969,
+      "compensation_proxy": 0.1808042172080592,
+      "gate_cost": 1011,
+      "slots": 98,
+      "screen_evm": -54.13899626466318,
+      "validation_evm": null,
+      "seconds": 0.005232401003013365
+    },
+    {
+      "index": 27,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.6242428207729969,
+      "compensation_proxy": 0.1808042172080592,
+      "gate_cost": 1001,
+      "slots": 96,
+      "screen_evm": -53.2393492163315,
+      "validation_evm": null,
+      "seconds": 0.004930301001877524
+    },
+    {
+      "index": 28,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "ONE",
+          null
+        ],
+        [
+          6,
+          "OBS",
+          [
+            8,
+            2
+          ]
+        ]
+      ],
+      "proxy": -0.705819026177155,
+      "compensation_proxy": 0.1876877454731664,
+      "gate_cost": 1011,
+      "slots": 98,
+      "screen_evm": -54.81945359665025,
+      "validation_evm": null,
+      "seconds": 0.0052458010031841695
+    },
+    {
+      "index": 29,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.705819026177155,
+      "compensation_proxy": 0.1876877454731664,
+      "gate_cost": 1001,
+      "slots": 96,
+      "screen_evm": -53.78015276878807,
+      "validation_evm": null,
+      "seconds": 0.0052166009991196916
+    },
+    {
+      "index": 30,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            5,
+            0
+          ]
+        ]
+      ],
+      "proxy": -1.3651014997161939,
+      "compensation_proxy": 0.511046054440028,
+      "gate_cost": 997,
+      "slots": 97,
+      "screen_evm": -49.86147161653839,
+      "validation_evm": null,
+      "seconds": 0.004962601000443101
+    },
+    {
+      "index": 31,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": -1.3651014997161939,
+      "compensation_proxy": 0.511046054440028,
+      "gate_cost": 993,
+      "slots": 95,
+      "screen_evm": -47.978902172771534,
+      "validation_evm": null,
+      "seconds": 0.004954300995450467
+    },
+    {
+      "index": 32,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "ONE",
+          null
+        ],
+        [
+          6,
+          "OBS",
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "proxy": -2.3387897488758647,
+      "compensation_proxy": 1.2563141343620554,
+      "gate_cost": 1004,
+      "slots": 98,
+      "screen_evm": -46.27280117888118,
+      "validation_evm": null,
+      "seconds": 0.005540700993151404
+    },
+    {
+      "index": 33,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "compensation": [],
+      "proxy": -2.3387897488758647,
+      "compensation_proxy": 1.2563141343620554,
+      "gate_cost": 987,
+      "slots": 95,
+      "screen_evm": -42.82648142785949,
+      "validation_evm": null,
+      "seconds": 0.005186501002754085
+    },
+    {
+      "index": 34,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.1945357663316557,
+      "compensation_proxy": 0.12283815970318591,
+      "gate_cost": 946,
+      "slots": 93,
+      "screen_evm": -53.81510277851036,
+      "validation_evm": null,
+      "seconds": 0.0051981010037707165
+    },
+    {
+      "index": 35,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.1945357663316557,
+      "compensation_proxy": 0.12283815970318591,
+      "gate_cost": 941,
+      "slots": 92,
+      "screen_evm": -54.18286551073491,
+      "validation_evm": null,
+      "seconds": 0.005257001001155004
+    },
+    {
+      "index": 36,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.22770571603235523,
+      "compensation_proxy": 0.1325695193523087,
+      "gate_cost": 968,
+      "slots": 94,
+      "screen_evm": -51.91151320259625,
+      "validation_evm": null,
+      "seconds": 0.0057580010034143925
+    },
+    {
+      "index": 37,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.22770571603235523,
+      "compensation_proxy": 0.1325695193523087,
+      "gate_cost": 963,
+      "slots": 93,
+      "screen_evm": -55.199831681475224,
+      "validation_evm": null,
+      "seconds": 0.0054015009955037385
+    },
+    {
+      "index": 38,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.2676788699017113,
+      "compensation_proxy": 0.09680080590201633,
+      "gate_cost": 981,
+      "slots": 96,
+      "screen_evm": -53.19336740080569,
+      "validation_evm": null,
+      "seconds": 0.005385900003602728
+    },
+    {
+      "index": 39,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.2676788699017113,
+      "compensation_proxy": 0.09680080590201633,
+      "gate_cost": 970,
+      "slots": 94,
+      "screen_evm": -55.79532145886312,
+      "validation_evm": null,
+      "seconds": 0.005071801002486609
+    },
+    {
+      "index": 40,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.4000457573445601,
+      "compensation_proxy": 0.1408998068766752,
+      "gate_cost": 977,
+      "slots": 95,
+      "screen_evm": -52.57991492367982,
+      "validation_evm": null,
+      "seconds": 0.0051535009988583624
+    },
+    {
+      "index": 41,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.4000457573445601,
+      "compensation_proxy": 0.1408998068766752,
+      "gate_cost": 972,
+      "slots": 94,
+      "screen_evm": -54.43141621554554,
+      "validation_evm": null,
+      "seconds": 0.005397101005655713
+    },
+    {
+      "index": 42,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "OBS",
+          [
+            6,
+            5
+          ]
+        ],
+        [
+          4,
+          "OBS",
+          [
+            6,
+            1
+          ]
+        ]
+      ],
+      "proxy": -0.4877459909155042,
+      "compensation_proxy": 0.1590919121398331,
+      "gate_cost": 978,
+      "slots": 96,
+      "screen_evm": -52.27088688925468,
+      "validation_evm": null,
+      "seconds": 0.005179600993869826
+    },
+    {
+      "index": 43,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.4877459909155042,
+      "compensation_proxy": 0.1590919121398331,
+      "gate_cost": 962,
+      "slots": 93,
+      "screen_evm": -53.087128442284815,
+      "validation_evm": null,
+      "seconds": 0.004974900992237963
+    },
+    {
+      "index": 44,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.571905007944854,
+      "compensation_proxy": 0.18488560122365374,
+      "gate_cost": 960,
+      "slots": 94,
+      "screen_evm": -52.69322353383997,
+      "validation_evm": null,
+      "seconds": 0.005362601004890166
+    },
+    {
+      "index": 45,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.571905007944854,
+      "compensation_proxy": 0.18488560122365374,
+      "gate_cost": 951,
+      "slots": 92,
+      "screen_evm": -52.18575851157796,
+      "validation_evm": null,
+      "seconds": 0.0050413009885232896
+    },
+    {
+      "index": 46,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            6,
+            1
+          ]
+        ]
+      ],
+      "proxy": -0.6398330686473649,
+      "compensation_proxy": 0.17695126886497928,
+      "gate_cost": 992,
+      "slots": 96,
+      "screen_evm": -52.71930237169272,
+      "validation_evm": null,
+      "seconds": 0.005218201011302881
+    },
+    {
+      "index": 47,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.6398330686473649,
+      "compensation_proxy": 0.17695126886497928,
+      "gate_cost": 980,
+      "slots": 94,
+      "screen_evm": -52.17753240455798,
+      "validation_evm": null,
+      "seconds": 0.0053087010019226
+    },
+    {
+      "index": 48,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            7,
+            4
+          ]
+        ]
+      ],
+      "proxy": -0.7441559004969429,
+      "compensation_proxy": 0.1962769267597161,
+      "gate_cost": 976,
+      "slots": 95,
+      "screen_evm": -54.68493990361985,
+      "validation_evm": null,
+      "seconds": 0.00513020099606365
+    },
+    {
+      "index": 49,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.7441559004969429,
+      "compensation_proxy": 0.1962769267597161,
+      "gate_cost": 971,
+      "slots": 93,
+      "screen_evm": -51.22312334314095,
+      "validation_evm": null,
+      "seconds": 0.005057300993939862
+    },
+    {
+      "index": 50,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          5,
+          "OBS",
+          [
+            7,
+            4
+          ]
+        ]
+      ],
+      "proxy": -0.7626804210171272,
+      "compensation_proxy": 0.18932156613593445,
+      "gate_cost": 989,
+      "slots": 96,
+      "screen_evm": -52.62935478074354,
+      "validation_evm": null,
+      "seconds": 0.0055175009911181405
+    },
+    {
+      "index": 51,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.7626804210171272,
+      "compensation_proxy": 0.18932156613593445,
+      "gate_cost": 972,
+      "slots": 93,
+      "screen_evm": -51.58012949421579,
+      "validation_evm": null,
+      "seconds": 0.008290001002023928
+    },
+    {
+      "index": 52,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.8523261401095745,
+      "compensation_proxy": 0.2147193000540631,
+      "gate_cost": 968,
+      "slots": 94,
+      "screen_evm": -53.939251079942494,
+      "validation_evm": null,
+      "seconds": 0.005536401004064828
+    },
+    {
+      "index": 53,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.8523261401095745,
+      "compensation_proxy": 0.2147193000540631,
+      "gate_cost": 959,
+      "slots": 92,
+      "screen_evm": -49.8955849379633,
+      "validation_evm": null,
+      "seconds": 0.005660401002387516
+    },
+    {
+      "index": 54,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            4,
+            0
+          ]
+        ]
+      ],
+      "proxy": -1.4288715472743203,
+      "compensation_proxy": 0.48900962656478436,
+      "gate_cost": 987,
+      "slots": 96,
+      "screen_evm": -50.19145220949963,
+      "validation_evm": null,
+      "seconds": 0.005785401008324698
+    },
+    {
+      "index": 55,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": -1.4288715472743203,
+      "compensation_proxy": 0.48900962656478436,
+      "gate_cost": 980,
+      "slots": 94,
+      "screen_evm": -46.978123470505054,
+      "validation_evm": null,
+      "seconds": 0.005374700995162129
+    },
+    {
+      "index": 56,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "proxy": -1.8266970014428323,
+      "compensation_proxy": 1.1018763906973381,
+      "gate_cost": 993,
+      "slots": 97,
+      "screen_evm": -47.00658488380589,
+      "validation_evm": null,
+      "seconds": 0.005541301012272015
+    },
+    {
+      "index": 57,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "compensation": [],
+      "proxy": -1.8266970014428323,
+      "compensation_proxy": 1.1018763906973381,
+      "gate_cost": 974,
+      "slots": 94,
+      "screen_evm": -43.72436017539417,
+      "validation_evm": null,
+      "seconds": 0.005448800991871394
+    },
+    {
+      "index": 58,
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "compensation": [
+        [
+          8,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "OBS",
+          [
+            8,
+            3
+          ]
+        ],
+        [
+          4,
+          "OBS",
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "proxy": -2.5922564266717503,
+      "compensation_proxy": 1.1807933010287222,
+      "gate_cost": 981,
+      "slots": 95,
+      "screen_evm": -46.18822000641033,
+      "validation_evm": null,
+      "seconds": 0.004955601005349308
+    },
+    {
+      "index": 59,
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "compensation": [],
+      "proxy": -2.5922564266717503,
+      "compensation_proxy": 1.1807933010287222,
+      "gate_cost": 953,
+      "slots": 92,
+      "screen_evm": -41.1315324241816,
+      "validation_evm": null,
+      "seconds": 0.005022001001634635
+    },
+    {
+      "index": 60,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "compensation": [
+        [
+          8,
+          "ONE",
+          null
+        ],
+        [
+          6,
+          "OBS",
+          [
+            8,
+            5
+          ]
+        ],
+        [
+          5,
+          "OBS",
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "proxy": -3.101519512849139,
+      "compensation_proxy": 3.824723003757767,
+      "gate_cost": 981,
+      "slots": 96,
+      "screen_evm": -41.591516104495,
+      "validation_evm": null,
+      "seconds": 0.00497240100230556
+    },
+    {
+      "index": 61,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "compensation": [],
+      "proxy": -3.101519512849139,
+      "compensation_proxy": 3.824723003757767,
+      "gate_cost": 967,
+      "slots": 93,
+      "screen_evm": -38.219334670307255,
+      "validation_evm": null,
+      "seconds": 0.0049298010126221925
+    },
+    {
+      "index": 62,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "compensation": [
+        [
+          9,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            5,
+            5
+          ]
+        ],
+        [
+          4,
+          "OBS",
+          [
+            5,
+            5
+          ]
+        ]
+      ],
+      "proxy": -4.075483058918592,
+      "compensation_proxy": 5.705723247422484,
+      "gate_cost": 970,
+      "slots": 95,
+      "screen_evm": -39.62910288927183,
+      "validation_evm": null,
+      "seconds": 0.005274000999634154
+    },
+    {
+      "index": 63,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          7
+        ]
+      ],
+      "compensation": [],
+      "proxy": -4.075483058918592,
+      "compensation_proxy": 5.705723247422484,
+      "gate_cost": 962,
+      "slots": 92,
+      "screen_evm": -35.998555087571155,
+      "validation_evm": null,
+      "seconds": 0.00497530099528376
+    },
+    {
+      "index": 64,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          9,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "NOT",
+          [
+            5,
+            3
+          ]
+        ]
+      ],
+      "proxy": -4.721185624345689,
+      "compensation_proxy": 4.6234364053172206,
+      "gate_cost": 976,
+      "slots": 95,
+      "screen_evm": -40.690956714589134,
+      "validation_evm": null,
+      "seconds": 0.0048668009985703975
+    },
+    {
+      "index": 65,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -4.721185624345689,
+      "compensation_proxy": 4.6234364053172206,
+      "gate_cost": 969,
+      "slots": 93,
+      "screen_evm": -35.24707910289135,
+      "validation_evm": null,
+      "seconds": 0.005116501008160412
+    },
+    {
+      "index": 66,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "ONE",
+          null
+        ],
+        [
+          4,
+          "OBS",
+          [
+            7,
+            4
+          ]
+        ]
+      ],
+      "proxy": -0.3410952098516844,
+      "compensation_proxy": 0.16800090336790327,
+      "gate_cost": 937,
+      "slots": 93,
+      "screen_evm": -55.00079135053244,
+      "validation_evm": null,
+      "seconds": 0.004814001003978774
+    },
+    {
+      "index": 67,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.3410952098516844,
+      "compensation_proxy": 0.16800090336790327,
+      "gate_cost": 917,
+      "slots": 90,
+      "screen_evm": -51.582005698077026,
+      "validation_evm": null,
+      "seconds": 0.004764800993143581
+    },
+    {
+      "index": 68,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.4653486479713481,
+      "compensation_proxy": 0.23669049888447247,
+      "gate_cost": 894,
+      "slots": 89,
+      "screen_evm": -52.598415925647124,
+      "validation_evm": null,
+      "seconds": 0.005239500998868607
+    },
+    {
+      "index": 69,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.4653486479713481,
+      "compensation_proxy": 0.23669049888447247,
+      "gate_cost": 894,
+      "slots": 88,
+      "screen_evm": -49.213437520528664,
+      "validation_evm": null,
+      "seconds": 0.004785999990417622
+    },
+    {
+      "index": 70,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ]
+      ],
+      "proxy": -0.7230809875400164,
+      "compensation_proxy": 0.2441984179877863,
+      "gate_cost": 930,
+      "slots": 91,
+      "screen_evm": -52.15606139245568,
+      "validation_evm": null,
+      "seconds": 0.004727200997876935
+    },
+    {
+      "index": 71,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.7230809875400164,
+      "compensation_proxy": 0.2441984179877863,
+      "gate_cost": 930,
+      "slots": 90,
+      "screen_evm": -49.654346717853954,
+      "validation_evm": null,
+      "seconds": 0.004967100991052575
+    },
+    {
+      "index": 72,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          4,
+          "OBS",
+          [
+            7,
+            5
+          ]
+        ]
+      ],
+      "proxy": -0.8683483739626046,
+      "compensation_proxy": 0.3078644511261878,
+      "gate_cost": 918,
+      "slots": 91,
+      "screen_evm": -52.087483886107904,
+      "validation_evm": null,
+      "seconds": 0.005070600003818981
+    },
+    {
+      "index": 73,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": -0.8683483739626046,
+      "compensation_proxy": 0.3078644511261878,
+      "gate_cost": 909,
+      "slots": 88,
+      "screen_evm": -46.963667873410714,
+      "validation_evm": null,
+      "seconds": 0.004784600998391397
+    },
+    {
+      "index": 74,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          5,
+          "OBS",
+          [
+            7,
+            4
+          ]
+        ]
+      ],
+      "proxy": -1.1906404244274271,
+      "compensation_proxy": 0.3617143536603009,
+      "gate_cost": 950,
+      "slots": 93,
+      "screen_evm": -51.53990144946333,
+      "validation_evm": null,
+      "seconds": 0.005471801006933674
+    },
+    {
+      "index": 75,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -1.1906404244274271,
+      "compensation_proxy": 0.3617143536603009,
+      "gate_cost": 924,
+      "slots": 90,
+      "screen_evm": -46.19310070278419,
+      "validation_evm": null,
+      "seconds": 0.004884601003141142
+    },
+    {
+      "index": 76,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          5,
+          "OBS",
+          [
+            8,
+            4
+          ]
+        ]
+      ],
+      "proxy": -1.207710452798857,
+      "compensation_proxy": 0.36233874449850756,
+      "gate_cost": 950,
+      "slots": 93,
+      "screen_evm": -51.35403099013452,
+      "validation_evm": null,
+      "seconds": 0.005039501003921032
+    },
+    {
+      "index": 77,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": -1.207710452798857,
+      "compensation_proxy": 0.36233874449850756,
+      "gate_cost": 924,
+      "slots": 90,
+      "screen_evm": -46.14136933302723,
+      "validation_evm": null,
+      "seconds": 0.00521900100284256
+    },
+    {
+      "index": 78,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "ONE",
+          null
+        ],
+        [
+          6,
+          "ONE",
+          null
+        ],
+        [
+          5,
+          "OBS",
+          [
+            7,
+            0
+          ]
+        ]
+      ],
+      "proxy": -1.402237590869715,
+      "compensation_proxy": 0.5451786567792093,
+      "gate_cost": 925,
+      "slots": 91,
+      "screen_evm": -49.542944989673686,
+      "validation_evm": null,
+      "seconds": 0.004952900999342091
+    },
+    {
+      "index": 79,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": -1.402237590869715,
+      "compensation_proxy": 0.5451786567792093,
+      "gate_cost": 903,
+      "slots": 88,
+      "screen_evm": -43.86846103948542,
+      "validation_evm": null,
+      "seconds": 0.004867700001341291
+    }
+  ],
+  "finalists": [],
+  "ended_monotonic": 105806.919365706,
+  "selected": "verified_parent",
+  "selection_reason": "80 bounded configurations; no validation-surviving deletion/compensation candidate nondominated by complete archive",
+  "comparison_population_size": 16,
+  "full_verification": {
+    "source": "/home/guoliang/multiplier/experiments/10/candidate_g0010_0001/parent.py",
+    "gate_cost": 1021,
+    "evm_db": -58.22801352282732,
+    "partial_product_count": 98,
+    "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+    "gate_cost_command": "python gate_cost.py experiments/10/candidate_g0010_0001/parent.py",
+    "eval_command": "python eval.py experiments/10/candidate_g0010_0001/parent.py --stimulus-file /home/guoliang/multiplier/stimulus.npy",
+    "sha256": "4f3c458c9095006628ffece6f474636a5c3bbd634fea4bfd147c0cd9f65d6664"
+  }
+}

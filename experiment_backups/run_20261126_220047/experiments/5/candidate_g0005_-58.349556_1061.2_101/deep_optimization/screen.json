@@ -1,0 +1,322 @@
+[
+  {
+    "name": "parent",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "booth_low_implied_negation",
+    "gate_cost": 1061.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "col3_all_standard",
+    "gate_cost": 1070.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.42345306849622,
+    "screen_bias": 0.23962154561017363,
+    "screen_rmse": 0.2889990038445538,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "col7_or_sum",
+    "gate_cost": 1066.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -55.37713587264666,
+    "screen_bias": 0.12296710687209586,
+    "screen_rmse": 0.4104045864631416,
+    "screen_max_abs_error": 1.546875,
+    "screen_cases": 4089
+  },
+  {
+    "name": "native_xor_selector",
+    "gate_cost": 1073.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_6_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_6_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_6_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_7_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_7_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_7_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_5_7_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_5_7_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_5_7_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_6_7_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_6_7_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_6_7_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_4_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_4_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_4_4_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_5_5_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_5_5_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_5_5_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_6_6_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_6_6_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_6_6_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_7_7_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_7_7_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_7_7_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_8_18_x1x2x0",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_8_18_x2x0x1",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  },
+  {
+    "name": "reorder_8_18_x1x0x2",
+    "gate_cost": 1067.2,
+    "partial_product_count": 101,
+    "screen_evm_db": -58.40956640036186,
+    "screen_bias": 0.2454909513328442,
+    "screen_rmse": 0.2894614139415244,
+    "screen_max_abs_error": 0.59375,
+    "screen_cases": 4089
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": 14,
+  "deleted": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "compensation": [
+    [
+      7,
+      "one"
+    ],
+    [
+      5,
+      "self._and(d[0], c[0])"
+    ]
+  ],
+  "observations": [
+    "d0",
+    "d1",
+    "c0",
+    "a0"
+  ],
+  "proxy": 0.3139735676940561,
+  "uncompensated_proxy": 1.240462730705752,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0008/trials/trial_014/candidate.py",
+  "cost": 904.8,
+  "slots": 86,
+  "screen_mse": 0.3721275552671555,
+  "stage": "screen"
+}

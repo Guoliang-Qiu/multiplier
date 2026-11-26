@@ -1,0 +1,30 @@
+{
+  "trial": 4,
+  "deletions": [
+    [
+      5,
+      0
+    ]
+  ],
+  "observations": [
+    {
+      "column": 5,
+      "node": 1,
+      "kind": "ONE"
+    }
+  ],
+  "proxy": 0.09781542420387268,
+  "set_proxy": 0.19078280193824768,
+  "screen_mse": 0.22907152771949768,
+  "cost": {
+    "gate_cost": 950.2,
+    "counts": {
+      "AND": 442,
+      "NOT": 235,
+      "OR": 393,
+      "MUX_XOR": 24
+    },
+    "partial_product_count": 93
+  },
+  "path": "/home/guoliang/multiplier/experiments/3/candidate_g0003_0002/trial_004/candidate.py"
+}

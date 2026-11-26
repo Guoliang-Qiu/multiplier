@@ -1,0 +1,942 @@
+{
+  "parent_slots": 91,
+  "columns": [
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "position": 0,
+        "node": 0,
+        "kind": "ZERO"
+      },
+      {
+        "position": 1,
+        "node": 390,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 679,
+        "kind": "OR"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 88,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 151,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 211,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 391,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 4,
+        "node": 454,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 5,
+        "node": 514,
+        "kind": "OR"
+      },
+      {
+        "position": 6,
+        "node": 87,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 678,
+        "kind": "OR"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 89,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 152,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 206,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 278,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 392,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 5,
+        "node": 455,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 509,
+        "kind": "OR"
+      },
+      {
+        "position": 7,
+        "node": 581,
+        "kind": "OR"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 90,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 153,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 216,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 3,
+        "node": 276,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 393,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 5,
+        "node": 456,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 519,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 579,
+        "kind": "OR"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 91,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 154,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 217,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 3,
+        "node": 271,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 314,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 394,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 457,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 520,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 8,
+        "node": 574,
+        "kind": "OR"
+      },
+      {
+        "position": 9,
+        "node": 617,
+        "kind": "OR"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 95,
+        "kind": "NOT"
+      },
+      {
+        "position": 1,
+        "node": 155,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 218,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 3,
+        "node": 282,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 311,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 398,
+        "kind": "NOT"
+      },
+      {
+        "position": 6,
+        "node": 458,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 521,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 8,
+        "node": 585,
+        "kind": "OR"
+      },
+      {
+        "position": 9,
+        "node": 614,
+        "kind": "OR"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 156,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 219,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 285,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 648,
+        "kind": "AND"
+      },
+      {
+        "position": 4,
+        "node": 315,
+        "kind": "AND"
+      },
+      {
+        "position": 5,
+        "node": 459,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 522,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 588,
+        "kind": "OR"
+      },
+      {
+        "position": 8,
+        "node": 663,
+        "kind": "AND"
+      },
+      {
+        "position": 9,
+        "node": 618,
+        "kind": "AND"
+      },
+      {
+        "position": 10,
+        "node": 1,
+        "kind": "ONE"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 160,
+        "kind": "NOT"
+      },
+      {
+        "position": 1,
+        "node": 220,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 288,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 650,
+        "kind": "AND"
+      },
+      {
+        "position": 4,
+        "node": 463,
+        "kind": "NOT"
+      },
+      {
+        "position": 5,
+        "node": 523,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 591,
+        "kind": "OR"
+      },
+      {
+        "position": 7,
+        "node": 665,
+        "kind": "AND"
+      },
+      {
+        "position": 8,
+        "node": 1,
+        "kind": "ONE"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 221,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 291,
+        "kind": "OR"
+      },
+      {
+        "position": 2,
+        "node": 652,
+        "kind": "AND"
+      },
+      {
+        "position": 3,
+        "node": 524,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 4,
+        "node": 594,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 667,
+        "kind": "AND"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 225,
+        "kind": "NOT"
+      },
+      {
+        "position": 1,
+        "node": 294,
+        "kind": "OR"
+      },
+      {
+        "position": 2,
+        "node": 654,
+        "kind": "AND"
+      },
+      {
+        "position": 3,
+        "node": 528,
+        "kind": "NOT"
+      },
+      {
+        "position": 4,
+        "node": 597,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 669,
+        "kind": "AND"
+      },
+      {
+        "position": 6,
+        "node": 1,
+        "kind": "ONE"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 297,
+        "kind": "OR"
+      },
+      {
+        "position": 1,
+        "node": 656,
+        "kind": "AND"
+      },
+      {
+        "position": 2,
+        "node": 600,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 671,
+        "kind": "AND"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 300,
+        "kind": "NOT"
+      },
+      {
+        "position": 1,
+        "node": 658,
+        "kind": "AND"
+      },
+      {
+        "position": 2,
+        "node": 603,
+        "kind": "NOT"
+      },
+      {
+        "position": 3,
+        "node": 673,
+        "kind": "AND"
+      },
+      {
+        "position": 4,
+        "node": 1,
+        "kind": "ONE"
+      }
+    ],
+    [
+      {
+        "position": 0,
+        "node": 661,
+        "kind": "NOT"
+      },
+      {
+        "position": 1,
+        "node": 676,
+        "kind": "NOT"
+      }
+    ],
+    [],
+    []
+  ],
+  "slot_statistics": [
+    {
+      "slot": [
+        4,
+        1
+      ],
+      "weighted_mean": 5.996101364522417,
+      "weighted_std": 7.744959022404901
+    },
+    {
+      "slot": [
+        4,
+        2
+      ],
+      "weighted_mean": 12.159844054580896,
+      "weighted_std": 6.833425015434645
+    },
+    {
+      "slot": [
+        5,
+        0
+      ],
+      "weighted_mean": 12.32748538011696,
+      "weighted_std": 15.5728172263963
+    },
+    {
+      "slot": [
+        5,
+        1
+      ],
+      "weighted_mean": 12.015594541910332,
+      "weighted_std": 15.495951508234183
+    },
+    {
+      "slot": [
+        5,
+        2
+      ],
+      "weighted_mean": 11.976608187134502,
+      "weighted_std": 15.48587479996422
+    },
+    {
+      "slot": [
+        5,
+        3
+      ],
+      "weighted_mean": 12.085769980506823,
+      "weighted_std": 15.513826199700008
+    },
+    {
+      "slot": [
+        5,
+        4
+      ],
+      "weighted_mean": 12.124756335282651,
+      "weighted_std": 15.523610615416377
+    },
+    {
+      "slot": [
+        5,
+        5
+      ],
+      "weighted_mean": 12.202729044834308,
+      "weighted_std": 15.54286760199208
+    },
+    {
+      "slot": [
+        5,
+        6
+      ],
+      "weighted_mean": 11.922027290448343,
+      "weighted_std": 15.471591339618298
+    },
+    {
+      "slot": [
+        5,
+        7
+      ],
+      "weighted_mean": 20.857699805068226,
+      "weighted_std": 15.244761480713306
+    },
+    {
+      "slot": [
+        6,
+        0
+      ],
+      "weighted_mean": 23.87524366471735,
+      "weighted_std": 30.951386632787305
+    },
+    {
+      "slot": [
+        6,
+        1
+      ],
+      "weighted_mean": 24.062378167641327,
+      "weighted_std": 30.99990580060628
+    },
+    {
+      "slot": [
+        6,
+        2
+      ],
+      "weighted_mean": 25.762183235867447,
+      "weighted_std": 31.386137736540746
+    },
+    {
+      "slot": [
+        6,
+        3
+      ],
+      "weighted_mean": 21.692007797270954,
+      "weighted_std": 30.294311293516433
+    },
+    {
+      "slot": [
+        6,
+        4
+      ],
+      "weighted_mean": 23.54775828460039,
+      "weighted_std": 30.863564440687323
+    },
+    {
+      "slot": [
+        6,
+        5
+      ],
+      "weighted_mean": 24.015594541910332,
+      "weighted_std": 30.987889077522333
+    },
+    {
+      "slot": [
+        6,
+        6
+      ],
+      "weighted_mean": 25.840155945419102,
+      "weighted_std": 31.40153373998226
+    },
+    {
+      "slot": [
+        6,
+        7
+      ],
+      "weighted_mean": 22.487329434697855,
+      "weighted_std": 30.553381133943823
+    },
+    {
+      "slot": [
+        7,
+        0
+      ],
+      "weighted_mean": 48.09356725146199,
+      "weighted_std": 61.991817179497474
+    },
+    {
+      "slot": [
+        7,
+        1
+      ],
+      "weighted_mean": 47.251461988304094,
+      "weighted_std": 61.769624205354994
+    },
+    {
+      "slot": [
+        7,
+        2
+      ],
+      "weighted_mean": 48.8421052631579,
+      "weighted_std": 62.17908190980963
+    },
+    {
+      "slot": [
+        7,
+        3
+      ],
+      "weighted_mean": 48.34307992202729,
+      "weighted_std": 62.05530479880004
+    },
+    {
+      "slot": [
+        7,
+        4
+      ],
+      "weighted_mean": 47.78167641325536,
+      "weighted_std": 61.91095202010419
+    },
+    {
+      "slot": [
+        7,
+        5
+      ],
+      "weighted_mean": 48.37426900584796,
+      "weighted_std": 62.06316565321491
+    },
+    {
+      "slot": [
+        7,
+        6
+      ],
+      "weighted_mean": 47.43859649122807,
+      "weighted_std": 61.82006077172391
+    },
+    {
+      "slot": [
+        7,
+        7
+      ],
+      "weighted_mean": 47.251461988304094,
+      "weighted_std": 61.769624205354994
+    },
+    {
+      "slot": [
+        8,
+        0
+      ],
+      "weighted_mean": 94.3157894736842,
+      "weighted_std": 123.4883555693363
+    },
+    {
+      "slot": [
+        8,
+        1
+      ],
+      "weighted_mean": 93.317738791423,
+      "weighted_std": 123.21177199220874
+    },
+    {
+      "slot": [
+        8,
+        2
+      ],
+      "weighted_mean": 95.68810916179338,
+      "weighted_std": 123.85451832880308
+    },
+    {
+      "slot": [
+        8,
+        3
+      ],
+      "weighted_mean": 103.17348927875244,
+      "weighted_std": 125.56928113757672
+    },
+    {
+      "slot": [
+        8,
+        4
+      ],
+      "weighted_mean": 82.08966861598441,
+      "weighted_std": 119.48322674003188
+    },
+    {
+      "slot": [
+        8,
+        5
+      ],
+      "weighted_mean": 97.87134502923976,
+      "weighted_std": 124.40363398893491
+    },
+    {
+      "slot": [
+        8,
+        6
+      ],
+      "weighted_mean": 94.50292397660819,
+      "weighted_std": 123.53924841070999
+    },
+    {
+      "slot": [
+        8,
+        7
+      ],
+      "weighted_mean": 97.12280701754386,
+      "weighted_std": 124.21996197682627
+    },
+    {
+      "slot": [
+        8,
+        8
+      ],
+      "weighted_mean": 104.29629629629629,
+      "weighted_std": 125.7860661231085
+    },
+    {
+      "slot": [
+        8,
+        9
+      ],
+      "weighted_mean": 90.69785575048734,
+      "weighted_std": 122.44406900453995
+    },
+    {
+      "slot": [
+        9,
+        0
+      ],
+      "weighted_mean": 320.37426900584796,
+      "weighted_std": 247.77399679942752
+    },
+    {
+      "slot": [
+        9,
+        1
+      ],
+      "weighted_mean": 195.61793372319687,
+      "weighted_std": 248.77702078798148
+    },
+    {
+      "slot": [
+        9,
+        2
+      ],
+      "weighted_mean": 190.62768031189083,
+      "weighted_std": 247.5125447701503
+    },
+    {
+      "slot": [
+        9,
+        3
+      ],
+      "weighted_mean": 196.49122807017545,
+      "weighted_std": 248.9873612523417
+    },
+    {
+      "slot": [
+        9,
+        4
+      ],
+      "weighted_mean": 128.0,
+      "weighted_std": 221.70250336881628
+    },
+    {
+      "slot": [
+        9,
+        5
+      ],
+      "weighted_mean": 318.87719298245617,
+      "weighted_std": 248.1581322516894
+    },
+    {
+      "slot": [
+        9,
+        6
+      ],
+      "weighted_mean": 188.88109161793372,
+      "weighted_std": 247.04463592152692
+    },
+    {
+      "slot": [
+        9,
+        7
+      ],
+      "weighted_mean": 184.26510721247564,
+      "weighted_std": 245.74398295128688
+    },
+    {
+      "slot": [
+        9,
+        8
+      ],
+      "weighted_mean": 197.6140350877193,
+      "weighted_std": 249.25304231094537
+    },
+    {
+      "slot": [
+        9,
+        9
+      ],
+      "weighted_mean": 134.1130604288499,
+      "weighted_std": 225.12124280480242
+    },
+    {
+      "slot": [
+        10,
+        0
+      ],
+      "weighted_mean": 377.2631578947368,
+      "weighted_std": 493.9534222773452
+    },
+    {
+      "slot": [
+        10,
+        1
+      ],
+      "weighted_mean": 372.2729044834308,
+      "weighted_std": 492.5650604524275
+    },
+    {
+      "slot": [
+        10,
+        2
+      ],
+      "weighted_mean": 378.7602339181287,
+      "weighted_std": 494.3593477769468
+    },
+    {
+      "slot": [
+        10,
+        3
+      ],
+      "weighted_mean": 260.74074074074076,
+      "weighted_std": 446.1084897606056
+    },
+    {
+      "slot": [
+        10,
+        4
+      ],
+      "weighted_mean": 113.77777777777777,
+      "weighted_std": 321.812152860011
+    },
+    {
+      "slot": [
+        10,
+        5
+      ],
+      "weighted_mean": 386.99415204678365,
+      "weighted_std": 496.5053252257193
+    },
+    {
+      "slot": [
+        10,
+        6
+      ],
+      "weighted_mean": 381.25536062378166,
+      "weighted_std": 495.0250895403006
+    },
+    {
+      "slot": [
+        10,
+        7
+      ],
+      "weighted_mean": 383.5009746588694,
+      "weighted_std": 495.6127525461582
+    },
+    {
+      "slot": [
+        10,
+        8
+      ],
+      "weighted_mean": 255.7504873294347,
+      "weighted_std": 443.26085689591156
+    },
+    {
+      "slot": [
+        10,
+        9
+      ],
+      "weighted_mean": 15.22027290448343,
+      "weighted_std": 123.9108661373331
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+FINALIST 000
+{"counts": {"AND": 466, "MUX_XOR": 24, "NOT": 246, "OR": 403}, "gate_cost": 984.2, "partial_product_count": 93}
+{"avg_abs_error": 0.2622681630749916, "bias": 0.2238097832216854, "error_cases": 1038524, "error_rate": 0.9884830348440545, "evm_db": -57.845554666381005, "mae": 0.2622681630749916, "max_abs_error": 0.796875, "mse": 0.0825920236854293, "rmse": 0.3092872510171118, "runtime_seconds": 32.88668884700019, "total_cases": 1050624}
+FINALIST 001
+{"counts": {"AND": 463, "MUX_XOR": 24, "NOT": 246, "OR": 402}, "gate_cost": 980.2, "partial_product_count": 93}
+{"avg_abs_error": 0.26817387958251476, "bias": 0.22066926863226044, "error_cases": 1038524, "error_rate": 0.9884830348440545, "evm_db": -57.585383379046604, "mae": 0.26817387958251476, "max_abs_error": 0.9140625, "mse": 0.08696710221019173, "rmse": 0.3186915752718372, "runtime_seconds": 36.00928362299601, "total_cases": 1050624}
+FINALIST 002
+{"counts": {"AND": 460, "MUX_XOR": 24, "NOT": 244, "OR": 400}, "gate_cost": 975.2, "partial_product_count": 93}
+{"avg_abs_error": 0.2665835449337727, "bias": 0.22784024511861523, "error_cases": 1038524, "error_rate": 0.9884830348440545, "evm_db": -57.65392497923082, "mae": 0.2665835449337727, "max_abs_error": 0.921875, "mse": 0.08896380250449301, "rmse": 0.3161866308060842, "runtime_seconds": 33.84987104899483, "total_cases": 1050624}
+FINALIST 003
+{"counts": {"AND": 460, "MUX_XOR": 24, "NOT": 244, "OR": 400}, "gate_cost": 975.2, "partial_product_count": 93}
+{"avg_abs_error": 0.26718949435050027, "bias": 0.22716350443879066, "error_cases": 1038524, "error_rate": 0.9884830348440545, "evm_db": -57.627681534253306, "mae": 0.26718949435050027, "max_abs_error": 0.9140625, "mse": 0.08918889938739308, "rmse": 0.31714339803506963, "runtime_seconds": 31.701277656997263, "total_cases": 1050624}

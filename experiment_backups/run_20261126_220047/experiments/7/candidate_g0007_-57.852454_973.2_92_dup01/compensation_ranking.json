@@ -1,0 +1,1562 @@
+[
+  {
+    "proxy": 0.09894133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "a[0]",
+    "fanin_cost": 0,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09894133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "a[0]",
+    "fanin_cost": 0,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[4], b[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(b[0], b[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(b[0], d[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(b[1], d[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[4], b[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(b[0], b[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(b[0], d[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(b[1], d[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        1
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(d[1], d[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        1
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(d[1], d[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], a[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], b[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], c[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], d[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[5][6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[6][7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[7][7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(a[0], cols[8][9])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 4,
+    "observation": "self._or(b[3], b[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], a[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], b[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], c[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[4])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[5])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[6])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[7])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], d[8])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], cols[5][0])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], cols[5][1])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], cols[5][2])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  },
+  {
+    "proxy": 0.09914133450692161,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "column": 5,
+    "observation": "self._or(a[0], cols[5][3])",
+    "fanin_cost": 1,
+    "proxy_mse": 0.09894133450692161
+  }
+]

@@ -1,0 +1,244 @@
+"""Deterministic bounded partial-product search; persistent monotonic deadline."""
+import json, time, random, importlib.util, sys, math
+from pathlib import Path
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+CLOCK = HERE / 'deadline.json'
+if not CLOCK.exists():
+    start = time.monotonic()
+    deadline = start + 30 * 60
+    CLOCK.write_text(json.dumps({'start': start, 'deadline': deadline, 'budget_seconds': 1800}) + '\n')
+else:
+    saved = json.loads(CLOCK.read_text())
+    start, deadline = saved['start'], saved['deadline']
+ROOT = HERE.parents[2]
+if str(ROOT) not in sys.path: sys.path.insert(0, str(ROOT))
+if str(ROOT.parent) not in sys.path: sys.path.insert(0, str(ROOT.parent))
+if str(ROOT.parent / 'open_question_solver') not in sys.path: sys.path.insert(0, str(ROOT.parent / 'open_question_solver'))
+import eval as evaluator
+PARENT = HERE / 'parent.py'
+SOURCE = PARENT.read_text()
+mod = evaluator.load_module(PARENT)
+Parent = mod.Candidate
+samples = evaluator.load_stimulus(ROOT / 'stimulus.npy', num_inputs=4)
+# Deterministic disjoint screening and validation selections, without substitute stimuli.
+screen = samples[::263][:4096]
+validation = samples[19::41][:16384]
+
+def vectors(circuit, data, extra=()):
+    """Vectorized exact node semantics on selected rows of the fixed workload."""
+    values = [None] * len(circuit.nodes)
+    values[0] = np.zeros(len(data), dtype=np.bool_)
+    values[1] = np.ones(len(data), dtype=np.bool_)
+    for i, node in enumerate(circuit.input_ids):
+        values[node] = (data[:, i // 9] >> (i % 9) & 1).astype(np.bool_)
+    for i, node in enumerate(circuit.nodes):
+        if values[i] is not None: continue
+        p = node.inputs
+        if node.kind == 'AND': v = values[p[0]] & values[p[1]]
+        elif node.kind == 'OR': v = values[p[0]] | values[p[1]]
+        elif node.kind == 'NOT': v = ~values[p[0]]
+        elif node.kind == 'XOR': v = values[p[0]] ^ values[p[1]]
+        elif node.kind == 'MUX_XOR': v = values[p[4]] ^ ((values[p[0]] & values[p[1]]) | (values[p[2]] & values[p[3]]))
+        else: raise ValueError((i,node.kind))
+        values[i] = v
+    raw = np.zeros(len(data), dtype=np.int64)
+    for i, node in enumerate(circuit.output_ids): raw |= values[node].astype(np.int64) << i
+    raw -= (raw >= 1 << 18) * (1 << 19)
+    return raw, [values[n] for n in extra]
+
+def score(raw, data):
+    reference = (data[:,0] * data[:,1] + data[:,2] * data[:,3]).astype(np.float64) / 128
+    err = reference - np.floor(raw / 128 + .5)
+    return float(np.mean(err * err))
+
+# Freeze and inspect the ORIGINAL pre-compression matrix: no new slot indexes.
+probe = Parent()
+a,b,c,d,z,o = probe.setup()
+original = probe._product_columns(a,b,c,d,z,o)
+original_slots = [(col,pos,node) for col in range(4,11) for pos,node in enumerate(original[col])]
+inspection = {str(c): [{'position':p,'node':n,'kind':probe.nodes[n].kind} for cc,p,n in original_slots if cc==c] for c in range(11)}
+(HERE / 'columns.json').write_text(json.dumps(inspection,indent=2) + '\n')
+parent_circuit = Parent()._build_circuit()
+parent_cost = parent_circuit.gatecost().total
+parent_raw, _ = vectors(parent_circuit, screen)
+parent_score = score(parent_raw,screen)
+raw_node, node_values = vectors(probe,screen, [n for _,_,n in original_slots])
+slot_features = { (c,p): v for (c,p,n),v in zip(original_slots,node_values) }
+# Weighted signed contribution, residual bias and variance, quantization-boundary crossings.
+slot_ranking = []
+for c,p,n in original_slots:
+    v=slot_features[c,p]; w=1 << c
+    bias=float(v.mean()*w)
+    slot_ranking.append({'slot':[c,p], 'node':n, 'weighted_mean':bias,
+                         'weighted_std':float(v.std()*w),
+                         'boundary_crossings':int(np.count_nonzero(((parent_raw & 127) + 64 >=128) & v))})
+slot_ranking.sort(key=lambda x:(x['slot'][0],-x['weighted_std'],x['slot'][1]))
+(HERE / 'slot_ranking.json').write_text(json.dumps(slot_ranking,indent=2)+'\n')
+
+# Expressions are combinations of original semantic bits or retained input leaves.
+# The original column index of a bit is stable even if the subsequently mutated
+# pre-compression matrix has different lengths.
+def expression(code, columns, inputs):
+    op, left, right = code
+    def bit(spec):
+        if spec[0]=='slot': return columns[spec[1]][spec[2]]
+        if spec[0]=='input': return inputs[spec[1]][spec[2]]
+        if spec[0]=='const': return spec[1]
+        raise ValueError(spec)
+    l=bit(left)
+    if op=='bit': return l
+    if op=='not': return self._not(l)  # replaced in generate_source
+    raise ValueError(code)
+
+def create_trial(deletions, compensation):
+    removed = tuple(sorted(set(map(tuple,deletions))))
+    additions = tuple(compensation)  # (column, operation, left, right)
+    class Trial(Parent):
+        def _product_columns(self, a,b,c,d,zero,one):
+            columns=Parent._product_columns(self,a,b,c,d,zero,one)
+            buses=(a,b,c,d)
+            observed={('slot',col,pos):columns[col][pos] for col,pos in removed}
+            for col,op,left,right in additions:
+                for x in (left,right):
+                    if x and x[0]=='slot' and x not in observed: observed[x]=columns[x[1]][x[2]]
+            for col,pos in sorted(removed,reverse=True): del columns[col][pos]
+            def get(spec):
+                if spec[0]=='slot': return observed[spec]
+                if spec[0]=='input': return buses[spec[1]][spec[2]]
+                if spec[0]=='const': return one if spec[1] else zero
+                raise ValueError(spec)
+            for col,op,left,right in additions:
+                x=get(left)
+                if op=='bit': y=x
+                elif op=='not': y=self._not(x)
+                elif op=='and': y=self._and(x,get(right))
+                elif op=='or': y=self._or(x,get(right))
+                elif op=='xor': y=self._xor(x,get(right))
+                else: raise ValueError(op)
+                columns[col].append(y)
+            return columns
+    return Trial()._build_circuit()
+
+def generate_source(deletions,compensation):
+    """Insert only local weighted-slot changes before the parent's return."""
+    original_method=SOURCE.rfind('        return columns\n',0,SOURCE.index('\ndef build_circuit():'))
+    assert original_method>=0
+    body='        # Local original-column-slot removal, followed by weighted Boolean compensation.\n'
+    body+='        _original = {(col, pos): columns[col][pos] for col, pos in '+repr(tuple(sorted(set(deletions))))+'}\n'
+    observation=sorted({x for _,_,left,right in compensation for x in (left,right) if x and x[0]=='slot' and (x[1],x[2]) not in deletions})
+    for x in observation: body+='        _original['+repr((x[1],x[2]))+'] = columns['+str(x[1])+']['+str(x[2])+']\n'
+    for c,p in sorted(set(deletions),reverse=True): body+=f'        del columns[{c}][{p}]\n'
+    def make(x):
+        if x[0]=='slot': return f'_original[{(x[1],x[2])!r}]'
+        if x[0]=='input': return f'({"abcd"[x[1]]}[{x[2]}])'
+        if x[0]=='const': return 'one' if x[1] else 'zero'
+    for c,op,left,right in compensation:
+        arg=make(left)
+        val=arg if op=='bit' else f'self._{op}({arg}'+ (f', {make(right)}' if op not in ('not',) else '') + ')'
+        body+=f'        columns[{c}].append({val})\n'
+    return SOURCE[:original_method]+body+SOURCE[original_method:]
+
+def eligible(cost,evm,slots,population):
+    return evm < -57.6 and not any(x[0]<=cost+1e-8 and x[1]<=evm+1e-8 and x[2]<=slots and (x[0]<cost-1e-8 or x[1]<evm-1e-8 or x[2]<slots) for x in population)
+
+def population():
+    paths=list((ROOT/'generations').glob('*/candidate*.json'))
+    result=[]
+    for path in paths:
+        try:
+            info=json.loads(path.read_text())
+            obj=info.get('objectives')
+            if obj and len(obj)==3: result.append(tuple(map(float,obj)))
+        except (ValueError,TypeError): pass
+    archive=ROOT/'generations/pareto_archive/archive.json'
+    result += [tuple(r['objectives']) for r in json.loads(archive.read_text())['records']]
+    return result
+
+if __name__=='__main__':
+    print(json.dumps({'start':start,'deadline':deadline,'remaining':deadline-time.monotonic(),'parent_cost':parent_cost,'parent_slots':parent_circuit.partial_product_count,'parent_screen_mse':parent_score,'original_slots':len(original_slots)}))
+    rng=random.Random(260805)
+    pop=population(); records=[]; seen=set()
+    # Greedy seed, contiguous blocks, sparse bias-ranked slots, repeated signals,
+    # diverse seeded restarts and backward pruning are all deterministic.
+    available=[(c,p) for c,p,_ in original_slots]
+    biases={(c,p):r['weighted_mean'] for r in slot_ranking for c,p in [r['slot']]}
+    node_groups={}
+    for c,p,n in original_slots: node_groups.setdefault(n,[]).append((c,p))
+    ranked=sorted(available,key=lambda x:(abs(biases[x]),x[0],x[1]))
+    groups=[]
+    for k in (1,2,3,4,5,6,8,10,12,16,20,24):
+        groups.extend([ranked[:k],list(reversed(ranked))[:k]])
+        for col in (4,5,6,7,8,9,10):
+            choices=[x for x in available if x[0] in range(col,min(11,col+3))]
+            groups.append(choices[:k]); groups.append(choices[-k:])
+        for shift in range(3):
+            shuffled=ranked[:]; rng.shuffle(shuffled)
+            groups.append(shuffled[shift:shift+k])
+    groups.extend(g for g in node_groups.values() if len(g)>1)
+    best_score=parent_score; best_record=None
+    manifest={'clock':{'start':start,'deadline':deadline},'seed':260805,
+              'screen_size':len(screen),'validation_size':len(validation),
+              'parent':{'gate_cost':parent_cost,'slots':parent_circuit.partial_product_count,'screen_mse':parent_score,'full_evm_db':-57.71198998619433},
+              'population_size':len(pop),'trials':records}
+    (HERE/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    for group in groups:
+        if time.monotonic()+60>=deadline or len(records)>=80: break
+        removed=tuple(sorted(set(group)))
+        if not removed or len(removed)>24 or removed in seen: continue
+        seen.add(removed)
+        # Analytic residual + rounded-boundary proxy, followed by vectorized
+        # real-circuit screening. Greedy observation search uses original slots,
+        # constant and selected primary input bits, allowing repeated columns.
+        residual=np.zeros(len(screen),dtype=np.int64)
+        for c,p in removed: residual-=slot_features[c,p].astype(np.int64)*(1<<c)
+        compensation=[]
+        candidates=[('slot',c,p) for c,p in removed]
+        candidates += [('input',bus,bit) for bus in range(4) for bit in (0,1,2,3,4)]
+        candidates += [('const',1)]
+        predicted=parent_raw+residual
+        original_distance=score(predicted,screen)
+        current_distance=original_distance
+        for step in range(min(8,max(1,(len(removed)+2)//3))):
+            if time.monotonic()+60>=deadline: break
+            best=None
+            for column in range(4,11):
+                for spec in candidates:
+                    if spec[0]=='slot': feature=slot_features[spec[1],spec[2]]
+                    elif spec[0]=='input': feature=(screen[:,spec[1]]>>spec[2]&1).astype(np.bool_)
+                    else: feature=np.ones(len(screen),dtype=np.bool_)
+                    for neg in (False,True):
+                        if spec[0]=='const' and neg: continue
+                        v=(~feature if neg else feature).astype(np.int64)*(1<<column)
+                        error=score(predicted+v,screen)
+                        penalty=(.000006 if spec[0]=='slot' else .00001) + .00001*(step+1)
+                        if error+penalty<current_distance and (best is None or error+penalty<best[0]):
+                            best=(error+penalty,error,column,spec,neg,v)
+            if best is None: break
+            _,current_distance,column,spec,neg,v=best
+            compensation.append((column,'not' if neg else 'bit',spec,None))
+            predicted=predicted+v
+        try:
+            circuit=create_trial(removed,compensation)
+            cost=circuit.gatecost().total; slots=circuit.partial_product_count
+            raw,_=vectors(circuit,screen)
+            mse=score(raw,screen)
+            proxy=mse+max(0,cost-parent_cost)*.000002+slots*.000001
+            rec={'index':len(records),'deletions':removed,'observations':sorted({str(x) for _,_,x,_ in compensation}),
+                 'compensation':compensation,'gate_cost':cost,'slots':slots,
+                 'proxy_analytic_mse':current_distance,'screen_mse':mse,'proxy':proxy,
+                 'seed':260805,'remaining_seconds':deadline-time.monotonic()}
+            records.append(rec)
+            if mse < parent_score*1.09 and cost<parent_cost+15 and slots<=parent_circuit.partial_product_count:
+                raw_val,_=vectors(circuit,validation)
+                rec['validation_mse']=score(raw_val,validation)
+                if mse<best_score and rec['validation_mse']<score(vectors(parent_circuit,validation)[0],validation)*1.025:
+                    best_score=mse; best_record=rec
+                    (HERE/'best.py').write_text(generate_source(removed,compensation))
+                    (HERE/'best.json').write_text(json.dumps(rec,indent=2)+'\n')
+            if len(records)%8==0: print('trial',len(records),'best',best_score,'remaining',round(deadline-time.monotonic()),flush=True)
+        except Exception as exc:
+            records.append({'deletions':removed,'error':repr(exc)})
+        (HERE/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    print(json.dumps({'trials':len(records),'best':best_record,'remaining':deadline-time.monotonic()},default=str))

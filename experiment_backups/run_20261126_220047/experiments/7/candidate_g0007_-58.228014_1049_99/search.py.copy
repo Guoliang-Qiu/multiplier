@@ -1,0 +1,19 @@
+"""Deterministic bounded wide partial-product deletion search.
+
+The persistent monotonic deadline is created at first invocation, never reset.
+"""
+import json
+import time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CLOCK = HERE / 'search_clock.json'
+if CLOCK.exists():
+    clock = json.loads(CLOCK.read_text())
+else:
+    start = time.monotonic()
+    clock = {'start': start, 'deadline': start + 30 * 60, 'budget_seconds': 1800}
+    CLOCK.write_text(json.dumps(clock, indent=2) + '\n')
+
+if __name__ == '__main__':
+    print(json.dumps({**clock, 'remaining': clock['deadline'] - time.monotonic()}))

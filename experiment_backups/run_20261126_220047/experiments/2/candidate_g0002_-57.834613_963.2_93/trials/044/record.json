@@ -1,0 +1,49 @@
+{
+  "index": 44,
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ]
+  ],
+  "observations": [],
+  "compensation": [
+    {
+      "column": 8,
+      "node": null,
+      "original_slot": null
+    },
+    {
+      "column": 5,
+      "node": null,
+      "original_slot": null
+    },
+    {
+      "column": 4,
+      "node": null,
+      "original_slot": null
+    }
+  ],
+  "proxy_uncompensated": 4.678240049197842,
+  "proxy_compensated_mse": 2.123288107291837,
+  "source": "/home/guoliang/multiplier/experiments/2/candidate_g0002_0001/trials/044/candidate.py",
+  "gate_cost": 909.2,
+  "partial_product_count": 91,
+  "subset_evm_db": -43.45370257125165
+}

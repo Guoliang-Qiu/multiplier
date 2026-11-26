@@ -1,0 +1,50 @@
+{
+  "number": 38,
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "compensations": [
+    [
+      5,
+      "one",
+      null
+    ],
+    [
+      4,
+      "one",
+      null
+    ],
+    [
+      3,
+      "one",
+      null
+    ]
+  ],
+  "proxy": [
+    0.08829918503761292,
+    0.025905609130859375,
+    -37.51953125
+  ],
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0007/trial_038/candidate.py",
+  "small_mse": 0.20053520798683167,
+  "status": "small_reject"
+}

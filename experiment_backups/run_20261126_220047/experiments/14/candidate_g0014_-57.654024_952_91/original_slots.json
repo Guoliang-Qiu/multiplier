@@ -1,0 +1,679 @@
+{
+  "columns": [
+    {
+      "column": 0,
+      "nodes": [],
+      "count": 0
+    },
+    {
+      "column": 1,
+      "nodes": [],
+      "count": 0
+    },
+    {
+      "column": 2,
+      "nodes": [],
+      "count": 0
+    },
+    {
+      "column": 3,
+      "nodes": [],
+      "count": 0
+    },
+    {
+      "column": 4,
+      "nodes": [
+        683,
+        714,
+        226,
+        717,
+        1
+      ],
+      "count": 5
+    },
+    {
+      "column": 5,
+      "nodes": [
+        94,
+        162,
+        225,
+        416,
+        484,
+        547,
+        716
+      ],
+      "count": 7
+    },
+    {
+      "column": 6,
+      "nodes": [
+        95,
+        163,
+        220,
+        296,
+        417,
+        485,
+        542,
+        618
+      ],
+      "count": 8
+    },
+    {
+      "column": 7,
+      "nodes": [
+        96,
+        164,
+        231,
+        294,
+        418,
+        486,
+        553,
+        616
+      ],
+      "count": 8
+    },
+    {
+      "column": 8,
+      "nodes": [
+        97,
+        165,
+        232,
+        289,
+        333,
+        419,
+        487,
+        554,
+        611,
+        655
+      ],
+      "count": 10
+    },
+    {
+      "column": 9,
+      "nodes": [
+        102,
+        166,
+        233,
+        300,
+        330,
+        424,
+        488,
+        555,
+        622,
+        652
+      ],
+      "count": 10
+    },
+    {
+      "column": 10,
+      "nodes": [
+        167,
+        234,
+        303,
+        685,
+        334,
+        489,
+        556,
+        625,
+        700,
+        656,
+        1
+      ],
+      "count": 11
+    },
+    {
+      "column": 11,
+      "nodes": [
+        171,
+        235,
+        306,
+        687,
+        493,
+        557,
+        628,
+        702,
+        1
+      ],
+      "count": 9
+    },
+    {
+      "column": 12,
+      "nodes": [
+        236,
+        309,
+        689,
+        558,
+        631,
+        704
+      ],
+      "count": 6
+    },
+    {
+      "column": 13,
+      "nodes": [
+        240,
+        312,
+        691,
+        562,
+        634,
+        706,
+        1
+      ],
+      "count": 7
+    },
+    {
+      "column": 14,
+      "nodes": [
+        315,
+        693,
+        637,
+        708
+      ],
+      "count": 4
+    },
+    {
+      "column": 15,
+      "nodes": [
+        319,
+        695,
+        641,
+        710,
+        1
+      ],
+      "count": 5
+    },
+    {
+      "column": 16,
+      "nodes": [
+        698,
+        713
+      ],
+      "count": 2
+    },
+    {
+      "column": 17,
+      "nodes": [],
+      "count": 0
+    },
+    {
+      "column": 18,
+      "nodes": [],
+      "count": 0
+    }
+  ],
+  "total_precompression_slots": 92,
+  "mutable_slots": {
+    "4:0": {
+      "node": 683,
+      "kind": "OR",
+      "ones_fraction": 0.37439083820662766,
+      "weighted_mean": 5.990253411306043,
+      "weighted_std": 7.743443591144252,
+      "repetitions": 1
+    },
+    "4:1": {
+      "node": 714,
+      "kind": "OR",
+      "ones_fraction": 0.5002436647173489,
+      "weighted_mean": 8.003898635477583,
+      "weighted_std": 7.9999990500400315,
+      "repetitions": 1
+    },
+    "4:2": {
+      "node": 226,
+      "kind": "AND",
+      "ones_fraction": 0.2545077972709552,
+      "weighted_mean": 4.072124756335283,
+      "weighted_std": 6.969346889788586,
+      "repetitions": 1
+    },
+    "4:3": {
+      "node": 717,
+      "kind": "XOR",
+      "ones_fraction": 0.47453703703703703,
+      "weighted_mean": 7.592592592592593,
+      "weighted_std": 7.98961946555589,
+      "repetitions": 1
+    },
+    "4:4": {
+      "node": 1,
+      "kind": "ONE",
+      "ones_fraction": 1.0,
+      "weighted_mean": 16.0,
+      "weighted_std": 0.0,
+      "repetitions": 2
+    },
+    "5:0": {
+      "node": 94,
+      "kind": "OR",
+      "ones_fraction": 0.3820662768031189,
+      "weighted_mean": 12.226120857699804,
+      "weighted_std": 15.548563799248843,
+      "repetitions": 1
+    },
+    "5:1": {
+      "node": 162,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.375,
+      "weighted_mean": 12.0,
+      "weighted_std": 15.491933384829668,
+      "repetitions": 1
+    },
+    "5:2": {
+      "node": 225,
+      "kind": "OR",
+      "ones_fraction": 0.37073586744639375,
+      "weighted_mean": 11.8635477582846,
+      "weighted_std": 15.456059098360345,
+      "repetitions": 1
+    },
+    "5:3": {
+      "node": 416,
+      "kind": "OR",
+      "ones_fraction": 0.37755847953216376,
+      "weighted_mean": 12.08187134502924,
+      "weighted_std": 15.512842029850527,
+      "repetitions": 1
+    },
+    "5:4": {
+      "node": 484,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37280701754385964,
+      "weighted_mean": 11.929824561403509,
+      "weighted_std": 15.473644428480508,
+      "repetitions": 1
+    },
+    "5:5": {
+      "node": 547,
+      "kind": "OR",
+      "ones_fraction": 0.3831627680311891,
+      "weighted_mean": 12.261208576998051,
+      "weighted_std": 15.557038236608122,
+      "repetitions": 1
+    },
+    "5:6": {
+      "node": 716,
+      "kind": "AND",
+      "ones_fraction": 0.11196393762183236,
+      "weighted_mean": 3.5828460038986356,
+      "weighted_std": 10.090306568043605,
+      "repetitions": 1
+    },
+    "6:0": {
+      "node": 95,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37110136452241715,
+      "weighted_mean": 23.750487329434698,
+      "weighted_std": 30.91836898509012,
+      "repetitions": 1
+    },
+    "6:1": {
+      "node": 163,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3776803118908382,
+      "weighted_mean": 24.171539961013647,
+      "weighted_std": 31.027652399400015,
+      "repetitions": 1
+    },
+    "6:2": {
+      "node": 220,
+      "kind": "OR",
+      "ones_fraction": 0.4024122807017544,
+      "weighted_mean": 25.75438596491228,
+      "weighted_std": 31.38458706634063,
+      "repetitions": 1
+    },
+    "6:3": {
+      "node": 296,
+      "kind": "OR",
+      "ones_fraction": 0.3401559454191033,
+      "weighted_mean": 21.769980506822613,
+      "weighted_std": 30.320730551377064,
+      "repetitions": 1
+    },
+    "6:4": {
+      "node": 417,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3725633528265107,
+      "weighted_mean": 23.844054580896685,
+      "weighted_std": 30.943182679236596,
+      "repetitions": 1
+    },
+    "6:5": {
+      "node": 485,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3736598440545809,
+      "weighted_mean": 23.91423001949318,
+      "weighted_std": 30.961594335924218,
+      "repetitions": 1
+    },
+    "6:6": {
+      "node": 542,
+      "kind": "OR",
+      "ones_fraction": 0.40046296296296297,
+      "weighted_mean": 25.62962962962963,
+      "weighted_std": 31.35950224962614,
+      "repetitions": 1
+    },
+    "6:7": {
+      "node": 618,
+      "kind": "OR",
+      "ones_fraction": 0.3517300194931774,
+      "weighted_mean": 22.510721247563353,
+      "weighted_std": 30.560654259334083,
+      "repetitions": 1
+    },
+    "7:0": {
+      "node": 96,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3706140350877193,
+      "weighted_mean": 47.43859649122807,
+      "weighted_std": 61.8200607717239,
+      "repetitions": 1
+    },
+    "7:1": {
+      "node": 164,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37512183235867447,
+      "weighted_mean": 48.01559454191033,
+      "weighted_std": 61.971757939817984,
+      "repetitions": 1
+    },
+    "7:2": {
+      "node": 231,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.38096978557504874,
+      "weighted_mean": 48.76413255360624,
+      "weighted_std": 62.160022065278575,
+      "repetitions": 1
+    },
+    "7:3": {
+      "node": 294,
+      "kind": "OR",
+      "ones_fraction": 0.37451267056530213,
+      "weighted_mean": 47.93762183235867,
+      "weighted_std": 61.95159406826978,
+      "repetitions": 1
+    },
+    "7:4": {
+      "node": 418,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3769493177387914,
+      "weighted_mean": 48.2495126705653,
+      "weighted_std": 62.03162216874001,
+      "repetitions": 1
+    },
+    "7:5": {
+      "node": 486,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3717105263157895,
+      "weighted_mean": 47.578947368421055,
+      "weighted_std": 61.857489687756605,
+      "repetitions": 1
+    },
+    "7:6": {
+      "node": 553,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3712231968810916,
+      "weighted_mean": 47.51656920077973,
+      "weighted_std": 61.84089673579544,
+      "repetitions": 1
+    },
+    "7:7": {
+      "node": 616,
+      "kind": "OR",
+      "ones_fraction": 0.3769493177387914,
+      "weighted_mean": 48.2495126705653,
+      "weighted_std": 62.03162216874001,
+      "repetitions": 1
+    },
+    "8:0": {
+      "node": 97,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.376583820662768,
+      "weighted_mean": 96.40545808966861,
+      "weighted_std": 124.03944905342134,
+      "repetitions": 1
+    },
+    "8:1": {
+      "node": 165,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37110136452241715,
+      "weighted_mean": 95.00194931773879,
+      "weighted_std": 123.67347594036048,
+      "repetitions": 1
+    },
+    "8:2": {
+      "node": 232,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37207602339181284,
+      "weighted_mean": 95.25146198830409,
+      "weighted_std": 123.73978041881483,
+      "repetitions": 1
+    },
+    "8:3": {
+      "node": 289,
+      "kind": "OR",
+      "ones_fraction": 0.4098440545808967,
+      "weighted_mean": 104.92007797270955,
+      "weighted_std": 125.90201427782716,
+      "repetitions": 1
+    },
+    "8:4": {
+      "node": 333,
+      "kind": "OR",
+      "ones_fraction": 0.322733918128655,
+      "weighted_mean": 82.61988304093568,
+      "weighted_std": 119.685608929318,
+      "repetitions": 1
+    },
+    "8:5": {
+      "node": 419,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37560916179337234,
+      "weighted_mean": 96.15594541910332,
+      "weighted_std": 123.97562739445551,
+      "repetitions": 1
+    },
+    "8:6": {
+      "node": 487,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3692738791423002,
+      "weighted_mean": 94.53411306042885,
+      "weighted_std": 123.54770095533078,
+      "repetitions": 1
+    },
+    "8:7": {
+      "node": 554,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.373416179337232,
+      "weighted_mean": 95.59454191033139,
+      "weighted_std": 123.8300702010571,
+      "repetitions": 1
+    },
+    "8:8": {
+      "node": 611,
+      "kind": "OR",
+      "ones_fraction": 0.40923489278752434,
+      "weighted_mean": 104.76413255360623,
+      "weighted_std": 125.87332705547122,
+      "repetitions": 1
+    },
+    "8:9": {
+      "node": 655,
+      "kind": "OR",
+      "ones_fraction": 0.3614766081871345,
+      "weighted_mean": 92.53801169590643,
+      "weighted_std": 122.9896230806499,
+      "repetitions": 1
+    },
+    "9:0": {
+      "node": 102,
+      "kind": "NOT",
+      "ones_fraction": 0.6247563352826511,
+      "weighted_mean": 319.87524366471735,
+      "weighted_std": 247.90311262017866,
+      "repetitions": 1
+    },
+    "9:1": {
+      "node": 166,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.38023879142300193,
+      "weighted_mean": 194.682261208577,
+      "weighted_std": 248.5480535218629,
+      "repetitions": 1
+    },
+    "9:2": {
+      "node": 233,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.373416179337232,
+      "weighted_mean": 191.18908382066277,
+      "weighted_std": 247.66014040211417,
+      "repetitions": 1
+    },
+    "9:3": {
+      "node": 300,
+      "kind": "OR",
+      "ones_fraction": 0.3807261208576998,
+      "weighted_mean": 194.9317738791423,
+      "weighted_std": 248.60947640516804,
+      "repetitions": 1
+    },
+    "9:4": {
+      "node": 330,
+      "kind": "OR",
+      "ones_fraction": 0.2469541910331384,
+      "weighted_mean": 126.44054580896686,
+      "weighted_std": 220.79480933600223,
+      "repetitions": 1
+    },
+    "9:5": {
+      "node": 424,
+      "kind": "NOT",
+      "ones_fraction": 0.6290204678362573,
+      "weighted_mean": 322.05847953216374,
+      "weighted_std": 247.33029996726788,
+      "repetitions": 1
+    },
+    "9:6": {
+      "node": 488,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.36208576998050684,
+      "weighted_mean": 185.3879142300195,
+      "weighted_std": 246.06896054401682,
+      "repetitions": 1
+    },
+    "9:7": {
+      "node": 555,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.37451267056530213,
+      "weighted_mean": 191.7504873294347,
+      "weighted_std": 247.80637627307914,
+      "repetitions": 1
+    },
+    "9:8": {
+      "node": 622,
+      "kind": "OR",
+      "ones_fraction": 0.38657407407407407,
+      "weighted_mean": 197.92592592592592,
+      "weighted_std": 249.32589500579147,
+      "repetitions": 1
+    },
+    "9:9": {
+      "node": 652,
+      "kind": "OR",
+      "ones_fraction": 0.2548732943469786,
+      "weighted_mean": 130.49512670565304,
+      "weighted_std": 223.12446477105536,
+      "repetitions": 1
+    },
+    "10:0": {
+      "node": 167,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.36829922027290446,
+      "weighted_mean": 377.13840155945417,
+      "weighted_std": 493.919375268941,
+      "repetitions": 1
+    },
+    "10:1": {
+      "node": 234,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3729288499025341,
+      "weighted_mean": 381.8791423001949,
+      "weighted_std": 495.189420718443,
+      "repetitions": 1
+    },
+    "10:2": {
+      "node": 303,
+      "kind": "OR",
+      "ones_fraction": 0.371588693957115,
+      "weighted_mean": 380.5068226120858,
+      "weighted_std": 494.8267821171673,
+      "repetitions": 1
+    },
+    "10:3": {
+      "node": 685,
+      "kind": "AND",
+      "ones_fraction": 0.25353313840155944,
+      "weighted_mean": 259.61793372319687,
+      "weighted_std": 445.4742333983542,
+      "repetitions": 1
+    },
+    "10:4": {
+      "node": 334,
+      "kind": "AND",
+      "ones_fraction": 0.1087962962962963,
+      "weighted_mean": 111.4074074074074,
+      "weighted_std": 318.8566680499957,
+      "repetitions": 1
+    },
+    "10:5": {
+      "node": 489,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3729288499025341,
+      "weighted_mean": 381.8791423001949,
+      "weighted_std": 495.189420718443,
+      "repetitions": 1
+    },
+    "10:6": {
+      "node": 556,
+      "kind": "MUX_XOR",
+      "ones_fraction": 0.3787768031189084,
+      "weighted_mean": 387.8674463937622,
+      "weighted_std": 496.7243794451753,
+      "repetitions": 1
+    },
+    "10:7": {
+      "node": 625,
+      "kind": "OR",
+      "ones_fraction": 0.3736598440545809,
+      "weighted_mean": 382.62768031189086,
+      "weighted_std": 495.3855093747875,
+      "repetitions": 1
+    },
+    "10:8": {
+      "node": 700,
+      "kind": "AND",
+      "ones_fraction": 0.24817251461988304,
+      "weighted_mean": 254.12865497076024,
+      "weighted_std": 442.31930707669864,
+      "repetitions": 1
+    },
+    "10:9": {
+      "node": 656,
+      "kind": "AND",
+      "ones_fraction": 0.014985380116959063,
+      "weighted_mean": 15.345029239766081,
+      "weighted_std": 124.40996752331057,
+      "repetitions": 1
+    },
+    "10:10": {
+      "node": 1,
+      "kind": "ONE",
+      "ones_fraction": 1.0,
+      "weighted_mean": 1024.0,
+      "weighted_std": 0.0,
+      "repetitions": 2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "majority_or",
+    "cost": 969.2,
+    "slots": 92,
+    "sample_raw_mismatch": 0
+  },
+  {
+    "name": "majority_mux",
+    "cost": 969.2,
+    "slots": 92,
+    "sample_raw_mismatch": 0
+  },
+  {
+    "name": "majority_dual",
+    "cost": 969.2,
+    "slots": 92,
+    "sample_raw_mismatch": 0
+  },
+  {
+    "name": "predict_from_buckets",
+    "cost": 969.2,
+    "slots": 92,
+    "sample_raw_mismatch": 0
+  }
+]

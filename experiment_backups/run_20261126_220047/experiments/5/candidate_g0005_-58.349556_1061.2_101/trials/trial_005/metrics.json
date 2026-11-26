@@ -1,0 +1,29 @@
+{
+  "index": 5,
+  "deletions": [
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "compensation": [],
+  "proxy_evm_db": -53.60321976949274,
+  "size": 3,
+  "counts": {
+    "AND": 494,
+    "MUX_XOR": 24,
+    "NOT": 250,
+    "OR": 432
+  },
+  "gate_cost": 1041.2,
+  "partial_product_count": 98,
+  "screen_evm_db": -54.73660294208571
+}

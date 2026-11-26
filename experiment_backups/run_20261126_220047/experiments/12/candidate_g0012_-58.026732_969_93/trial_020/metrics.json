@@ -1,0 +1,61 @@
+{
+  "trial": 20,
+  "pattern": "low_8",
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "actions": [
+    [
+      6,
+      null,
+      false
+    ],
+    [
+      5,
+      [
+        9,
+        0
+      ],
+      true
+    ]
+  ],
+  "proxy_mse": 0.1709310074953381,
+  "screen_mse": 0.16258162500573184,
+  "validation_mse": 0.1646012325494508,
+  "cost": 893.2,
+  "partial_product_count": 87,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0003/trial_020/candidate.py",
+  "seed": 120003,
+  "remaining": 1700.4528752729966
+}

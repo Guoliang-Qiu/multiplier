@@ -1,0 +1,21 @@
+{
+  "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0001/trial_070/candidate.py",
+  "deleted": [
+    [
+      9,
+      6
+    ]
+  ],
+  "observations": [],
+  "compensation": [
+    {
+      "column": 7,
+      "node": 1,
+      "invert": false
+    }
+  ],
+  "proxy_score": 4.142510834900671,
+  "subset_mse": 4.142510834900671,
+  "gate_cost": 950.4,
+  "partial_product_count": 91
+}

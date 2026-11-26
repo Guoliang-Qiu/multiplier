@@ -1,0 +1,17 @@
+# Local boundary cleanup outcome
+
+Frozen parent and final restored delivery: weighted cost **963.2**, EVM **-57.61668813404249 dB** (< -57.6), honest pre-compression slots **90**. Complete external-stimulus metrics: bias 0.2743692602562858, RMSE 0.3175450484969813, maximum absolute error 0.9765625, MAE 0.2674444172582199, 1,050,624 samples. `gate_cost.py` and `eval.py --stimulus-file /home/guoliang/multiplier/stimulus.npy` run synchronously on the delivered source. Delivered source is byte-identical to immutable `parent.py`.
+
+## Exact local interface
+
+Columns 0–3 empty. Precompression columns 4–6 have 3, 6, 9 slots; column 4 includes one compensation constant, and columns 5–6 include explicit compensated observations. After low compression the relevant columns are 4:[L4], 5:[L5], 6:[X6,Y6], 7:[Z7], 8:[X8,Y8]. L4 and L5 have no carry to column 6. Named interface inputs are X6,Y6,Z7, jointly constrained by the Booth-selector and compressor network; full unconstrained 3-bit Boolean domain is an overapproximation of their reachable state. Joint outputs are round6 = X6 XOR Y6, carry7 = X6 AND Y6, bit7 = Z7 XOR carry7, carry8 = Z7 AND carry7. Round6 feeds output bit 6; carry7 feeds bit7 and carry8; bit7 feeds output bit7; carry8 feeds the column-8 final adder and consequently higher output bits. Low bit4/bit5 outputs have no output fanout. The special col<7 OR branch never applies to column 6 because its bucket has two bits. The output list explicitly zeros bits 0–5 and copies bit17 into bit18; quantization observes bit6 and every retained bit. `boundary.json` and `interface.json` retain complete local node, consumer and slot traces; numeric IDs are diagnostic only, not stable semantic definitions.
+
+## Local trials
+
+Exhaustive joint truth table for the 3-input boundary establishes the exact _ha-versus-XOR identity over all 8/8 combinations (UNSAT counterexample, no solver timeout); no sampled don't-care used. Exact `_ha` insertion and input-order variants of inherited `_add3` each cost 963.2/90 and match parent raw outputs on 7,669 external-stimulus subset samples; native standalone XOR cost 964.2 (round6) and 968.2 (retained), with matching subset raws. None improve the weighted objective. These are sample-based circuit checks, not proofs of complete-circuit formal equivalence. The joint formula identity is exhaustive at the named local interface.
+
+Approximate local bit7-OR predictor: cost 962.2/90, full EVM -56.18538568183165, bias 0.1809143229999505, RMSE 0.3744298532986293, maximum error 1.328125 (fails strict limit); sampled raw mismatches 719/7669. Approximate round6-OR predictor: cost 962.2/90, full EVM -55.10895359608668, bias 0.18079106291832284, RMSE 0.42383036876430674, maximum error 1.328125 (fails); sampled raw mismatches 1413/7669. Both were compared after evaluator rounding, so difficult near-boundary cases are included, not treated as don't-cares. No target gain is retained.
+
+Archive `archive.json` contains a Pareto point (960.2, -57.61668813404249, 90) that dominates frozen parent (963.2, -57.61668813404249, 90), and neither cheaper approximate trial meets the EVM limit. No eligible new Pareto trade-off was found. Per instruction, retain the verified original parent rather than an unvalidated or disqualified rewrite.
+
+Source audit: no `_optimize_boolean_graph`, post-build graph rewrite/replay, global Boolean canonicalization, or replacement of `self.nodes`/`self.input_ids`; sole `self.output_ids` assignment is the original local output assembly, not an assignment from another Circuit.

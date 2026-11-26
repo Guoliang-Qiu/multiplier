@@ -1,0 +1,21 @@
+{
+  "delivery": "generations/2/candidate_g0002_0001.py",
+  "parent": "experiments/2/candidate_g0002_0001/parent.py",
+  "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "archive_baseline": "generations/pareto_archive/candidate_abfa11aef34f262b0cf987ea28854890830e60ded33e885dfcca96b276fd6b06.py",
+  "archive_motif": "generations/pareto_archive/candidate_0c9538d432ce3194ac4e5894c106fa0b01eb904ba80318571ec672c77684f719.py",
+  "motif": "During gate construction only, factor a shared input of two AND operands of OR, or the AND/OR dual, using tap2 gate caching and absorption. Preconditions: both children have the opposite binary kind and a common input. No finished graph is rewritten.",
+  "structural_deltas": [
+    {"trial": "parent", "gate_cost": 967.2, "evm_db": -57.83461265306508, "slots": 93},
+    {"trial": "factor", "gate_cost": 963.2, "evm_db": -57.83461265306508, "slots": 93, "reachable_gates_delta": {"AND": -4, "OR": 0, "NOT": 0, "MUX_XOR": 0}},
+    {"trial": "guard", "gate_cost": 971.2, "slots": 93, "rejection": "increases cost; no separate full evaluation"},
+    {"trial": "factor_guard", "gate_cost": 963.2, "slots": 93, "rejection": "ties factor cost; extra structural change unneeded"},
+    {"trial": "sign", "gate_cost": 995.2, "slots": 93, "rejection": "increases cost"},
+    {"trial": "muxmore", "gate_cost": 992.8, "slots": 93, "rejection": "increases cost"},
+    {"trial": "factor_muxmore", "gate_cost": 986.8, "slots": 93, "rejection": "increases cost"},
+    {"trial": "xor_gate", "gate_cost": 986.2, "slots": 93, "rejection": "increases cost"}
+  ],
+  "incompatible_archive_motif": "candidate_3bb0e8e49bb8c01fdd0d8bbbc8c0cf6983fe8b698a1ed8b27eb745b11a074ac5.py changes column-4 compensation and output approximation, not a behavior-preserving motif; its column-slot replacement cannot safely be combined with the frozen target layout without resuming deletion-layout search.",
+  "verification": {"gate_cost_tool": 963.2, "partial_product_count": 93, "evm_db_full": -57.83461265306508, "total_cases": 1050624, "raw_bitwise_equal_to_parent_on_full_stimulus": true, "equality_is_sample_based_not_formal": true, "strict_evm_limit": -57.6, "pareto_dominators_in_archive": 0, "identical_archive_vectors": 0, "whole_graph_optimizer_excluded": true},
+  "novelty": "Combines target's preexisting biased column-four approximation and column sorting with the archive's previously separate construction-time factor extraction; reduces weighted gate cost by 4.0 without changing sampled outputs or honest slots."
+}

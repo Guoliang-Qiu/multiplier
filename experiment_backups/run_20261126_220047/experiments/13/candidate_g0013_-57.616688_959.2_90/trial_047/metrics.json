@@ -1,0 +1,22 @@
+{
+  "trial": 47,
+  "deletions": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      8
+    ]
+  ],
+  "actions": [],
+  "proxy_mse": 0.46850621700286865,
+  "gate_cost": 932.2,
+  "partial_product_count": 87,
+  "screen_evm_db": -51.032738027487945
+}

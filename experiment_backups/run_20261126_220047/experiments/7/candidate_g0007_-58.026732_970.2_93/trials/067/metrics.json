@@ -1,0 +1,15 @@
+{
+  "index": 67,
+  "method": "uncompensated-single-or-adjacent",
+  "deletions": [
+    [
+      9,
+      7
+    ]
+  ],
+  "compensation": [],
+  "proxy": 6.20174362824688,
+  "screen_evm": -39.67632024523256,
+  "gate_cost": 955.4,
+  "partial_product_count": 92
+}

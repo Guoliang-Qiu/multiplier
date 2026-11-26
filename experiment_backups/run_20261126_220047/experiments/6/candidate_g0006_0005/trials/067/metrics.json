@@ -1,0 +1,39 @@
+{
+  "id": 67,
+  "deleted": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "observations": [
+    1
+  ],
+  "compensation": [
+    {
+      "operation": "one",
+      "inputs": [
+        1,
+        null
+      ],
+      "column": 6
+    }
+  ],
+  "proxy": {
+    "rmse": 0.41398555744067056,
+    "evm_db": -55.127060118984744,
+    "estimated_savings": 11.5
+  },
+  "cost": 937.4,
+  "slots": 89,
+  "screen_evm_db": -53.210956955862144,
+  "screen_rmse": 0.5161671343473729
+}

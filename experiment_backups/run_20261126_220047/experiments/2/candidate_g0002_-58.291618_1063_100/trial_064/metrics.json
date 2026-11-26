@@ -1,0 +1,148 @@
+{
+  "number": 64,
+  "deletion_slots": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      10,
+      9
+    ]
+  ],
+  "observations": [
+    [
+      97,
+      166,
+      227,
+      309
+    ],
+    [
+      431,
+      561,
+      643
+    ]
+  ],
+  "compensation_bits": [
+    [
+      6,
+      "OR",
+      [
+        97,
+        166,
+        227,
+        309
+      ]
+    ],
+    [
+      6,
+      "OR",
+      [
+        431,
+        561,
+        643
+      ]
+    ]
+  ],
+  "proxy_score": 3.001298967534578,
+  "proxy": {
+    "projected_rmse": 3.005898967534578,
+    "residual_bias": -2.5678396838450293,
+    "residual_variance": 2.4416279610961,
+    "rounding_boundary_crossings": 3967,
+    "removed_slot_count": 24,
+    "compensation_complexity": 2
+  },
+  "gate_cost": 853,
+  "partial_product_count": 78,
+  "screen_rmse": 2.714453088675145,
+  "source": "/home/guoliang/multiplier/experiments/2/candidate_g0002_0003/trial_064/candidate.py"
+}

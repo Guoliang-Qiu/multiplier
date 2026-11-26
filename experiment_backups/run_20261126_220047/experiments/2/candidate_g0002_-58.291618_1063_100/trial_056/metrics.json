@@ -1,0 +1,126 @@
+{
+  "number": 56,
+  "deletion_slots": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "observations": [
+    [
+      97,
+      227
+    ],
+    [
+      431,
+      500
+    ]
+  ],
+  "compensation_bits": [
+    [
+      6,
+      "OR",
+      [
+        97,
+        227
+      ]
+    ],
+    [
+      6,
+      "OR",
+      [
+        431,
+        500
+      ]
+    ]
+  ],
+  "proxy_score": 1.6270653276420575,
+  "proxy": {
+    "projected_rmse": 1.6306653276420573,
+    "residual_bias": -1.4815823739035088,
+    "residual_variance": 0.4639830801124217,
+    "rounding_boundary_crossings": 3876,
+    "removed_slot_count": 20,
+    "compensation_complexity": 2
+  },
+  "gate_cost": 873,
+  "partial_product_count": 82,
+  "screen_rmse": 1.2837466688182109,
+  "source": "/home/guoliang/multiplier/experiments/2/candidate_g0002_0003/trial_056/candidate.py"
+}

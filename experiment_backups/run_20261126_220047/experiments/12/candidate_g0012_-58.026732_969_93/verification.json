@@ -1,0 +1,37 @@
+{
+  "seed": 120003,
+  "budget_seconds": 1800,
+  "deadline_file": "deadline.json",
+  "configured_stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "evaluated_configurations": 80,
+  "parent": {
+    "source": "parent.py",
+    "gate_cost": 969.0,
+    "evm_db": -58.026732013627964,
+    "partial_product_count": 93,
+    "mae": 0.2583596078973067,
+    "rmse": 0.3029027046165766,
+    "maximum_absolute_error": 0.84375,
+    "full_stimulus_cases": 1050624
+  },
+  "full_verified_finalist": {
+    "source": "trial_002/candidate.py",
+    "original_deletion_slots": [[4, 1]],
+    "observations": [],
+    "compensation": [{"column": 4, "bit": "ONE"}],
+    "proxy_mse": 0.09007000847357238,
+    "screen_mse": 0.09853020656601554,
+    "validation_mse": 0.10100260972879108,
+    "gate_cost": 957.0,
+    "evm_db": -57.68791353975245,
+    "partial_product_count": 93,
+    "mae": 0.2658041866666857,
+    "rmse": 0.31495178556949954,
+    "maximum_absolute_error": 0.84375,
+    "full_stimulus_cases": 1050624,
+    "reason_rejected": "Dominated by current archived [957.0,-57.77611271366918,93.0]."
+  },
+  "pareto_archive_records_compared": 16,
+  "chosen": "parent.py",
+  "reason": "No verified deletion candidate improves the complete current Pareto population; all wider screened candidates fail the EVM threshold by ample margin. Parent itself is an archived Pareto trade-off."
+}

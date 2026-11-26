@@ -1,0 +1,79 @@
+trial 2 removed ((4, 0),) actions () cost 964.2 screen -54.8256 full None
+trial 3 removed ((4, 1),) actions () cost 962.2 screen -55.1612 full None
+trial 4 removed ((4, 2),) actions () cost 966.2 screen -55.0294 full None
+trial 5 removed ((4, 3),) actions () cost 961.2 screen -54.9713 full None
+trial 6 removed ((4, 4),) actions () cost 963.2 screen -55.0354 full None
+trial 7 removed ((4, 5),) actions () cost 966.2 screen -55.0174 full None
+trial 8 removed ((4, 6),) actions () cost 971.2 screen -55.3956 full None
+trial 9 removed ((5, 0),) actions () cost 963.2 screen -55.1986 full None
+trial 10 removed ((5, 1),) actions () cost 961.4 screen -55.4265 full None
+trial 11 removed ((5, 2),) actions () cost 962.2 screen -55.4602 full None
+trial 12 removed ((5, 3),) actions () cost 963.2 screen -55.3314 full None
+trial 13 removed ((5, 4),) actions () cost 961.4 screen -55.4178 full None
+trial 14 removed ((5, 5),) actions () cost 962.2 screen -55.3741 full None
+trial 15 removed ((6, 0),) actions () cost 957.2 screen -54.616 full None
+trial 16 removed ((6, 1),) actions () cost 955.4 screen -54.8103 full None
+trial 17 removed ((6, 2),) actions () cost 954.2 screen -54.7064 full None
+trial 18 removed ((6, 3),) actions () cost 957.2 screen -55.0645 full None
+trial 19 removed ((6, 4),) actions () cost 957.2 screen -54.6153 full None
+trial 20 removed ((6, 5),) actions () cost 955.4 screen -54.7276 full None
+trial 21 removed ((6, 6),) actions () cost 954.2 screen -54.7296 full None
+trial 22 removed ((6, 7),) actions () cost 957.2 screen -55.0172 full None
+trial 23 removed ((7, 0),) actions () cost 960.2 screen -50.8167 full None
+trial 24 removed ((7, 1),) actions () cost 958.4 screen -50.7937 full None
+trial 25 removed ((7, 2),) actions () cost 958.4 screen -50.749 full None
+trial 26 removed ((7, 3),) actions () cost 959.2 screen -50.8577 full None
+trial 27 removed ((7, 4),) actions () cost 960.2 screen -50.6573 full None
+trial 28 removed ((7, 5),) actions () cost 958.4 screen -50.79 full None
+trial 29 removed ((7, 6),) actions () cost 958.4 screen -50.8574 full None
+trial 30 removed ((7, 7),) actions () cost 959.2 screen -50.9014 full None
+trial 31 removed ((8, 0),) actions () cost 963.2 screen -45.4912 full None
+trial 32 removed ((8, 1),) actions () cost 961.4 screen -45.551 full None
+trial 33 removed ((8, 2),) actions () cost 961.4 screen -45.5605 full None
+trial 34 removed ((8, 3),) actions () cost 963.2 screen -45.2286 full None
+trial 35 removed ((8, 4),) actions () cost 963.2 screen -46.1463 full None
+trial 36 removed ((8, 5),) actions () cost 963.2 screen -45.4569 full None
+trial 37 removed ((8, 6),) actions () cost 961.4 screen -45.5518 full None
+trial 38 removed ((8, 7),) actions () cost 961.4 screen -45.5958 full None
+trial 39 removed ((8, 8),) actions () cost 963.2 screen -45.1891 full None
+trial 40 removed ((8, 9),) actions () cost 963.2 screen -45.7128 full None
+trial 41 removed ((9, 0),) actions () cost 958.2 screen -37.5722 full None
+trial 42 removed ((9, 1),) actions () cost 955.4 screen -39.6478 full None
+trial 43 removed ((9, 2),) actions () cost 955.4 screen -39.7478 full None
+trial 44 removed ((9, 3),) actions () cost 957.2 screen -39.6863 full None
+trial 45 removed ((9, 4),) actions () cost 956.2 screen -41.5249 full None
+trial 46 removed ((9, 5),) actions () cost 958.2 screen -37.557 full None
+trial 47 removed ((9, 6),) actions () cost 955.4 screen -39.8548 full None
+trial 48 removed ((9, 7),) actions () cost 955.4 screen -39.7451 full None
+trial 49 removed ((9, 8),) actions () cost 957.2 screen -39.6183 full None
+trial 50 removed ((9, 9),) actions () cost 956.2 screen -41.3923 full None
+trial 51 removed ((10, 0),) actions () cost 958.4 screen -33.845 full None
+trial 52 removed ((10, 1),) actions () cost 958.4 screen -33.7919 full None
+trial 53 removed ((10, 2),) actions () cost 960.2 screen -33.8186 full None
+trial 54 removed ((10, 3),) actions () cost 962.2 screen -35.449 full None
+trial 55 removed ((10, 4),) actions () cost 962.2 screen -39.1096 full None
+trial 56 removed ((10, 5),) actions () cost 958.4 screen -33.7804 full None
+trial 57 removed ((10, 6),) actions () cost 958.4 screen -33.735 full None
+trial 58 removed ((10, 7),) actions () cost 960.2 screen -33.7995 full None
+trial 59 removed ((10, 8),) actions () cost 962.2 screen -35.5714 full None
+trial 60 removed ((10, 9),) actions () cost 962.2 screen -47.3141 full None
+trial 61 removed ((10, 10),) actions () cost 967.2 screen -29.5285 full None
+best singles: [(-55.4602, (5, 2)), (-55.4265, (5, 1)), (-55.4178, (5, 4)), (-55.3956, (4, 6)), (-55.3741, (5, 5)), (-55.3314, (5, 3)), (-55.1986, (5, 0)), (-55.1612, (4, 1)), (-55.0645, (6, 3)), (-55.0354, (4, 4)), (-55.0294, (4, 2)), (-55.0174, (4, 5)), (-55.0172, (6, 7)), (-54.9713, (4, 3)), (-54.8256, (4, 0)), (-54.8103, (6, 1)), (-54.7296, (6, 6)), (-54.7276, (6, 5)), (-54.7064, (6, 2)), (-54.616, (6, 0))]
+greedy 1 -55.46022631042351 ((5, 2),)
+trial 62 removed ((5, 1), (5, 2)) actions () cost 944.4 screen -55.5412 full None
+trial 63 removed ((5, 2), (5, 4)) actions () cost 944.4 screen -55.5341 full None
+trial 64 removed ((4, 6), (5, 2)) actions () cost 944.2 screen -54.924 full None
+trial 65 removed ((5, 2), (5, 5)) actions () cost 945.2 screen -55.5272 full None
+trial 66 removed ((5, 2), (5, 3)) actions () cost 946.2 screen -55.4429 full None
+trial 67 removed ((5, 0), (5, 2)) actions () cost 946.2 screen -55.4462 full None
+trial 68 removed ((4, 1), (5, 2)) actions () cost 935.2 screen -55.5309 full None
+trial 69 removed ((5, 2), (6, 3)) actions () cost 949.2 screen -53.8672 full None
+trial 70 removed ((4, 4), (5, 2)) actions () cost 936.2 screen -55.9304 full None
+trial 71 removed ((4, 2), (5, 2)) actions () cost 939.2 screen -55.7985 full None
+trial 72 removed ((4, 5), (5, 2)) actions () cost 939.2 screen -55.9021 full None
+trial 73 removed ((5, 2), (6, 7)) actions () cost 950.2 screen -53.7841 full None
+trial 74 removed ((4, 3), (5, 2)) actions () cost 934.2 screen -55.6431 full None
+trial 75 removed ((4, 0), (5, 2)) actions () cost 935.2 screen -55.5309 full None
+greedy 2 -55.930439106269205 ((4, 4), (5, 2))
+trial 76 removed ((4, 4), (5, 1), (5, 2)) actions () cost 938.4 screen -55.0887 full None
+greedy 3 -55.08866512140224 ((4, 4), (5, 1), (5, 2))

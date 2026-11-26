@@ -1,0 +1,41 @@
+{
+  "index": 50,
+  "family": "contiguous",
+  "seed": 120001,
+  "deletions": [
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      7
+    ]
+  ],
+  "compensation": [],
+  "cost": 902.0,
+  "partial_product_count": 86,
+  "small": {
+    "evm_db": -50.49396384316432,
+    "rmse": 1.012053960698773,
+    "bias": 0.9208641052246094,
+    "boundary_crossings": 2427
+  },
+  "proxy": -199.13508470507037
+}

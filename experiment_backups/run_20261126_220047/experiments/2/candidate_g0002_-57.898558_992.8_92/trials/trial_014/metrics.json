@@ -1,0 +1,23 @@
+{
+  "index": 14,
+  "original_deletions": [
+    [
+      4,
+      5
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      [
+        "g"
+      ]
+    ]
+  ],
+  "proxy": 0.16757474566650393,
+  "gate_cost": 983.6,
+  "partial_product_count": 92,
+  "screen_evm_db": -57.08484348687045,
+  "phase": "shared-predicate",
+  "validation_evm_db": -57.13447021047328
+}

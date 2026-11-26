@@ -1,0 +1,66 @@
+{
+  "index": 38,
+  "deletions": [
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "observation_bits": [
+    {
+      "node": 662,
+      "original_slot": [
+        10,
+        9
+      ],
+      "invert": true,
+      "column": 7
+    },
+    {
+      "node": 662,
+      "original_slot": [
+        10,
+        9
+      ],
+      "invert": false,
+      "column": 7
+    },
+    {
+      "node": 168,
+      "original_slot": [
+        7,
+        1
+      ],
+      "invert": false,
+      "column": 5
+    }
+  ],
+  "proxy": 0.37084064101276953,
+  "proxy_mse": 0.37085212276228224,
+  "proxy_bias": -5.182504873294347,
+  "proxy_variance": 4647.139937585259,
+  "cost": 916.8,
+  "partial_product_count": 88,
+  "screen_mse": 0.40223537690458244,
+  "status": "screen_rejected"
+}

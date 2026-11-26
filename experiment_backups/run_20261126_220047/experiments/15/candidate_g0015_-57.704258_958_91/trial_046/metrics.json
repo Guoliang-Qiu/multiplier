@@ -1,0 +1,46 @@
+{
+  "index": 46,
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      [
+        "or",
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    "(4, 0)",
+    "(4, 1)"
+  ],
+  "seed": 15000,
+  "proxy": [
+    -57.64658077412262,
+    -57.650580774122616,
+    6.892787524366471,
+    62.774080533801445
+  ],
+  "remaining_at_start": 1606.2181596110022,
+  "gate_cost": 958.0,
+  "partial_product_count": 91,
+  "screen_evm": -57.445579421508974,
+  "status": "rejected_validation",
+  "validation_evm": -57.589237744316804
+}

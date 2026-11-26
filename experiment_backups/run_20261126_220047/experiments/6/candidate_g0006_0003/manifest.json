@@ -1,0 +1,3238 @@
+{
+  "seed": 60003,
+  "start_monotonic": 90339.709119809,
+  "deadline_monotonic": 92139.709119809,
+  "budget_seconds": 1800,
+  "trial_cap": 80,
+  "parent": {
+    "gate_cost": 972.2,
+    "evm_db": -58.026732013627964,
+    "partial_product_count": 93
+  },
+  "trials": [
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_000_comp.py",
+      "deletions": [
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.09424418934366625,
+      "seed": 60003,
+      "gate_cost": 970.2,
+      "partial_product_count": 93,
+      "small": {
+        "evm_db": -55.997017439013874,
+        "mse": 0.14281621267456293,
+        "bias": -0.2172480354532164
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_001_plain.py",
+      "deletions": [
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.15665554411949467,
+      "seed": 60003,
+      "gate_cost": 966.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -54.95042982375531,
+        "mse": 0.181734036748637,
+        "bias": -0.09712132980019493
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_002_comp.py",
+      "deletions": [
+        [
+          4,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.09424418934366625,
+      "seed": 60003,
+      "gate_cost": 967.2,
+      "partial_product_count": 93,
+      "small": {
+        "evm_db": -56.020234637367636,
+        "mse": 0.14205476043284754,
+        "bias": -0.21237474110623783
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_003_plain.py",
+      "deletions": [
+        [
+          4,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.15856910406101515,
+      "seed": 60003,
+      "gate_cost": 963.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -54.93299610790869,
+        "mse": 0.18246503090068378,
+        "bias": -0.10759891264619884
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_004_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.09424418934366625,
+      "seed": 60003,
+      "gate_cost": 970.2,
+      "partial_product_count": 93,
+      "small": {
+        "evm_db": -55.999681109422525,
+        "mse": 0.14272864566676566,
+        "bias": -0.21383672941033138
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_005_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.1647722899771945,
+      "seed": 60003,
+      "gate_cost": 966.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -54.95680331490966,
+        "mse": 0.1814675284640366,
+        "bias": -0.09931431225633529
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_006_comp.py",
+      "deletions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": [
+            4,
+            5
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.18389842423645375,
+      "seed": 60003,
+      "gate_cost": 969.2,
+      "partial_product_count": 93,
+      "small": {
+        "evm_db": -54.921593147601904,
+        "mse": 0.1829447458129645,
+        "bias": 0.05955508345516569
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_007_plain.py",
+      "deletions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.18711518715068376,
+      "seed": 60003,
+      "gate_cost": 959.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -54.845352079121795,
+        "mse": 0.1861847251014635,
+        "bias": 0.18699173062865498
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_008_comp.py",
+      "deletions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": [
+            4,
+            1
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.18616761831540113,
+      "seed": 60003,
+      "gate_cost": 967.4,
+      "partial_product_count": 93,
+      "small": {
+        "evm_db": -54.84020425720711,
+        "mse": 0.18640554625156097,
+        "bias": -0.06154628106725146
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_009_plain.py",
+      "deletions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.19152672711169744,
+      "seed": 60003,
+      "gate_cost": 957.4,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -54.71655530273368,
+        "mse": 0.19178901360048886,
+        "bias": 0.19259601912768032
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_010_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.09298418934366626,
+      "seed": 60003,
+      "gate_cost": 959.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -56.297794890924905,
+        "mse": 0.13325998704103467,
+        "bias": -0.18362230445906433
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_011_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.20923743617602492,
+      "seed": 60003,
+      "gate_cost": 958.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -55.628602372194905,
+        "mse": 0.15546012714824714,
+        "bias": -0.012813337597465887
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_012_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.12680966448986508,
+      "seed": 60003,
+      "gate_cost": 958.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -53.52637860895449,
+        "mse": 0.2522559361151087,
+        "bias": -0.25964569627192985
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_013_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.22780511405126858,
+      "seed": 60003,
+      "gate_cost": 958.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -55.48847171099983,
+        "mse": 0.16055804990653175,
+        "bias": 0.08903851425438597
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_014_comp.py",
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.11676655654639528,
+      "seed": 60003,
+      "gate_cost": 957.4,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -53.412712330149844,
+        "mse": 0.2589452940585785,
+        "bias": -0.26256967288011696
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_015_plain.py",
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.2281387422189099,
+      "seed": 60003,
+      "gate_cost": 957.4,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -55.53194133253817,
+        "mse": 0.1589590001989294,
+        "bias": 0.08197223745126705
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_016_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.09298418934366626,
+      "seed": 60003,
+      "gate_cost": 957.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -56.4617824003382,
+        "mse": 0.1283219692535103,
+        "bias": -0.16632210952729046
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_017_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.23033621176082025,
+      "seed": 60003,
+      "gate_cost": 956.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -55.753875753299944,
+        "mse": 0.15103989688508923,
+        "bias": 0.001075551291423002
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_018_comp.py",
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.11511196102982608,
+      "seed": 60003,
+      "gate_cost": 958.2,
+      "partial_product_count": 92,
+      "small": {
+        "evm_db": -53.43120549048898,
+        "mse": 0.2578449955692998,
+        "bias": -0.26159501401072127
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_019_plain.py",
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.23138607165360775,
+      "seed": 60003,
+      "gate_cost": 958.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -55.50487692982002,
+        "mse": 0.159952695374368,
+        "bias": 0.08440888462475633
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_020_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.09566778096159997,
+      "seed": 60003,
+      "gate_cost": 950.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -53.34152689564121,
+        "mse": 0.2632246556570191,
+        "bias": -0.2910784448099415
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_021_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.24569816595185337,
+      "seed": 60003,
+      "gate_cost": 950.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -56.016744135207745,
+        "mse": 0.14216897826910482,
+        "bias": 0.054438124390838206
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_022_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.14132071102982607,
+      "seed": 60003,
+      "gate_cost": 950.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -54.44300618483807,
+        "mse": 0.20425779405857852,
+        "bias": -0.17850534539473684
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_023_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.25649921371013795,
+      "seed": 60003,
+      "gate_cost": 942.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -55.893936111356325,
+        "mse": 0.1462465550234908,
+        "bias": 0.17017886513157895
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_024_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.14534928071793524,
+      "seed": 60003,
+      "gate_cost": 950.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -54.48669550313095,
+        "mse": 0.20221329478957267,
+        "bias": -0.17070807443957114
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_025_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.2585497741389879,
+      "seed": 60003,
+      "gate_cost": 942.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -55.860822850076836,
+        "mse": 0.14736588981881243,
+        "bias": 0.17017886513157895
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_026_comp.py",
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.13304628364191184,
+      "seed": 60003,
+      "gate_cost": 947.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -54.42225163440792,
+        "mse": 0.2052362601891828,
+        "bias": -0.17777435124269006
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_027_plain.py",
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.25861681239434847,
+      "seed": 60003,
+      "gate_cost": 939.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -55.97887850073021,
+        "mse": 0.1434139526843095,
+        "bias": 0.16676755908869395
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_028_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.1414362897335298,
+      "seed": 60003,
+      "gate_cost": 946.4,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -54.40801510471395,
+        "mse": 0.20591014542310093,
+        "bias": -0.18216031615497075
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_029_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.2599327444118924,
+      "seed": 60003,
+      "gate_cost": 938.4,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -55.95404619059898,
+        "mse": 0.14423632110536214,
+        "bias": 0.1592139528508772
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_030_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            6,
+            3
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.14887047711169746,
+      "seed": 60003,
+      "gate_cost": 946.2,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -53.0153234224577,
+        "mse": 0.2837572153548748,
+        "bias": -0.27718955592105265
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_031_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.28184261892456297,
+      "seed": 60003,
+      "gate_cost": 934.2,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -55.50704829705878,
+        "mse": 0.15987274288898787,
+        "bias": 0.19917496649610136
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_032_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            6,
+            3
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.1485822729206643,
+      "seed": 60003,
+      "gate_cost": 945.4,
+      "partial_product_count": 91,
+      "small": {
+        "evm_db": -53.084988214351995,
+        "mse": 0.2792418035615025,
+        "bias": -0.27402191459551656
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_033_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.28231492277446546,
+      "seed": 60003,
+      "gate_cost": 933.4,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -55.59818385430094,
+        "mse": 0.15655281111510874,
+        "bias": 0.19210868969298245
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_034_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.10968379217017697,
+      "seed": 60003,
+      "gate_cost": 940.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -54.365901494513274,
+        "mse": 0.207916572080021,
+        "bias": -0.20652678788986356
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_035_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.28444102901228224,
+      "seed": 60003,
+      "gate_cost": 932.2,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -56.50672629469256,
+        "mse": 0.12700084961413408,
+        "bias": 0.14410674037524365
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_036_comp.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.10911827681929977,
+      "seed": 60003,
+      "gate_cost": 937.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -54.548790941617604,
+        "mse": 0.19934261983830562,
+        "bias": -0.19093224597953215
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_037_plain.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.2879762081058495,
+      "seed": 60003,
+      "gate_cost": 929.2,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -56.40049607769812,
+        "mse": 0.13014564737241868,
+        "bias": 0.14459406980994152
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_038_comp.py",
+      "deletions": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.16079973088850055,
+      "seed": 60003,
+      "gate_cost": 935.2,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -51.790105909549226,
+        "mse": 0.37624320463362726,
+        "bias": -0.4194897508528265
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_039_plain.py",
+      "deletions": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.3083940626380132,
+      "seed": 60003,
+      "gate_cost": 930.2,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -55.134229426588426,
+        "mse": 0.1742032740780717,
+        "bias": 0.2186681438840156
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_040_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.13873161685341284,
+      "seed": 60003,
+      "gate_cost": 930.2,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -50.63258237190232,
+        "mse": 0.4911577696921068,
+        "bias": -0.5247529087475633
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_041_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.3104154953865512,
+      "seed": 60003,
+      "gate_cost": 925.2,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -55.736722479842335,
+        "mse": 0.15163763689483584,
+        "bias": 0.19357067799707603
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_042_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.12789377572280855,
+      "seed": 60003,
+      "gate_cost": 926.2,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -51.858138455365655,
+        "mse": 0.370395251417253,
+        "bias": -0.4034078795077973
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_043_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.3211352200454206,
+      "seed": 60003,
+      "gate_cost": 921.2,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -54.92511943701889,
+        "mse": 0.18279626262582999,
+        "bias": 0.2547305220516569
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_044_comp.py",
+      "deletions": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.16817726987485532,
+      "seed": 60003,
+      "gate_cost": 926.4,
+      "partial_product_count": 89,
+      "small": {
+        "evm_db": -53.913041328574984,
+        "mse": 0.23076775385390016,
+        "bias": -0.23625388340643275
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_045_plain.py",
+      "deletions": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.39940199270623933,
+      "seed": 60003,
+      "gate_cost": 921.4,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -53.79758376738431,
+        "mse": 0.23698501140750639,
+        "bias": 0.30809309515107214
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_046_comp.py",
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            4,
+            4
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.2058100494801185,
+      "seed": 60003,
+      "gate_cost": 923.6,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -54.548625052260235,
+        "mse": 0.19935023436072277,
+        "bias": -0.08030846430311891
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_047_plain.py",
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.5533299800356739,
+      "seed": 60003,
+      "gate_cost": 918.6,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -51.60715196974876,
+        "mse": 0.39243167929249667,
+        "bias": 0.37558822185672514
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_048_comp.py",
+      "deletions": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            4,
+            2
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.3943754984323602,
+      "seed": 60003,
+      "gate_cost": 926.4,
+      "partial_product_count": 90,
+      "small": {
+        "evm_db": -51.44724228794799,
+        "mse": 0.4071505511248553,
+        "bias": -0.2174917001705653
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_049_plain.py",
+      "deletions": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 1.2888682756009762,
+      "seed": 60003,
+      "gate_cost": 921.4,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -47.69682167275009,
+        "mse": 0.9655996251989294,
+        "bias": 0.7520502101608187
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_050_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.11714260856881245,
+      "seed": 60003,
+      "gate_cost": 921.2,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -53.592092963369126,
+        "mse": 0.24846771121257463,
+        "bias": -0.27572756761695905
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_051_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.3346536374430814,
+      "seed": 60003,
+      "gate_cost": 916.2,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.10599343291761,
+        "mse": 0.22073942783050834,
+        "bias": 0.32222564875730997
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_052_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.1405986782569216,
+      "seed": 60003,
+      "gate_cost": 921.4,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -52.38185355217723,
+        "mse": 0.32831740054006,
+        "bias": -0.33932405884502925
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_053_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.37724570250156103,
+      "seed": 60003,
+      "gate_cost": 916.4,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.26854795329768,
+        "mse": 0.21262996145623933,
+        "bias": 0.2871379294590643
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_054_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.14423654131735045,
+      "seed": 60003,
+      "gate_cost": 922.2,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -52.330735953988416,
+        "mse": 0.3322046142340171,
+        "bias": -0.33737474110623783
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_055_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.38023176244308143,
+      "seed": 60003,
+      "gate_cost": 917.2,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.19231346037512,
+        "mse": 0.21639534279152198,
+        "bias": 0.2912802296539961
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_056_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.14889777669746743,
+      "seed": 60003,
+      "gate_cost": 921.4,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -52.12984370150808,
+        "mse": 0.3479324102866487,
+        "bias": -0.34639033564814814
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_057_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.3813624483592608,
+      "seed": 60003,
+      "gate_cost": 916.4,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.2228315369083,
+        "mse": 0.21488005283050834,
+        "bias": 0.284944947002924
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_058_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.14538438488460192,
+      "seed": 60003,
+      "gate_cost": 922.2,
+      "partial_product_count": 88,
+      "small": {
+        "evm_db": -52.229784786598394,
+        "mse": 0.3400171142340171,
+        "bias": -0.34371002375730997
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_059_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.38212043812534263,
+      "seed": 60003,
+      "gate_cost": 917.2,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.142626764163865,
+        "mse": 0.21888529162193135,
+        "bias": 0.2932295473927875
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_060_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          3
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            8,
+            3
+          ],
+          "negated": true
+        }
+      ],
+      "proxy_score": 0.17179703961169746,
+      "seed": 60003,
+      "gate_cost": 900.4,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.87592061143768,
+        "mse": 0.1848788345069216,
+        "bias": -0.14195563779239767
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_061_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.5677546376867462,
+      "seed": 60003,
+      "gate_cost": 895.4,
+      "partial_product_count": 85,
+      "small": {
+        "evm_db": -51.879843371263455,
+        "mse": 0.36854872973109315,
+        "bias": 0.39995469359161795
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_062_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          7
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            8,
+            7
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.1797920901721263,
+      "seed": 60003,
+      "gate_cost": 900.4,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -55.05718052826697,
+        "mse": 0.17732142100789625,
+        "bias": -0.09249170017056531
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_063_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.5723431184372334,
+      "seed": 60003,
+      "gate_cost": 895.4,
+      "partial_product_count": 85,
+      "small": {
+        "evm_db": -51.71374229775239,
+        "mse": 0.3829173335322627,
+        "bias": 0.40823929398148145
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_064_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.1839967581789489,
+      "seed": 60003,
+      "gate_cost": 894.4,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -54.15654852378818,
+        "mse": 0.2181847555595532,
+        "bias": -0.23698487755847952
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_065_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.572652359421639,
+      "seed": 60003,
+      "gate_cost": 893.4,
+      "partial_product_count": 85,
+      "small": {
+        "evm_db": -51.639122679426904,
+        "mse": 0.38955338981881243,
+        "bias": 0.4087266234161793
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_066_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "negated": false
+        },
+        {
+          "column": 5,
+          "observation": [
+            6,
+            3
+          ],
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.18086471200448498,
+      "seed": 60003,
+      "gate_cost": 899.2,
+      "partial_product_count": 87,
+      "small": {
+        "evm_db": -55.097180725436246,
+        "mse": 0.17569572047183388,
+        "bias": -0.07031821089181287
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_067_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.573589930084407,
+      "seed": 60003,
+      "gate_cost": 894.2,
+      "partial_product_count": 85,
+      "small": {
+        "evm_db": -51.78654766809463,
+        "mse": 0.376551592791522,
+        "bias": 0.40945761756822613
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_068_comp.py",
+      "deletions": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.2802365937052647,
+      "seed": 60003,
+      "gate_cost": 885.6,
+      "partial_product_count": 86,
+      "small": {
+        "evm_db": -51.93774381573228,
+        "mse": 0.3636678208616974,
+        "bias": -0.3956106085526316
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_069_plain.py",
+      "deletions": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.8303965930961028,
+      "seed": 60003,
+      "gate_cost": 885.6,
+      "partial_product_count": 85,
+      "small": {
+        "evm_db": -49.96744272684091,
+        "mse": 0.5724466037564343,
+        "bias": 0.6043893914473685
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_070_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.2471386819118924,
+      "seed": 60003,
+      "gate_cost": 871.6,
+      "partial_product_count": 84,
+      "small": {
+        "evm_db": -52.671301101848954,
+        "mse": 0.3071490282203719,
+        "bias": -0.31081528691520466
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_071_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.8917489737003915,
+      "seed": 60003,
+      "gate_cost": 871.6,
+      "partial_product_count": 83,
+      "small": {
+        "evm_db": -49.184601051532496,
+        "mse": 0.6855184543899625,
+        "bias": 0.6891847130847953
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_072_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.24330934833489434,
+      "seed": 60003,
+      "gate_cost": 872.4,
+      "partial_product_count": 84,
+      "small": {
+        "evm_db": -52.73649514743428,
+        "mse": 0.30257270024766236,
+        "bias": -0.3081349750243665
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_073_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.8923173009421068,
+      "seed": 60003,
+      "gate_cost": 872.4,
+      "partial_product_count": 83,
+      "small": {
+        "evm_db": -49.17963516562861,
+        "mse": 0.6863027501989294,
+        "bias": 0.6918650249756335
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_074_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.24093768897816917,
+      "seed": 60003,
+      "gate_cost": 873.6,
+      "partial_product_count": 84,
+      "small": {
+        "evm_db": -52.71947862798675,
+        "mse": 0.30376056574473836,
+        "bias": -0.3195872167397661
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_075_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.8963569476282667,
+      "seed": 60003,
+      "gate_cost": 873.6,
+      "partial_product_count": 83,
+      "small": {
+        "evm_db": -49.31927981056777,
+        "mse": 0.6645861322652062,
+        "bias": 0.6804127832602339
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_076_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.2477305739684226,
+      "seed": 60003,
+      "gate_cost": 871.6,
+      "partial_product_count": 84,
+      "small": {
+        "evm_db": -52.668879296369454,
+        "mse": 0.30732035497475785,
+        "bias": -0.31495758711013644
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_077_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.8991927176087734,
+      "seed": 60003,
+      "gate_cost": 871.6,
+      "partial_product_count": 83,
+      "small": {
+        "evm_db": -49.23630742011674,
+        "mse": 0.677405180754485,
+        "bias": 0.6850424128898636
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_078_comp.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        {
+          "column": 7,
+          "observation": null,
+          "negated": false
+        }
+      ],
+      "proxy_score": 0.25152228083976763,
+      "seed": 60003,
+      "gate_cost": 870.4,
+      "partial_product_count": 84,
+      "small": {
+        "evm_db": -52.65035685184394,
+        "mse": 0.30863386009171695,
+        "bias": -0.30910963389376217
+      }
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_079_plain.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_score": 0.9230935862734908,
+      "seed": 60003,
+      "gate_cost": 870.4,
+      "partial_product_count": 83,
+      "small": {
+        "evm_db": -49.15369293926845,
+        "mse": 0.6904145923041926,
+        "bias": 0.6908903661062378
+      }
+    }
+  ],
+  "finalists": [
+    {
+      "source": "experiments/6/candidate_g0006_0003/parent.py",
+      "deletions": [],
+      "observations": [],
+      "compensation": [],
+      "gate_cost": 972.2,
+      "evm_db": -58.026732013627964,
+      "partial_product_count": 93,
+      "full_stimulus_cases": 1050624
+    }
+  ],
+  "chosen": {
+    "source": "experiments/6/candidate_g0006_0003/parent.py",
+    "deletions": [],
+    "observations": [],
+    "compensation": [],
+    "gate_cost": 972.2,
+    "evm_db": -58.026732013627964,
+    "partial_product_count": 93,
+    "full_stimulus_cases": 1050624
+  },
+  "proposal_count": 157,
+  "scheduled_count": 74,
+  "search_elapsed_seconds": 10.298344127993914,
+  "search_stopped_at_deadline": false,
+  "selection_reason": "No tested deletion/compensation configuration reaches -57.6 dB even on deterministic broad screening; parent retained; incumbent archive (970.2,-58.026732013627964,93) weakly dominates parent.",
+  "screening_subset": {
+    "small": "fixed stimulus.npy[::256] (4104 cases)",
+    "validation": "fixed stimulus.npy[::32] (32832 cases)"
+  },
+  "search_result": "verified_no_improvement"
+}

@@ -1,0 +1,33 @@
+{
+  "id": 73,
+  "path": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0006/trial_073/candidate.py",
+  "deletions": [
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "compensation": [
+    [
+      4,
+      "one"
+    ],
+    [
+      5,
+      "one"
+    ]
+  ],
+  "observations": [
+    "one",
+    "one"
+  ],
+  "gate_cost": 944.2,
+  "partial_product_count": 93,
+  "subset_evm": -55.959935068109516,
+  "seed": 913006,
+  "budget_seconds": 1800
+}

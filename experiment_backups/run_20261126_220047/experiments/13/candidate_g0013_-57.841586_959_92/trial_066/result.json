@@ -1,0 +1,46 @@
+{
+  "index": 66,
+  "deletions": [
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "XOR",
+      [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ]
+  ],
+  "seed": 731008,
+  "tag": "contiguous-XOR",
+  "proxy": 0.5012121092961868,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_066/candidate.py",
+  "gate_cost": 957.0,
+  "partial_product_count": 91,
+  "screen_evm": -53.556503566637815
+}

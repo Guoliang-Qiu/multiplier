@@ -1,0 +1,33 @@
+{
+  "id": 19,
+  "label": "low-contiguous",
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.2940665184497833,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/019/candidate.py",
+  "gate_cost": 1014,
+  "counts": {
+    "AND": 556,
+    "NOT": 263,
+    "OR": 458
+  },
+  "partial_product_count": 96,
+  "screen_evm_db": -55.58653221102502
+}

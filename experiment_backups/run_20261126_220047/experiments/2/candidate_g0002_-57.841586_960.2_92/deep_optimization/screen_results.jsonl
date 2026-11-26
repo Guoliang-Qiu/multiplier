@@ -1,0 +1,4 @@
+{"trial": "semantic", "cost": 968.2, "slots": 92, "raw_mismatch": 0, "subset_evm": -58.026785971962326}
+{"trial": "factor_or", "cost": 960.2, "slots": 92, "raw_mismatch": 0, "subset_evm": -58.026785971962326}
+{"trial": "factor_and", "cost": 968.2, "slots": 92, "raw_mismatch": 0, "subset_evm": -58.026785971962326}
+{"trial": "factor_both", "cost": 960.2, "slots": 92, "raw_mismatch": 0, "subset_evm": -58.026785971962326}

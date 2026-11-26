@@ -1,0 +1,49 @@
+{
+  "id": 49,
+  "label": "column-8",
+  "deletions": [
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ]
+  ],
+  "compensation": [],
+  "proxy": 43.33047672017097,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/049/candidate.py",
+  "gate_cost": 979,
+  "counts": {
+    "AND": 542,
+    "NOT": 258,
+    "OR": 437
+  },
+  "partial_product_count": 92,
+  "screen_evm_db": -31.29207422486808
+}

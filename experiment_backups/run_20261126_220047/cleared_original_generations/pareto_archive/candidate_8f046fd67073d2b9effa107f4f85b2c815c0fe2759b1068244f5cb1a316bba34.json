@@ -1,0 +1,47 @@
+{
+  "path": "/home/guoliang/multiplier/generations/11/candidate_g0011_-57.776113_957_93.py",
+  "parent_paths": [
+    "/home/guoliang/multiplier/generations/10/candidate_g0010_-57.776113_957_93.py"
+  ],
+  "passed": true,
+  "objectives": [
+    957.0,
+    -57.77611271366918,
+    93
+  ],
+  "details": {
+    "gate_cost": 957.0,
+    "partial_product_count": 93,
+    "performance": {
+      "avg_abs_error": 0.2638099997596666,
+      "bias": 0.23827927944488228,
+      "error_cases": 1038524,
+      "error_rate": 0.9884830348440545,
+      "evm_db": -57.77611271366918,
+      "mae": 0.2638099997596666,
+      "max_abs_error": 0.875,
+      "mse": 0.09136219116447032,
+      "rmse": 0.3117698515353865,
+      "runtime_seconds": 29.431887676997576,
+      "total_cases": 1050624
+    },
+    "implementation": "/home/guoliang/multiplier/generations/11/candidate_g0011_-57.776113_957_93.py"
+  },
+  "cost": {
+    "gate_cost": 957.0
+  },
+  "partial_product_count": 93,
+  "performance": {
+    "evm_db": -57.77611271366918,
+    "avg_abs_error": 0.2638099997596666,
+    "bias": 0.23827927944488228,
+    "error_cases": 1038524,
+    "error_rate": 0.9884830348440545,
+    "mae": 0.2638099997596666,
+    "max_abs_error": 0.875,
+    "mse": 0.09136219116447032,
+    "rmse": 0.3117698515353865,
+    "runtime_seconds": 29.431887676997576,
+    "total_cases": 1050624
+  }
+}

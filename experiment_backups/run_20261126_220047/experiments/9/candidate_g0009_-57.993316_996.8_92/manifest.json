@@ -1,0 +1,2858 @@
+{
+  "deadline": {
+    "start_monotonic": 102456.206880001,
+    "deadline_monotonic": 104256.206880001,
+    "seed": 9000
+  },
+  "parent": {
+    "cost": 996.8,
+    "evm_db": -57.99331559074916,
+    "count": 92
+  },
+  "population": [
+    [
+      1010.6,
+      -58.18330682718984,
+      93.0
+    ],
+    [
+      965.2,
+      -57.65277192275167,
+      91.0
+    ],
+    [
+      958.2,
+      -57.77611271366918,
+      93.0
+    ],
+    [
+      973.2,
+      -57.852453944355204,
+      92.0
+    ],
+    [
+      970.2,
+      -57.71198998619433,
+      91.0
+    ],
+    [
+      953.2,
+      -57.65402447296011,
+      92.0
+    ],
+    [
+      996.8,
+      -57.99331559074916,
+      92.0
+    ],
+    [
+      960.2,
+      -57.84158629896105,
+      92.0
+    ],
+    [
+      986.2,
+      -57.90019115841574,
+      92.0
+    ],
+    [
+      970.2,
+      -58.026732013627964,
+      93.0
+    ],
+    [
+      959.2,
+      -57.61668813404249,
+      90.0
+    ],
+    [
+      969.2,
+      -57.852783302448394,
+      93.0
+    ],
+    [
+      1020.2,
+      -58.291617784559755,
+      97.0
+    ],
+    [
+      982.0,
+      -57.72968266051895,
+      91.0
+    ],
+    [
+      1038.0,
+      -58.34955620145295,
+      100.0
+    ]
+  ],
+  "original_slots": [
+    [
+      4,
+      0,
+      65
+    ],
+    [
+      4,
+      1,
+      135
+    ],
+    [
+      4,
+      2,
+      254
+    ],
+    [
+      4,
+      3,
+      279
+    ],
+    [
+      4,
+      4,
+      324
+    ],
+    [
+      4,
+      5,
+      1
+    ],
+    [
+      5,
+      0,
+      66
+    ],
+    [
+      5,
+      1,
+      103
+    ],
+    [
+      5,
+      2,
+      133
+    ],
+    [
+      5,
+      3,
+      255
+    ],
+    [
+      5,
+      4,
+      292
+    ],
+    [
+      5,
+      5,
+      322
+    ],
+    [
+      6,
+      0,
+      67
+    ],
+    [
+      6,
+      1,
+      104
+    ],
+    [
+      6,
+      2,
+      128
+    ],
+    [
+      6,
+      3,
+      173
+    ],
+    [
+      6,
+      4,
+      256
+    ],
+    [
+      6,
+      5,
+      293
+    ],
+    [
+      6,
+      6,
+      317
+    ],
+    [
+      6,
+      7,
+      362
+    ],
+    [
+      7,
+      0,
+      68
+    ],
+    [
+      7,
+      1,
+      105
+    ],
+    [
+      7,
+      2,
+      141
+    ],
+    [
+      7,
+      3,
+      171
+    ],
+    [
+      7,
+      4,
+      257
+    ],
+    [
+      7,
+      5,
+      294
+    ],
+    [
+      7,
+      6,
+      330
+    ],
+    [
+      7,
+      7,
+      360
+    ],
+    [
+      8,
+      0,
+      69
+    ],
+    [
+      8,
+      1,
+      106
+    ],
+    [
+      8,
+      2,
+      142
+    ],
+    [
+      8,
+      3,
+      166
+    ],
+    [
+      8,
+      4,
+      200
+    ],
+    [
+      8,
+      5,
+      258
+    ],
+    [
+      8,
+      6,
+      295
+    ],
+    [
+      8,
+      7,
+      331
+    ],
+    [
+      8,
+      8,
+      355
+    ],
+    [
+      8,
+      9,
+      389
+    ],
+    [
+      9,
+      0,
+      72
+    ],
+    [
+      9,
+      1,
+      107
+    ],
+    [
+      9,
+      2,
+      143
+    ],
+    [
+      9,
+      3,
+      179
+    ],
+    [
+      9,
+      4,
+      197
+    ],
+    [
+      9,
+      5,
+      261
+    ],
+    [
+      9,
+      6,
+      296
+    ],
+    [
+      9,
+      7,
+      332
+    ],
+    [
+      9,
+      8,
+      368
+    ],
+    [
+      9,
+      9,
+      386
+    ],
+    [
+      10,
+      0,
+      108
+    ],
+    [
+      10,
+      1,
+      144
+    ],
+    [
+      10,
+      2,
+      180
+    ],
+    [
+      10,
+      3,
+      193
+    ],
+    [
+      10,
+      4,
+      201
+    ],
+    [
+      10,
+      5,
+      297
+    ],
+    [
+      10,
+      6,
+      333
+    ],
+    [
+      10,
+      7,
+      369
+    ],
+    [
+      10,
+      8,
+      382
+    ],
+    [
+      10,
+      9,
+      390
+    ],
+    [
+      10,
+      10,
+      1
+    ]
+  ],
+  "trials": [
+    {
+      "tag": "trial_000",
+      "cost": 971.0,
+      "mse_subset": 0.17711511254310608,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_001",
+      "cost": 971.2,
+      "mse_subset": 0.17911401391029358,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_002",
+      "cost": 973.2,
+      "mse_subset": 0.1704050600528717,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_003",
+      "cost": 973.0,
+      "mse_subset": 0.1687113344669342,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_004",
+      "cost": 971.0,
+      "mse_subset": 0.1766001284122467,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_005",
+      "cost": 970.8,
+      "mse_subset": 0.17783990502357483,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_006",
+      "cost": 967.2,
+      "mse_subset": 0.1720224916934967,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_007",
+      "cost": 973.0,
+      "mse_subset": 0.17204537987709045,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_008",
+      "cost": 967.2,
+      "mse_subset": 0.17213311791419983,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_009",
+      "cost": 973.2,
+      "mse_subset": 0.16942086815834045,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_010",
+      "cost": 971.0,
+      "mse_subset": 0.17961755394935608,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_011",
+      "cost": 971.0,
+      "mse_subset": 0.17820611596107483,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_012",
+      "cost": 973.8,
+      "mse_subset": 0.16766229271888733,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_013",
+      "cost": 973.0,
+      "mse_subset": 0.16998162865638733,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_014",
+      "cost": 973.2,
+      "mse_subset": 0.16416040062904358,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 1.3499999999999996,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_015",
+      "cost": 979.0,
+      "count": 91,
+      "mse_subset": 0.12167230248451233,
+      "mse_validation": 0.12075065076351166,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          5,
+          false
+        ]
+      ],
+      "status": "validated",
+      "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/trials/trial_015/candidate.py",
+      "proxy_score": 0.3999999999999999,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_016",
+      "cost": 979.2,
+      "count": 91,
+      "mse_subset": 0.12426629662513733,
+      "mse_validation": 0.12325595319271088,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          5,
+          false
+        ]
+      ],
+      "status": "validated",
+      "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/trials/trial_016/candidate.py",
+      "proxy_score": 0.3999999999999999,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_017",
+      "cost": 983.0,
+      "mse_subset": 0.18341317772865295,
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.3500000000000001,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_018",
+      "cost": 986.0,
+      "mse_subset": 0.19527307152748108,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.3500000000000001,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_019",
+      "cost": 986.0,
+      "mse_subset": 0.19740167260169983,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.3500000000000001,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_020",
+      "cost": 985.8,
+      "mse_subset": 0.20022454857826233,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.3500000000000001,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_021",
+      "cost": 985.8,
+      "mse_subset": 0.19884362816810608,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.3500000000000001,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_022",
+      "cost": 983.0,
+      "mse_subset": 0.18493905663490295,
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.3500000000000001,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_023",
+      "cost": 986.0,
+      "count": 92,
+      "mse_subset": 0.13276544213294983,
+      "mse_validation": 0.13142798840999603,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          5,
+          false
+        ]
+      ],
+      "status": "validated",
+      "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/trials/trial_023/candidate.py",
+      "proxy_score": -1.3,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_024",
+      "cost": 988.0,
+      "count": 92,
+      "mse_subset": 0.13159814476966858,
+      "mse_validation": 0.1298682540655136,
+      "deletions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          5,
+          false
+        ]
+      ],
+      "status": "validated",
+      "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/trials/trial_024/candidate.py",
+      "proxy_score": -1.3,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_025",
+      "cost": 974.2,
+      "mse_subset": 0.16467919945716858,
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -43.371221923828124,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_026",
+      "cost": 958.4,
+      "mse_subset": 0.2127176821231842,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -51.1012939453125,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_027",
+      "cost": 968.0,
+      "mse_subset": 0.20280328392982483,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -52.3097900390625,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_028",
+      "cost": 958.2,
+      "mse_subset": 0.21377435326576233,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -52.69774475097656,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_029",
+      "cost": 958.2,
+      "mse_subset": 0.21993890404701233,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -52.99986877441406,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_030",
+      "cost": 967.2,
+      "mse_subset": 0.20339837670326233,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -54.16716613769531,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_031",
+      "cost": 962.0,
+      "mse_subset": 0.22526422142982483,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -55.01517333984375,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_032",
+      "cost": 962.2,
+      "mse_subset": 0.2191568911075592,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -55.91124572753906,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_033",
+      "cost": 967.2,
+      "mse_subset": 0.2050730288028717,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -56.85881652832031,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_034",
+      "cost": 967.2,
+      "mse_subset": 0.20724740624427795,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -57.730856323242186,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_035",
+      "cost": 962.2,
+      "mse_subset": 0.21995416283607483,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -57.90251770019531,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_036",
+      "cost": 968.2,
+      "mse_subset": 0.20407357811927795,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -58.69559326171875,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_037",
+      "cost": 962.0,
+      "mse_subset": 0.2256876528263092,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -59.51956787109375,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_038",
+      "cost": 967.4,
+      "mse_subset": 0.20532479882240295,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -60.243978881835936,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_039",
+      "cost": 969.2,
+      "mse_subset": 0.18936029076576233,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -72.45596923828126,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_040",
+      "cost": 976.2,
+      "mse_subset": 0.24755731225013733,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -77.86385498046874,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_041",
+      "cost": 976.2,
+      "mse_subset": 0.2419535219669342,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -78.35137329101562,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_042",
+      "cost": 975.0,
+      "mse_subset": 0.22772851586341858,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -80.9983917236328,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_043",
+      "cost": 978.0,
+      "mse_subset": 0.17903009057044983,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -83.0078338623047,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_044",
+      "cost": 974.0,
+      "mse_subset": 0.22867456078529358,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -83.56644592285156,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_045",
+      "cost": 977.0,
+      "mse_subset": 0.21523919701576233,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -85.51995239257812,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_046",
+      "cost": 974.0,
+      "mse_subset": 0.23154321312904358,
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -87.04430541992187,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_047",
+      "cost": 976.2,
+      "mse_subset": 0.21729913353919983,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -88.28026733398437,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_048",
+      "cost": 977.2,
+      "mse_subset": 0.3375612795352936,
+      "deletions": [
+        [
+          6,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ],
+        [
+          9,
+          8,
+          6,
+          true
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -90.97228088378907,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_049",
+      "cost": 980.2,
+      "mse_subset": 0.36079660058021545,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ],
+        [
+          9,
+          8,
+          6,
+          true
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -90.97228088378907,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_050",
+      "cost": 980.0,
+      "mse_subset": 0.3620707094669342,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ],
+        [
+          9,
+          8,
+          6,
+          true
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -90.97228088378907,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_051",
+      "cost": 968.2,
+      "mse_subset": 0.18504586815834045,
+      "deletions": [
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -94.66707458496094,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_052",
+      "cost": 977.2,
+      "mse_subset": 0.1814524233341217,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -94.66707458496094,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_053",
+      "cost": 977.0,
+      "mse_subset": 0.1828867495059967,
+      "deletions": [
+        [
+          6,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -94.66707458496094,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_054",
+      "cost": 986.0,
+      "count": 91,
+      "mse_subset": 0.10653939843177795,
+      "mse_validation": 0.10366605222225189,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          10,
+          false
+        ]
+      ],
+      "status": "validated",
+      "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/trials/trial_054/candidate.py",
+      "proxy_score": -95.80402526855468,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_055",
+      "cost": 968.2,
+      "mse_subset": 0.1959635317325592,
+      "deletions": [
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -97.94237365722657,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_056",
+      "cost": 977.0,
+      "mse_subset": 0.18797937035560608,
+      "deletions": [
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -97.94237365722657,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_057",
+      "cost": 982.0,
+      "mse_subset": 0.20947518944740295,
+      "deletions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "comp": [],
+      "status": "screen_rejected",
+      "proxy_score": -99.61111145019531,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_058",
+      "cost": 968.2,
+      "mse_subset": 0.20299020409584045,
+      "deletions": [
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -99.96111145019532,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_059",
+      "cost": 989.0,
+      "count": 91,
+      "mse_subset": 0.1289621889591217,
+      "mse_validation": 0.12550662457942963,
+      "deletions": [
+        [
+          10,
+          10
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          10,
+          false
+        ]
+      ],
+      "status": "validated",
+      "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/trials/trial_059/candidate.py",
+      "proxy_score": -106.02474365234374,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_060",
+      "cost": 981.0,
+      "mse_subset": 0.4070231020450592,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ],
+        [
+          9,
+          2,
+          6,
+          true
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -106.66899719238282,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_061",
+      "cost": 970.2,
+      "mse_subset": 0.1923929750919342,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "comp": [
+        [
+          4,
+          5,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -106.7024139404297,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_062",
+      "cost": 961.0,
+      "mse_subset": 0.15902581810951233,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_063",
+      "cost": 957.2,
+      "mse_subset": 0.15812936425209045,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_064",
+      "cost": 961.2,
+      "mse_subset": 0.16438928246498108,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_065",
+      "cost": 957.4,
+      "mse_subset": 0.16066232323646545,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_066",
+      "cost": 957.2,
+      "mse_subset": 0.15902963280677795,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_067",
+      "cost": 961.0,
+      "mse_subset": 0.16319528222084045,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_068",
+      "cost": 957.2,
+      "mse_subset": 0.15812554955482483,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_069",
+      "cost": 961.2,
+      "mse_subset": 0.1649118959903717,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_070",
+      "cost": 957.2,
+      "mse_subset": 0.15745797753334045,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 3.05,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_071",
+      "cost": 943.4,
+      "mse_subset": 0.1515757143497467,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": 0.5854949951171875,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_072",
+      "cost": 943.4,
+      "mse_subset": 0.1515757143497467,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.4719390869140625,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_073",
+      "cost": 943.4,
+      "mse_subset": 0.1515757143497467,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -0.75689697265625,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_074",
+      "cost": 943.4,
+      "mse_subset": 0.1515757143497467,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -1.944793701171875,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_075",
+      "cost": 943.4,
+      "mse_subset": 0.1515757143497467,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -1.9962921142578125,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_076",
+      "cost": 962.0,
+      "mse_subset": 0.15624108910560608,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -7.273715209960938,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_077",
+      "cost": 963.0,
+      "mse_subset": 0.15233102440834045,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -8.482211303710937,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_078",
+      "cost": 962.2,
+      "mse_subset": 0.15498986840248108,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -8.91136474609375,
+      "seed": 9000
+    },
+    {
+      "tag": "trial_079",
+      "cost": 963.0,
+      "mse_subset": 0.15505090355873108,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "comp": [
+        [
+          10,
+          10,
+          6,
+          false
+        ]
+      ],
+      "status": "screen_rejected",
+      "proxy_score": -9.656375122070312,
+      "seed": 9000
+    }
+  ],
+  "finalization": {
+    "decision": "restore_verified_parent_no_eligible_tradeoff",
+    "chosen_source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0000/parent.py",
+    "target": "/home/guoliang/multiplier/generations/9/candidate_g0009_0000.py",
+    "parent_verified": {
+      "gate_cost": 996.8,
+      "evm_db": -57.99331559074916,
+      "partial_product_count": 92,
+      "mae": 0.2590682938782095,
+      "rmse": 0.30407027879248544,
+      "max_abs_error": 0.796875,
+      "error_rate": 0.9884830348440545
+    },
+    "fully_verified_finalists": [
+      {
+        "tag": "trial_054",
+        "gate_cost": 986.0,
+        "evm_db": -57.57073063998604,
+        "partial_product_count": 91,
+        "eligible": false,
+        "reason": "EVM does not meet strict -57.6 dB limit"
+      },
+      {
+        "tag": "trial_015",
+        "gate_cost": 979.0,
+        "evm_db": -56.90317219672218,
+        "partial_product_count": 91,
+        "eligible": false,
+        "reason": "EVM does not meet strict -57.6 dB limit"
+      }
+    ],
+    "complete_population_count": 15,
+    "original_slot_inventory_count": 59,
+    "source_sha256": "e30bcefb84adff526a55fe2e99a132cd98b731b07c0a4cce5baf3f1d44210a54"
+  }
+}

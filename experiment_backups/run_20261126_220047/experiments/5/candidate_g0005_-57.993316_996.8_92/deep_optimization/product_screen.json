@@ -1,0 +1,12 @@
+{
+  "step0_two_select": {
+    "cost": 996.8,
+    "slots": 92,
+    "raw_mismatches": 0
+  },
+  "top_b_xor": {
+    "cost": 1000.8,
+    "slots": 92,
+    "raw_mismatches": 0
+  }
+}

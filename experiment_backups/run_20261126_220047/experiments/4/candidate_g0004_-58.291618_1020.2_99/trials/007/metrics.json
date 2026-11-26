@@ -1,0 +1,39 @@
+{
+  "id": 7,
+  "label": "low-contiguous",
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.21168371205329894,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/007/candidate.py",
+  "gate_cost": 1036,
+  "counts": {
+    "AND": 568,
+    "NOT": 268,
+    "OR": 468
+  },
+  "partial_product_count": 98,
+  "screen_evm_db": -57.98707584450216,
+  "validation_evm_db": -57.84984057989389,
+  "complete_eval": {
+    "avg_abs_error": 0.2612628825226722,
+    "bias": 0.3319293388381571,
+    "error_cases": 1038524,
+    "error_rate": 0.9884830348440545,
+    "evm_db": -57.89143637908594,
+    "mae": 0.2612628825226722,
+    "max_abs_error": 0.796875,
+    "mse": 0.13559843196041635,
+    "rmse": 0.3076578019316308,
+    "runtime_seconds": 25.20066206499905,
+    "total_cases": 1050624
+  }
+}

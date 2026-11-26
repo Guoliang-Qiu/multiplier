@@ -1,0 +1,32 @@
+{
+  "index": 59,
+  "deletions": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "ONE",
+      []
+    ]
+  ],
+  "observations": [],
+  "seed": 731008,
+  "tag": "weighted-beam-one",
+  "proxy": 0.45381221474889244,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_059/candidate.py",
+  "gate_cost": 935.2,
+  "partial_product_count": 90,
+  "screen_evm": -52.98802219626242
+}

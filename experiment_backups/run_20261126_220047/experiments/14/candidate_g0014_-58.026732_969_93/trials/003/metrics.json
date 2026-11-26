@@ -1,0 +1,13 @@
+{
+  "deletions": [
+    [
+      6,
+      3
+    ]
+  ],
+  "actions": [],
+  "proxy": 0.3077119525652931,
+  "gate_cost": 956.0,
+  "partial_product_count": 92,
+  "screen_evm_db": -55.117872983114104
+}

@@ -1,0 +1,27 @@
+{
+  "index": 44,
+  "original_deletions": [
+    [
+      5,
+      0
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      [
+        "and",
+        "a",
+        0,
+        "b",
+        0
+      ]
+    ]
+  ],
+  "proxy": 0.1786182404581706,
+  "gate_cost": 989.0,
+  "partial_product_count": 92,
+  "screen_evm_db": -56.92410328047478,
+  "phase": "shared-predicate",
+  "validation_evm_db": -56.80970633118223
+}

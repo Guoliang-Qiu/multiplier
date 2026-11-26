@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ha_round",
+    "gate_cost": 963.2,
+    "slots": 90,
+    "sampled_raw_mismatch": 0,
+    "sample_size": 7669
+  },
+  {
+    "name": "fa_carry_swap",
+    "gate_cost": 963.2,
+    "slots": 90,
+    "sampled_raw_mismatch": 0,
+    "sample_size": 7669
+  },
+  {
+    "name": "fa_carry_rotate",
+    "gate_cost": 963.2,
+    "slots": 90,
+    "sampled_raw_mismatch": 0,
+    "sample_size": 7669
+  },
+  {
+    "name": "fa_output_swap",
+    "gate_cost": 963.2,
+    "slots": 90,
+    "sampled_raw_mismatch": 0,
+    "sample_size": 7669
+  },
+  {
+    "name": "fa_output_rotate",
+    "gate_cost": 963.2,
+    "slots": 90,
+    "sampled_raw_mismatch": 0,
+    "sample_size": 7669
+  },
+  {
+    "name": "or7_disjoint",
+    "gate_cost": 962.2,
+    "slots": 90,
+    "sampled_raw_mismatch": 719,
+    "sample_size": 7669
+  }
+]

@@ -1,0 +1,2156 @@
+{
+  "seed": 110008,
+  "start_monotonic": 111197.908876188,
+  "deadline_monotonic": 112997.908876188,
+  "parent": {
+    "cost": 970.2,
+    "slots": 91,
+    "screen_evm": -60.249974585715606,
+    "complete_gate_cost": {
+      "gate_cost": 970.2,
+      "partial_product_count": 91,
+      "counts": {
+        "AND": 426,
+        "MUX_XOR": 34,
+        "NOT": 236,
+        "OR": 381
+      }
+    },
+    "complete_eval": {
+      "evm_db": -57.71198998619433,
+      "mae": 0.26525579233150964,
+      "rmse": 0.3140799785058576,
+      "max_abs_error": 0.921875,
+      "total_cases": 1050624
+    }
+  },
+  "trials": [
+    {
+      "number": 0,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [],
+      "proxy": -9.0,
+      "screen_evm": -56.90611323565831,
+      "cost": 969.2,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_000/candidate.py"
+    },
+    {
+      "number": 1,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": -9.0,
+      "screen_evm": -48.36432075814614,
+      "cost": 969.2,
+      "slots": 91,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_001/candidate.py"
+    },
+    {
+      "number": 2,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": -9.0,
+      "screen_evm": -43.39062514463515,
+      "cost": 972.2,
+      "slots": 91,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_002/candidate.py"
+    },
+    {
+      "number": 3,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": -9.0,
+      "screen_evm": -37.84169320648975,
+      "cost": 969.2,
+      "slots": 91,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_003/candidate.py"
+    },
+    {
+      "number": 4,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": -9.0,
+      "screen_evm": -32.03499009420057,
+      "cost": 969.2,
+      "slots": 91,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_004/candidate.py"
+    },
+    {
+      "number": 5,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": -9.0,
+      "screen_evm": -51.60900723945237,
+      "cost": 973.2,
+      "slots": 91,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_005/candidate.py"
+    },
+    {
+      "number": 6,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": -9.0,
+      "screen_evm": -47.22749380346025,
+      "cost": 976.2,
+      "slots": 91,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_006/candidate.py"
+    },
+    {
+      "number": 7,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [],
+      "proxy": 13.123669457890465,
+      "screen_evm": -58.20998960698262,
+      "cost": 958.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_007/candidate.py",
+      "validation_evm": -55.60866325532382
+    },
+    {
+      "number": 8,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 13.123669457890465,
+      "screen_evm": -49.50223550301331,
+      "cost": 958.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_008/candidate.py"
+    },
+    {
+      "number": 9,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 13.123669457890465,
+      "screen_evm": -44.02108271845404,
+      "cost": 961.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_009/candidate.py"
+    },
+    {
+      "number": 10,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 13.123669457890465,
+      "screen_evm": -38.16666031657496,
+      "cost": 958.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_010/candidate.py"
+    },
+    {
+      "number": 11,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 13.123669457890465,
+      "screen_evm": -32.19882983865316,
+      "cost": 958.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_011/candidate.py"
+    },
+    {
+      "number": 12,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 13.123669457890465,
+      "screen_evm": -52.78908801255416,
+      "cost": 962.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_012/candidate.py"
+    },
+    {
+      "number": 13,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 13.123669457890465,
+      "screen_evm": -47.88150638691563,
+      "cost": 965.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_013/candidate.py"
+    },
+    {
+      "number": 14,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [],
+      "proxy": 25.651364346349645,
+      "screen_evm": -59.14512375684593,
+      "cost": 941.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_014/candidate.py",
+      "validation_evm": -56.55178620438316
+    },
+    {
+      "number": 15,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 25.651364346349645,
+      "screen_evm": -51.19278387879359,
+      "cost": 944.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_015/candidate.py"
+    },
+    {
+      "number": 16,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 25.651364346349645,
+      "screen_evm": -44.8573899239655,
+      "cost": 941.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_016/candidate.py"
+    },
+    {
+      "number": 17,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 25.651364346349645,
+      "screen_evm": -38.57185104832043,
+      "cost": 941.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_017/candidate.py"
+    },
+    {
+      "number": 18,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 25.651364346349645,
+      "screen_evm": -32.3969702282913,
+      "cost": 941.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_018/candidate.py"
+    },
+    {
+      "number": 19,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 25.651364346349645,
+      "screen_evm": -54.73430137280243,
+      "cost": 948.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_019/candidate.py"
+    },
+    {
+      "number": 20,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 25.651364346349645,
+      "screen_evm": -48.965537471737434,
+      "cost": 945.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_020/candidate.py"
+    },
+    {
+      "number": 21,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [],
+      "proxy": 27.240839576431952,
+      "screen_evm": -59.348795151833244,
+      "cost": 948.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_021/candidate.py",
+      "validation_evm": -53.93468074902514
+    },
+    {
+      "number": 22,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 27.240839576431952,
+      "screen_evm": -50.5269394887624,
+      "cost": 951.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_022/candidate.py"
+    },
+    {
+      "number": 23,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 27.240839576431952,
+      "screen_evm": -44.52813667679401,
+      "cost": 948.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_023/candidate.py"
+    },
+    {
+      "number": 24,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 27.240839576431952,
+      "screen_evm": -38.41217294797431,
+      "cost": 948.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_024/candidate.py"
+    },
+    {
+      "number": 25,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 27.240839576431952,
+      "screen_evm": -32.318771178399835,
+      "cost": 948.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_025/candidate.py"
+    },
+    {
+      "number": 26,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 27.240839576431952,
+      "screen_evm": -54.08992956869211,
+      "cost": 955.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_026/candidate.py"
+    },
+    {
+      "number": 27,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 27.240839576431952,
+      "screen_evm": -48.65827372797516,
+      "cost": 952.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_027/candidate.py"
+    },
+    {
+      "number": 28,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [],
+      "proxy": 33.25213239581432,
+      "screen_evm": -58.20998960698262,
+      "cost": 958.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_028/candidate.py",
+      "validation_evm": -55.60866325532382
+    },
+    {
+      "number": 29,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 33.25213239581432,
+      "screen_evm": -49.50223550301331,
+      "cost": 958.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_029/candidate.py"
+    },
+    {
+      "number": 30,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 33.25213239581432,
+      "screen_evm": -44.02108271845404,
+      "cost": 961.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_030/candidate.py"
+    },
+    {
+      "number": 31,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 33.25213239581432,
+      "screen_evm": -38.16666031657496,
+      "cost": 958.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_031/candidate.py"
+    },
+    {
+      "number": 32,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 33.25213239581432,
+      "screen_evm": -32.19882983865316,
+      "cost": 958.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_032/candidate.py"
+    },
+    {
+      "number": 33,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 33.25213239581432,
+      "screen_evm": -52.78908801255416,
+      "cost": 962.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_033/candidate.py"
+    },
+    {
+      "number": 34,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 33.25213239581432,
+      "screen_evm": -47.88150638691563,
+      "cost": 965.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_034/candidate.py"
+    },
+    {
+      "number": 35,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [],
+      "proxy": 33.299355284170325,
+      "screen_evm": -58.20998960698262,
+      "cost": 958.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_035/candidate.py",
+      "validation_evm": -55.60866325532382
+    },
+    {
+      "number": 36,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 33.299355284170325,
+      "screen_evm": -49.50223550301331,
+      "cost": 958.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_036/candidate.py"
+    },
+    {
+      "number": 37,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 33.299355284170325,
+      "screen_evm": -44.02108271845404,
+      "cost": 961.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_037/candidate.py"
+    },
+    {
+      "number": 38,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 33.299355284170325,
+      "screen_evm": -38.16666031657496,
+      "cost": 958.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_038/candidate.py"
+    },
+    {
+      "number": 39,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 33.299355284170325,
+      "screen_evm": -32.19882983865316,
+      "cost": 958.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_039/candidate.py"
+    },
+    {
+      "number": 40,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 33.299355284170325,
+      "screen_evm": -52.78908801255416,
+      "cost": 962.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_040/candidate.py"
+    },
+    {
+      "number": 41,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 33.299355284170325,
+      "screen_evm": -47.88150638691563,
+      "cost": 965.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_041/candidate.py"
+    },
+    {
+      "number": 42,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [],
+      "proxy": 36.191345740200404,
+      "screen_evm": -57.74304692943093,
+      "cost": 933.6,
+      "slots": 87,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_042/candidate.py",
+      "validation_evm": -55.10408291239132
+    },
+    {
+      "number": 43,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 36.191345740200404,
+      "screen_evm": -51.88239914448247,
+      "cost": 936.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_043/candidate.py"
+    },
+    {
+      "number": 44,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 36.191345740200404,
+      "screen_evm": -45.231217535602056,
+      "cost": 933.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_044/candidate.py"
+    },
+    {
+      "number": 45,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 36.191345740200404,
+      "screen_evm": -38.75881677780547,
+      "cost": 933.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_045/candidate.py"
+    },
+    {
+      "number": 46,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 36.191345740200404,
+      "screen_evm": -32.48975924081375,
+      "cost": 933.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_046/candidate.py"
+    },
+    {
+      "number": 47,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 36.191345740200404,
+      "screen_evm": -54.90495593624477,
+      "cost": 940.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_047/candidate.py"
+    },
+    {
+      "number": 48,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 36.191345740200404,
+      "screen_evm": -49.24024444069363,
+      "cost": 937.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_048/candidate.py"
+    },
+    {
+      "number": 49,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [],
+      "proxy": 37.20518833103313,
+      "screen_evm": -59.14512375684593,
+      "cost": 941.6,
+      "slots": 87,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_049/candidate.py",
+      "validation_evm": -56.55178620438316
+    },
+    {
+      "number": 50,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 37.20518833103313,
+      "screen_evm": -51.19278387879359,
+      "cost": 944.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_050/candidate.py"
+    },
+    {
+      "number": 51,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 37.20518833103313,
+      "screen_evm": -44.8573899239655,
+      "cost": 941.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_051/candidate.py"
+    },
+    {
+      "number": 52,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 37.20518833103313,
+      "screen_evm": -38.57185104832043,
+      "cost": 941.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_052/candidate.py"
+    },
+    {
+      "number": 53,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 37.20518833103313,
+      "screen_evm": -32.3969702282913,
+      "cost": 941.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_053/candidate.py"
+    },
+    {
+      "number": 54,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 37.20518833103313,
+      "screen_evm": -54.73430137280243,
+      "cost": 948.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_054/candidate.py"
+    },
+    {
+      "number": 55,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 37.20518833103313,
+      "screen_evm": -48.965537471737434,
+      "cost": 945.6,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_055/candidate.py"
+    },
+    {
+      "number": 56,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [],
+      "proxy": 37.729437819807245,
+      "screen_evm": -58.73973750583363,
+      "cost": 942.4,
+      "slots": 87,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_056/candidate.py",
+      "validation_evm": -56.16378182291143
+    },
+    {
+      "number": 57,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 37.729437819807245,
+      "screen_evm": -51.08940707892225,
+      "cost": 945.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_057/candidate.py"
+    },
+    {
+      "number": 58,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 37.729437819807245,
+      "screen_evm": -44.82469371825892,
+      "cost": 942.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_058/candidate.py"
+    },
+    {
+      "number": 59,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 37.729437819807245,
+      "screen_evm": -38.56015181997527,
+      "cost": 942.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_059/candidate.py"
+    },
+    {
+      "number": 60,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 37.729437819807245,
+      "screen_evm": -32.39221818341594,
+      "cost": 942.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_060/candidate.py"
+    },
+    {
+      "number": 61,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 37.729437819807245,
+      "screen_evm": -54.37185433869566,
+      "cost": 949.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_061/candidate.py"
+    },
+    {
+      "number": 62,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 37.729437819807245,
+      "screen_evm": -48.79684275370196,
+      "cost": 946.4,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_062/candidate.py"
+    },
+    {
+      "number": 63,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [],
+      "proxy": 42.264494453595844,
+      "screen_evm": -58.256602180467176,
+      "cost": 944.4,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_063/candidate.py",
+      "validation_evm": -55.62071904515106
+    },
+    {
+      "number": 64,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 42.264494453595844,
+      "screen_evm": -51.201803508370105,
+      "cost": 947.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_064/candidate.py"
+    },
+    {
+      "number": 65,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 42.264494453595844,
+      "screen_evm": -44.89850892032589,
+      "cost": 944.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_065/candidate.py"
+    },
+    {
+      "number": 66,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 42.264494453595844,
+      "screen_evm": -38.59983268834458,
+      "cost": 944.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_066/candidate.py"
+    },
+    {
+      "number": 67,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 42.264494453595844,
+      "screen_evm": -32.412541896743065,
+      "cost": 944.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_067/candidate.py"
+    },
+    {
+      "number": 68,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 42.264494453595844,
+      "screen_evm": -54.51271651705218,
+      "cost": 951.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_068/candidate.py"
+    },
+    {
+      "number": 69,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 42.264494453595844,
+      "screen_evm": -48.94597795651539,
+      "cost": 948.4,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_069/candidate.py"
+    },
+    {
+      "number": 70,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [],
+      "proxy": 51.04413388566067,
+      "screen_evm": -57.109544675404685,
+      "cost": 934.8,
+      "slots": 88,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_070/candidate.py"
+    },
+    {
+      "number": 71,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 51.04413388566067,
+      "screen_evm": -51.95691297777184,
+      "cost": 937.8,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_071/candidate.py"
+    },
+    {
+      "number": 72,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 51.04413388566067,
+      "screen_evm": -45.301987360215435,
+      "cost": 934.8,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_072/candidate.py"
+    },
+    {
+      "number": 73,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          9,
+          "one"
+        ]
+      ],
+      "proxy": 51.04413388566067,
+      "screen_evm": -38.799252389750954,
+      "cost": 934.8,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_073/candidate.py"
+    },
+    {
+      "number": 74,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          10,
+          "one"
+        ]
+      ],
+      "proxy": 51.04413388566067,
+      "screen_evm": -32.5108499794711,
+      "cost": 934.8,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_074/candidate.py"
+    },
+    {
+      "number": 75,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "original[7][0]"
+        ]
+      ],
+      "proxy": 51.04413388566067,
+      "screen_evm": -54.98016974659504,
+      "cost": 941.8,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_075/candidate.py"
+    },
+    {
+      "number": 76,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "original[8][0]"
+        ]
+      ],
+      "proxy": 51.04413388566067,
+      "screen_evm": -49.358614808694,
+      "cost": 938.8,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_076/candidate.py"
+    },
+    {
+      "number": 77,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "corrections": [],
+      "proxy": 51.58462412317428,
+      "screen_evm": -58.593662902556716,
+      "cost": 941.6,
+      "slots": 89,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_077/candidate.py",
+      "validation_evm": -56.010765591225216
+    },
+    {
+      "number": 78,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          7,
+          "one"
+        ]
+      ],
+      "proxy": 51.58462412317428,
+      "screen_evm": -51.03870573847754,
+      "cost": 944.6,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_078/candidate.py"
+    },
+    {
+      "number": 79,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "corrections": [
+        [
+          8,
+          "one"
+        ]
+      ],
+      "proxy": 51.58462412317428,
+      "screen_evm": -44.806656825754686,
+      "cost": 941.6,
+      "slots": 90,
+      "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_079/candidate.py"
+    }
+  ],
+  "finished": true,
+  "verified_finalist": {
+    "number": 14,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "compensation_bits": [],
+    "gate_cost": 941.6,
+    "partial_product_count": 88,
+    "evm_db": -56.56541794446542,
+    "mae": 0.29501896759687574,
+    "rmse": 0.3584007044568816,
+    "max_abs_error": 1.171875,
+    "eligible": false
+  },
+  "population_comparison": {
+    "archive_records": 16,
+    "all_population_records": 35,
+    "parent_dominators": []
+  },
+  "decision": "Restore verified parent: no trial passed full EVM strictly below -57.6 dB with improved complete Pareto trade-off.",
+  "search_notes": "Seeded deterministic proxy screening used 80/80 configuration cap; 16,384-row deterministic validation exposed subset bias; 1,050,624-row authoritative verification rejected finalist 14. No sampled absence treated as proof of don\u2019t-care."
+}

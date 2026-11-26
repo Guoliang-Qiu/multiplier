@@ -1,0 +1,26 @@
+{
+  "id": 3,
+  "deletions": [
+    [
+      4,
+      1
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 4,
+      "observation": 716,
+      "mode": "node",
+      "other": 0
+    }
+  ],
+  "proxy_score": 0.09343773053487142,
+  "cost": 976.2,
+  "slots": 93,
+  "small_evm": -57.42308219606278,
+  "large_evm": -57.74813901643875,
+  "small_mse": 0.09295439720153809,
+  "large_mse": 0.0950113832950592,
+  "eligible_subset": false,
+  "source": "/home/guoliang/multiplier/experiments/5/candidate_g0005_0001/trials/003/candidate.py"
+}

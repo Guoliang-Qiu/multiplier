@@ -1,0 +1,25 @@
+{
+  "trial": 73,
+  "pattern": "beam_1",
+  "deletions": [
+    [
+      4,
+      4
+    ]
+  ],
+  "actions": [
+    [
+      4,
+      null,
+      false
+    ]
+  ],
+  "proxy_mse": 0.09007000847357238,
+  "screen_mse": 0.10240493143762228,
+  "validation_mse": null,
+  "cost": 958.0,
+  "partial_product_count": 93,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0003/trial_073/candidate.py",
+  "seed": 120003,
+  "remaining": 1542.8500284839974
+}

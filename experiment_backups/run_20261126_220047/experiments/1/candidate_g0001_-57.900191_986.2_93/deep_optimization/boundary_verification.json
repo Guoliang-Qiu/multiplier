@@ -1,0 +1,62 @@
+{
+  "boundary_interface": {
+    "inputs": [
+      "compressed_column_6_operand_0",
+      "compressed_column_6_operand_1"
+    ],
+    "outputs": [
+      "raw_bit_6_rounding_predicate",
+      "carry_into_column_7"
+    ],
+    "joint_complete_truth_table": [
+      {
+        "round_operand_0": 0,
+        "round_operand_1": 0,
+        "round_bit": 0,
+        "carry_into_bit_7": 0
+      },
+      {
+        "round_operand_0": 0,
+        "round_operand_1": 1,
+        "round_bit": 1,
+        "carry_into_bit_7": 0
+      },
+      {
+        "round_operand_0": 1,
+        "round_operand_1": 0,
+        "round_bit": 1,
+        "carry_into_bit_7": 0
+      },
+      {
+        "round_operand_0": 1,
+        "round_operand_1": 1,
+        "round_bit": 0,
+        "carry_into_bit_7": 1
+      }
+    ],
+    "column_7_consumers": [
+      "raw_bit_7_from_OR(column_7_operand,carry_into_column_7)",
+      "carry_into_column_8_from_AND(column_7_operand,carry_into_column_7)"
+    ],
+    "column_6_carry_consumers": [
+      "column_7_output_assembly"
+    ],
+    "column_6_rounding_consumers": [
+      "raw_bit_6",
+      "evaluator_rounding"
+    ]
+  },
+  "exact_trials": {
+    "native_retained_xor": {
+      "sampled_raw_equal": true,
+      "sampled_cases": 4104,
+      "formal_whole_circuit_proof": false
+    },
+    "round_sop": {
+      "sampled_raw_equal": true,
+      "sampled_cases": 4104,
+      "formal_whole_circuit_proof": false
+    }
+  },
+  "stimulus_source": "/home/guoliang/multiplier/stimulus.npy"
+}

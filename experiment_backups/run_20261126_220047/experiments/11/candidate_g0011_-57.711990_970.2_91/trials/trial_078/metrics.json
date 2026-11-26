@@ -1,0 +1,24 @@
+{
+  "number": 78,
+  "deletions": [
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      3
+    ]
+  ],
+  "corrections": [
+    [
+      7,
+      "one"
+    ]
+  ],
+  "proxy": 51.58462412317428,
+  "screen_evm": -51.03870573847754,
+  "cost": 944.6,
+  "slots": 90,
+  "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0008/trials/trial_078/candidate.py"
+}

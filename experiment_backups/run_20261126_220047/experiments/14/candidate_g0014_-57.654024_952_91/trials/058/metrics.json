@@ -1,0 +1,58 @@
+{
+  "number": 58,
+  "source": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0006/trials/058/candidate.py",
+  "deletions": [
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "observations": [
+    [
+      10,
+      "slot",
+      [
+        9,
+        4
+      ]
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      "one",
+      null
+    ],
+    [
+      10,
+      "one",
+      null
+    ],
+    [
+      10,
+      "slot",
+      [
+        9,
+        4
+      ]
+    ]
+  ],
+  "proxy_score": 0.24926900584795322,
+  "seed": 140006,
+  "mode": "actual_compressor_local",
+  "gate_cost": 951.0,
+  "partial_product_count": 91,
+  "screen_mse": 16.087114769115782
+}

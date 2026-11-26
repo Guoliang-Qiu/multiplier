@@ -1,0 +1,3289 @@
+{
+  "seed": 871002,
+  "clock": {
+    "start": 96318.996653564,
+    "deadline": 98118.996653564,
+    "budget_seconds": 1800,
+    "seed": 871002
+  },
+  "parent": {
+    "cost": 1010.6,
+    "slots": 93,
+    "screen": {
+      "evm_db": -58.03620037388076,
+      "rmse": 0.30074261865137686,
+      "bias": -0.02248282925194932
+    },
+    "full_evm_db": -58.18330682718984
+  },
+  "trials": [
+    {
+      "index": 0,
+      "deletes": [
+        [
+          4,
+          2
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.04180835938814,
+      "screen": {
+        "evm_db": -55.04180835938814,
+        "rmse": 0.4245360527971147,
+        "bias": -0.1201923809088694
+      },
+      "cost": 1000.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.6445895649958
+    },
+    {
+      "index": 1,
+      "deletes": [
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.0792162236965,
+      "screen": {
+        "evm_db": -55.0792162236965,
+        "rmse": 0.4227116180966313,
+        "bias": -0.11385709825779727
+      },
+      "cost": 1000.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.6091236659995
+    },
+    {
+      "index": 2,
+      "deletes": [
+        [
+          4,
+          0
+        ]
+      ],
+      "additions": [],
+      "proxy": -54.97560628349036,
+      "screen": {
+        "evm_db": -54.976206283490356,
+        "rmse": 0.4277545929915122,
+        "bias": -0.11836489552875244
+      },
+      "cost": 1000.8,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.579710266
+    },
+    {
+      "index": 3,
+      "deletes": [
+        [
+          4,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -54.93911638054505,
+      "screen": {
+        "evm_db": -54.93971638054505,
+        "rmse": 0.42955539368678897,
+        "bias": -0.1245783458211501
+      },
+      "cost": 1000.8,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.5513679669966
+    },
+    {
+      "index": 4,
+      "deletes": [
+        [
+          4,
+          1
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.015528745833436,
+      "screen": {
+        "evm_db": -55.004128745833434,
+        "rmse": 0.4263817014988947,
+        "bias": -0.11592824835526316
+      },
+      "cost": 996.8,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.5230157670012
+    },
+    {
+      "index": 5,
+      "deletes": [
+        [
+          5,
+          2
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.52492995607706,
+      "screen": {
+        "evm_db": -55.52792995607706,
+        "rmse": 0.4014287728675637,
+        "bias": -0.02723429124025341
+      },
+      "cost": 1001.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.495300966999
+    },
+    {
+      "index": 6,
+      "deletes": [
+        [
+          6,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.27040237892626,
+      "screen": {
+        "evm_db": -55.25840237892626,
+        "rmse": 0.41408059307482853,
+        "bias": 0.15161561129385964
+      },
+      "cost": 996.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.4664663680014
+    },
+    {
+      "index": 7,
+      "deletes": [
+        [
+          7,
+          0
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:0"
+        ]
+      ],
+      "proxy": -51.001007205454634,
+      "screen": {
+        "evm_db": -52.392409839493624,
+        "rmse": 0.5759496300481707,
+        "bias": 0.10202984131335283
+      },
+      "cost": 1002.8,
+      "slots": 93,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.429936568995
+    },
+    {
+      "index": 8,
+      "deletes": [
+        [
+          10,
+          9
+        ]
+      ],
+      "additions": [],
+      "proxy": -47.424561899979565,
+      "screen": {
+        "evm_db": -47.430561899979566,
+        "rmse": 1.0197105219616072,
+        "bias": 0.0974002116837232
+      },
+      "cost": 1002.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.3978987689916
+    },
+    {
+      "index": 9,
+      "deletes": [
+        [
+          5,
+          1
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.46493312901962,
+      "screen": {
+        "evm_db": -55.46553312901962,
+        "rmse": 0.4043228996436035,
+        "bias": -0.024188482273391813
+      },
+      "cost": 1000.8,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.3693515689956
+    },
+    {
+      "index": 10,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.74927082181307,
+      "screen": {
+        "evm_db": -55.74327082181307,
+        "rmse": 0.39159889218612026,
+        "bias": -0.02504130878411306
+      },
+      "cost": 988.6,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.3410478699952
+    },
+    {
+      "index": 11,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.87092229881847,
+      "screen": {
+        "evm_db": -55.865522298818476,
+        "rmse": 0.3861258529679249,
+        "bias": -0.018949690850389864
+      },
+      "cost": 988.8,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.312906170002
+    },
+    {
+      "index": 12,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.751414642269104,
+      "screen": {
+        "evm_db": -55.74661464226911,
+        "rmse": 0.3914481667653213,
+        "bias": -0.026381464729532164
+      },
+      "cost": 989.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.283646070995
+    },
+    {
+      "index": 13,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.612255027129926,
+      "screen": {
+        "evm_db": -55.59545502712993,
+        "rmse": 0.3983201201505609,
+        "bias": -0.025406805860136453
+      },
+      "cost": 985.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.2553422710043
+    },
+    {
+      "index": 14,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.73166377249037,
+      "screen": {
+        "evm_db": -55.702863772490375,
+        "rmse": 0.39342486729542897,
+        "bias": -0.018096864339668617
+      },
+      "cost": 981.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.225531071992
+    },
+    {
+      "index": 15,
+      "deletes": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.938955000612566,
+      "screen": {
+        "evm_db": -55.92155500061257,
+        "rmse": 0.3836429710075527,
+        "bias": 0.16014387640107214
+      },
+      "cost": 984.8,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.1966936719982
+    },
+    {
+      "index": 16,
+      "deletes": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:a:0"
+        ]
+      ],
+      "proxy": -52.78660436661826,
+      "screen": {
+        "evm_db": -54.01298787737804,
+        "rmse": 0.4779204363258469,
+        "bias": 0.07266824287280702
+      },
+      "cost": 992.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.162449972995
+    },
+    {
+      "index": 17,
+      "deletes": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -47.252108762338175,
+      "screen": {
+        "evm_db": -49.72840688071851,
+        "rmse": 0.7826807483657505,
+        "bias": 0.2187452409234893
+      },
+      "cost": 990.0,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.1297213729995
+    },
+    {
+      "index": 18,
+      "deletes": [
+        [
+          8,
+          4
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "INPUT:a:0"
+        ]
+      ],
+      "proxy": -43.508823904755666,
+      "screen": {
+        "evm_db": -44.68987797593613,
+        "rmse": 1.3980126360370608,
+        "bias": 0.2389694124634503
+      },
+      "cost": 997.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.061162774
+    },
+    {
+      "index": 19,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:a:0"
+        ]
+      ],
+      "proxy": -54.72516714414759,
+      "screen": {
+        "evm_db": -53.257342836434916,
+        "rmse": 0.5213601750493401,
+        "bias": -0.2036475466008772
+      },
+      "cost": 996.6,
+      "slots": 92,
+      "screen_dominated": true,
+      "remaining_seconds": 1426.020543474995
+    },
+    {
+      "index": 20,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.68383644389069,
+      "screen": {
+        "evm_db": -55.69043644389069,
+        "rmse": 0.39398816243286433,
+        "bias": 0.064261810124269
+      },
+      "cost": 992.8,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.9918501759967
+    },
+    {
+      "index": 21,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.773008134768666,
+      "screen": {
+        "evm_db": -55.776608134768665,
+        "rmse": 0.3900987771182511,
+        "bias": 0.06645479258040936
+      },
+      "cost": 991.8,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.9633755760005
+    },
+    {
+      "index": 22,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.706040967596614,
+      "screen": {
+        "evm_db": -55.71024096759662,
+        "rmse": 0.3930908612306245,
+        "bias": 0.06353081597222222
+      },
+      "cost": 992.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.9344046769984
+    },
+    {
+      "index": 23,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -56.04585594276524,
+      "screen": {
+        "evm_db": -56.04345594276525,
+        "rmse": 0.3782963913525009,
+        "bias": 0.06365264833089669
+      },
+      "cost": 979.8,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.9058992770006
+    },
+    {
+      "index": 24,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.94153625176446,
+      "screen": {
+        "evm_db": -55.939736251764465,
+        "rmse": 0.38284077175546066,
+        "bias": 0.06828227796052631
+      },
+      "cost": 980.0,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.8771957769932
+    },
+    {
+      "index": 25,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.82176116865175,
+      "screen": {
+        "evm_db": -55.80856116865175,
+        "rmse": 0.3886663458225344,
+        "bias": 0.07583588419834308
+      },
+      "cost": 976.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.8454891779984
+    },
+    {
+      "index": 26,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.73945557492791,
+      "screen": {
+        "evm_db": -55.71425557492791,
+        "rmse": 0.3929092171070977,
+        "bias": 0.06584563078703703
+      },
+      "cost": 972.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.8093828790006
+    },
+    {
+      "index": 27,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "additions": [],
+      "proxy": -55.99257596545833,
+      "screen": {
+        "evm_db": -55.94577596545833,
+        "rmse": 0.3825746568235511,
+        "bias": 0.17086512396442496
+      },
+      "cost": 965.0,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.7804807789944
+    },
+    {
+      "index": 28,
+      "deletes": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:1"
+        ]
+      ],
+      "proxy": -54.366783092113856,
+      "screen": {
+        "evm_db": -53.8629371096153,
+        "rmse": 0.4862483494540385,
+        "bias": -0.09119627954434698
+      },
+      "cost": 985.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.7430099799967
+    },
+    {
+      "index": 29,
+      "deletes": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -50.316472325239204,
+      "screen": {
+        "evm_db": -53.26556272586658,
+        "rmse": 0.5208670193670556,
+        "bias": 0.0032237984283625732
+      },
+      "cost": 979.8,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.7013259800005
+    },
+    {
+      "index": 30,
+      "deletes": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -44.625635409247,
+      "screen": {
+        "evm_db": -48.477256763343405,
+        "rmse": 0.903945313399949,
+        "bias": 0.09106492903265107
+      },
+      "cost": 981.2,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.6623253809958
+    },
+    {
+      "index": 31,
+      "deletes": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -40.670807084684576,
+      "screen": {
+        "evm_db": -42.820051841992495,
+        "rmse": 1.7338135932133807,
+        "bias": 0.46582126431530213
+      },
+      "cost": 978.6,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.6229209820012
+    },
+    {
+      "index": 32,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -56.24486051739061,
+      "screen": {
+        "evm_db": -56.22086051739062,
+        "rmse": 0.37064826348172797,
+        "bias": 0.15612340856481483
+      },
+      "cost": 972.6,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.593979281999
+    },
+    {
+      "index": 33,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:c:0"
+        ]
+      ],
+      "proxy": -54.26863396225449,
+      "screen": {
+        "evm_db": -53.848729058128136,
+        "rmse": 0.48704438709703063,
+        "bias": -0.09692240040204679
+      },
+      "cost": 981.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.5552772829978
+    },
+    {
+      "index": 34,
+      "deletes": [
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:a:0"
+        ]
+      ],
+      "proxy": -53.56170243575545,
+      "screen": {
+        "evm_db": -53.975399005199556,
+        "rmse": 0.4799931563867977,
+        "bias": -0.026137800012183236
+      },
+      "cost": 988.0,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.5173041829985
+    },
+    {
+      "index": 35,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:1"
+        ]
+      ],
+      "proxy": -55.24741830424608,
+      "screen": {
+        "evm_db": -53.413721732640994,
+        "rmse": 0.5120577092240889,
+        "bias": -0.18634735166910332
+      },
+      "cost": 984.8,
+      "slots": 91,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.4794905839954
+    },
+    {
+      "index": 36,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "additions": [],
+      "proxy": -56.07058485675268,
+      "screen": {
+        "evm_db": -56.044784856752685,
+        "rmse": 0.3782385176134576,
+        "bias": 0.16477350603070176
+      },
+      "cost": 972.0,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.4504974839947
+    },
+    {
+      "index": 37,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -56.41344938650405,
+      "screen": {
+        "evm_db": -56.381649386504044,
+        "rmse": 0.36385012319218984,
+        "bias": 0.15880372045565302
+      },
+      "cost": 960.0,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1425.4245509850007
+    },
+    {
+      "index": 38,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [],
+      "proxy": -56.297285589642826,
+      "screen": {
+        "evm_db": -56.25408558964282,
+        "rmse": 0.36923317617687307,
+        "bias": 0.17269260934454192
+      },
+      "cost": 956.2,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1425.3980860849988
+    },
+    {
+      "index": 39,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "additions": [],
+      "proxy": -56.0917058841211,
+      "screen": {
+        "evm_db": -56.0371058841211,
+        "rmse": 0.378573056459115,
+        "bias": 0.1795152214303119
+      },
+      "cost": 952.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1425.3695268860029
+    },
+    {
+      "index": 40,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:1"
+        ]
+      ],
+      "proxy": -55.350527551310115,
+      "screen": {
+        "evm_db": -53.415929420103424,
+        "rmse": 0.511927576355798,
+        "bias": -0.18001206901803118
+      },
+      "cost": 965.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.332473086004
+    },
+    {
+      "index": 41,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:1"
+        ]
+      ],
+      "proxy": -54.495720875330626,
+      "screen": {
+        "evm_db": -53.830296575908996,
+        "rmse": 0.48807905017834463,
+        "bias": -0.08181518792641325
+      },
+      "cost": 965.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.294664586996
+    },
+    {
+      "index": 42,
+      "deletes": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -52.95997284871988,
+      "screen": {
+        "evm_db": -54.878321190661545,
+        "rmse": 0.43260241155052565,
+        "bias": -0.1505286382188109
+      },
+      "cost": 964.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.2546162869985
+    },
+    {
+      "index": 43,
+      "deletes": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -48.4031122483066,
+      "screen": {
+        "evm_db": -51.70896291860903,
+        "rmse": 0.6230987064974414,
+        "bias": 0.19316044560185186
+      },
+      "cost": 968.0,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.2153824879933
+    },
+    {
+      "index": 44,
+      "deletes": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -42.55425774515918,
+      "screen": {
+        "evm_db": -46.50938644982748,
+        "rmse": 1.133797964930481,
+        "bias": 0.4655775995979532
+      },
+      "cost": 961.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.1729036890029
+    },
+    {
+      "index": 45,
+      "deletes": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "additions": [
+        [
+          8,
+          "ONE"
+        ]
+      ],
+      "proxy": -38.24963085093033,
+      "screen": {
+        "evm_db": -41.80437735125057,
+        "rmse": 1.9488846189313531,
+        "bias": 0.20436902259990253
+      },
+      "cost": 969.8,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.1356935889926
+    },
+    {
+      "index": 46,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -52.3480616761208,
+      "screen": {
+        "evm_db": -54.31219242019347,
+        "rmse": 0.4617377417872957,
+        "bias": -0.09899355049951267
+      },
+      "cost": 963.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.0976978899998
+    },
+    {
+      "index": 47,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:a:0"
+        ]
+      ],
+      "proxy": -54.63037082236561,
+      "screen": {
+        "evm_db": -53.97209896132806,
+        "rmse": 0.4801755555979035,
+        "bias": -0.09192727369639377
+      },
+      "cost": 969.0,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.0605849909916
+    },
+    {
+      "index": 48,
+      "deletes": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:0"
+        ]
+      ],
+      "proxy": -52.81451569424859,
+      "screen": {
+        "evm_db": -54.47448399892668,
+        "rmse": 0.4531904982106467,
+        "bias": 0.09082126431530214
+      },
+      "cost": 967.8,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1425.0230342909927
+    },
+    {
+      "index": 49,
+      "deletes": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -50.80189161647459,
+      "screen": {
+        "evm_db": -53.30111733565374,
+        "rmse": 0.5187392727586155,
+        "bias": -0.01358906706871345
+      },
+      "cost": 969.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1424.9852872920019
+    },
+    {
+      "index": 50,
+      "deletes": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -52.33535081932356,
+      "screen": {
+        "evm_db": -54.338602264299745,
+        "rmse": 0.4603359392992464,
+        "bias": -0.10252668890107212
+      },
+      "cost": 963.2,
+      "slots": 90,
+      "screen_dominated": true,
+      "remaining_seconds": 1424.9472955919919
+    },
+    {
+      "index": 51,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:0"
+        ]
+      ],
+      "proxy": -55.66775347871477,
+      "screen": {
+        "evm_db": -52.65582316741564,
+        "rmse": 0.558745241148098,
+        "bias": -0.23885709825779727
+      },
+      "cost": 959.2,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.9090709930024
+    },
+    {
+      "index": 52,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:0"
+        ]
+      ],
+      "proxy": -55.42880652570692,
+      "screen": {
+        "evm_db": -52.95683561102016,
+        "rmse": 0.539713417666589,
+        "bias": -0.20182006122076024
+      },
+      "cost": 955.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.870976694001
+    },
+    {
+      "index": 53,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:0"
+        ]
+      ],
+      "proxy": -54.61728552887721,
+      "screen": {
+        "evm_db": -53.929886632452636,
+        "rmse": 0.4825148279572646,
+        "bias": -0.07401791697124756
+      },
+      "cost": 953.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.8332424940018
+    },
+    {
+      "index": 54,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "INPUT:d:1"
+        ]
+      ],
+      "proxy": -53.82576908168194,
+      "screen": {
+        "evm_db": -54.25981139268964,
+        "rmse": 0.4645307053167308,
+        "bias": 0.007366098623294347
+      },
+      "cost": 956.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.7954665949947
+    },
+    {
+      "index": 55,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -53.02834330226012,
+      "screen": {
+        "evm_db": -55.10823028560995,
+        "rmse": 0.4213019617165246,
+        "bias": -0.1424877025462963
+      },
+      "cost": 944.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.7571762949956
+    },
+    {
+      "index": 56,
+      "deletes": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -51.98650464584869,
+      "screen": {
+        "evm_db": -54.852466826649184,
+        "rmse": 0.4338920115006126,
+        "bias": -0.05257542184454191
+      },
+      "cost": 955.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.7193577959988
+    },
+    {
+      "index": 57,
+      "deletes": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -46.904652802768304,
+      "screen": {
+        "evm_db": -51.37905084357196,
+        "rmse": 0.6472207813999923,
+        "bias": -0.11592824835526316
+      },
+      "cost": 956.2,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.6807230970007
+    },
+    {
+      "index": 58,
+      "deletes": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "additions": [
+        [
+          8,
+          "ONE"
+        ]
+      ],
+      "proxy": -40.86739490800942,
+      "screen": {
+        "evm_db": -46.18086333631011,
+        "rmse": 1.1775024754396337,
+        "bias": -0.1593005680433723
+      },
+      "cost": 949.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.644857096995
+    },
+    {
+      "index": 59,
+      "deletes": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "additions": [
+        [
+          8,
+          "ONE"
+        ]
+      ],
+      "proxy": -36.2808194263011,
+      "screen": {
+        "evm_db": -39.97502526580314,
+        "rmse": 2.4057679360644295,
+        "bias": 0.9465717516447368
+      },
+      "cost": 961.0,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.6121716979978
+    },
+    {
+      "index": 60,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -50.6992539020669,
+      "screen": {
+        "evm_db": -53.817267222314285,
+        "rmse": 0.48881174733245475,
+        "bias": -0.0020149929946393762
+      },
+      "cost": 952.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.577044798003
+    },
+    {
+      "index": 61,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -52.13344290565562,
+      "screen": {
+        "evm_db": -54.014942879766465,
+        "rmse": 0.47781287907009823,
+        "bias": -0.10021187408625731
+      },
+      "cost": 954.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.536704498998
+    },
+    {
+      "index": 62,
+      "deletes": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -48.871692858825654,
+      "screen": {
+        "evm_db": -51.859557219189526,
+        "rmse": 0.6123886524980482,
+        "bias": 0.12517798946150097
+      },
+      "cost": 956.2,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.499084199997
+    },
+    {
+      "index": 63,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -51.69016215315809,
+      "screen": {
+        "evm_db": -54.26759576027809,
+        "rmse": 0.46411457547613055,
+        "bias": -0.05781421326754386
+      },
+      "cost": 955.4,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.4552517999982
+    },
+    {
+      "index": 64,
+      "deletes": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -48.546861149007306,
+      "screen": {
+        "evm_db": -52.085336091320606,
+        "rmse": 0.5966754798695653,
+        "bias": 0.20912048458820662
+      },
+      "cost": 951.8,
+      "slots": 89,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.4141172009986
+    },
+    {
+      "index": 65,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -54.25204841861736,
+      "screen": {
+        "evm_db": -53.617313723500416,
+        "rmse": 0.500194957715459,
+        "bias": -0.2767469618055556
+      },
+      "cost": 942.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.372855701993
+    },
+    {
+      "index": 66,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -53.93186114240627,
+      "screen": {
+        "evm_db": -53.35857981991738,
+        "rmse": 0.5153188211577076,
+        "bias": -0.2628580729166667
+      },
+      "cost": 943.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.3343881019973
+    },
+    {
+      "index": 67,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -53.160487736002416,
+      "screen": {
+        "evm_db": -55.3630291575047,
+        "rmse": 0.40912266320213453,
+        "bias": -0.13822356999269006
+      },
+      "cost": 932.6,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.2962169029925
+    },
+    {
+      "index": 68,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -52.74014811495982,
+      "screen": {
+        "evm_db": -55.1781445428104,
+        "rmse": 0.4179244393145804,
+        "bias": -0.09533857973927876
+      },
+      "cost": 935.6,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.2524942040036
+    },
+    {
+      "index": 69,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -51.96751308082714,
+      "screen": {
+        "evm_db": -54.94415436433127,
+        "rmse": 0.42933597195621487,
+        "bias": -0.04660563626949318
+      },
+      "cost": 935.6,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.214273103993
+    },
+    {
+      "index": 70,
+      "deletes": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -50.649300607242516,
+      "screen": {
+        "evm_db": -54.409599173177284,
+        "rmse": 0.45658857165918937,
+        "bias": 0.05536804794103314
+      },
+      "cost": 944.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.1766815059964
+    },
+    {
+      "index": 71,
+      "deletes": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -45.52785354783901,
+      "screen": {
+        "evm_db": -50.655384375211085,
+        "rmse": 0.7034541188709633,
+        "bias": 0.06682028965643275
+      },
+      "cost": 947.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.1384450089972
+    },
+    {
+      "index": 72,
+      "deletes": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          8,
+          "ONE"
+        ]
+      ],
+      "proxy": -39.475506490247646,
+      "screen": {
+        "evm_db": -45.38854053164762,
+        "rmse": 1.2899651250112976,
+        "bias": 0.2176487496954191
+      },
+      "cost": 941.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.0990083130018
+    },
+    {
+      "index": 73,
+      "deletes": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "additions": [
+        [
+          9,
+          "ONE"
+        ]
+      ],
+      "proxy": -34.67708866893397,
+      "screen": {
+        "evm_db": -39.75021388961136,
+        "rmse": 2.468847708232571,
+        "bias": -0.30927620157163743
+      },
+      "cost": 949.2,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.0650135159958
+    },
+    {
+      "index": 74,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          0
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -47.618283008600656,
+      "screen": {
+        "evm_db": -50.152014999015734,
+        "rmse": 0.7454255006441083,
+        "bias": 0.3012257477461014
+      },
+      "cost": 943.2,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1424.030574919001
+    },
+    {
+      "index": 75,
+      "deletes": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -49.90749844526239,
+      "screen": {
+        "evm_db": -52.39809597368786,
+        "rmse": 0.5755727135426478,
+        "bias": -0.05854520741959064
+      },
+      "cost": 937.6,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1423.9925928229932
+    },
+    {
+      "index": 76,
+      "deletes": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -43.01049846280217,
+      "screen": {
+        "evm_db": -46.90558740974293,
+        "rmse": 1.0832423361974908,
+        "bias": 0.36604056256091616
+      },
+      "cost": 936.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1423.9232505300024
+    },
+    {
+      "index": 77,
+      "deletes": [
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -46.11171272139999,
+      "screen": {
+        "evm_db": -51.11437136525843,
+        "rmse": 0.6672466889180627,
+        "bias": -0.010299593384502924
+      },
+      "cost": 946.4,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1423.8553286359966
+    },
+    {
+      "index": 78,
+      "deletes": [
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "additions": [
+        [
+          7,
+          "ONE"
+        ]
+      ],
+      "proxy": -47.265256614687345,
+      "screen": {
+        "evm_db": -51.40210451939595,
+        "rmse": 0.6455052364017045,
+        "bias": -0.16527035361842105
+      },
+      "cost": 942.6,
+      "slots": 88,
+      "screen_dominated": false,
+      "remaining_seconds": 1423.816264840003
+    },
+    {
+      "index": 79,
+      "deletes": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "additions": [
+        [
+          6,
+          "ONE"
+        ]
+      ],
+      "proxy": -51.877440791986594,
+      "screen": {
+        "evm_db": -55.63750043994426,
+        "rmse": 0.3963966482470729,
+        "bias": -0.0015276635599415205
+      },
+      "cost": 917.6,
+      "slots": 86,
+      "screen_dominated": false,
+      "remaining_seconds": 1423.775956243
+    }
+  ],
+  "slot_ranking": [
+    [
+      1.5463972782245181,
+      4,
+      2,
+      -0.0434484649122807,
+      0.059525532427701984,
+      0.17848440545808966,
+      135
+    ],
+    [
+      1.5463574159471163,
+      4,
+      5,
+      -0.04267178362573099,
+      0.05927134075938531,
+      0.17117446393762184,
+      324
+    ],
+    [
+      1.5370252630891508,
+      4,
+      0,
+      -0.04679885477582846,
+      0.06049565305581447,
+      0.19042397660818713,
+      65
+    ],
+    [
+      1.5352992197952524,
+      4,
+      3,
+      -0.04731664230019493,
+      0.06062768055071685,
+      0.19164230019493178,
+      254
+    ],
+    [
+      1.5269240590025304,
+      4,
+      1,
+      -0.05052997076023392,
+      0.0613430387248557,
+      0.20346003898635479,
+      90
+    ],
+    [
+      1.5228689365421042,
+      4,
+      4,
+      -0.051778752436647174,
+      0.061573572664620504,
+      0.20626218323586745,
+      279
+    ],
+    [
+      1.2320614547557611,
+      5,
+      2,
+      -0.09268396686159844,
+      0.1207504617059402,
+      0.18859649122807018,
+      133
+    ],
+    [
+      1.229593701516493,
+      5,
+      4,
+      -0.09320175438596491,
+      0.12088784709750397,
+      0.18835282651072124,
+      292
+    ],
+    [
+      1.227602283552095,
+      5,
+      1,
+      -0.09375,
+      0.12103072956898178,
+      0.18932748538011696,
+      103
+    ],
+    [
+      1.2236815313927472,
+      5,
+      3,
+      -0.09438961988304094,
+      0.12119407835820724,
+      0.18725633528265107,
+      255
+    ],
+    [
+      1.2197120727030137,
+      5,
+      0,
+      -0.09551656920077972,
+      0.12147315468163158,
+      0.18944931773879142,
+      66
+    ],
+    [
+      1.2183613360325303,
+      5,
+      5,
+      -0.09579069200779727,
+      0.12153936122350095,
+      0.1892056530214425,
+      322
+    ],
+    [
+      0.7660046670060783,
+      6,
+      3,
+      -0.17007797270955166,
+      0.23688070743263331,
+      0.3401559454191033,
+      173
+    ],
+    [
+      0.7448947479581389,
+      6,
+      7,
+      -0.1758650097465887,
+      0.23875511140104752,
+      0.3517300194931774,
+      362
+    ],
+    [
+      0.7102484378243411,
+      6,
+      0,
+      -0.18555068226120858,
+      0.24154975769601655,
+      0.37110136452241715,
+      67
+    ],
+    [
+      0.7076677413971622,
+      6,
+      4,
+      -0.18628167641325535,
+      0.2417436146815359,
+      0.3725633528265107,
+      256
+    ],
+    [
+      0.7057353224193128,
+      6,
+      5,
+      -0.18682992202729046,
+      0.24188745574940795,
+      0.3736598440545809,
+      293
+    ],
+    [
+      0.6986724634231174,
+      6,
+      1,
+      -0.1888401559454191,
+      0.24240353437031262,
+      0.3776803118908382,
+      104
+    ],
+    [
+      0.6593133329051469,
+      6,
+      6,
+      -0.20023148148148148,
+      0.2449961113252042,
+      0.40046296296296297,
+      317
+    ],
+    [
+      0.655997406035796,
+      6,
+      2,
+      -0.2012061403508772,
+      0.24519208645578616,
+      0.4024122807017544,
+      128
+    ],
+    [
+      -0.5130875723652035,
+      7,
+      0,
+      -0.3706140350877193,
+      0.482969224779093,
+      0.3706140350877193,
+      68
+    ],
+    [
+      -0.5155452005806245,
+      7,
+      6,
+      -0.3712231968810916,
+      0.48313200574840187,
+      0.3712231968810916,
+      330
+    ],
+    [
+      -0.5175101184764602,
+      7,
+      5,
+      -0.3717105263157895,
+      0.4832616381855985,
+      0.3717105263157895,
+      294
+    ],
+    [
+      -0.5287880042952727,
+      7,
+      3,
+      -0.37451267056530213,
+      0.48399682865835764,
+      0.37451267056530213,
+      171
+    ],
+    [
+      -0.5312351310650166,
+      7,
+      1,
+      -0.37512183235867447,
+      0.484154358904828,
+      0.37512183235867447,
+      105
+    ],
+    [
+      -0.5385667084723326,
+      7,
+      7,
+      -0.3769493177387914,
+      0.4846220481932813,
+      0.3769493177387914,
+      360
+    ],
+    [
+      -0.5385667084723326,
+      7,
+      4,
+      -0.3769493177387914,
+      0.4846220481932813,
+      0.3769493177387914,
+      257
+    ],
+    [
+      -0.5546445942826482,
+      7,
+      2,
+      -0.38096978557504874,
+      0.48562517238498887,
+      0.38096978557504874,
+      141
+    ],
+    [
+      -0.6659452162359383,
+      10,
+      9,
+      -0.11988304093567251,
+      0.9719528712758638,
+      0.014985380116959063,
+      390
+    ],
+    [
+      -2.5405920254855063,
+      8,
+      4,
+      -0.64546783625731,
+      0.9350438197602968,
+      0.322733918128655,
+      200
+    ],
+    [
+      -2.8827874220386636,
+      8,
+      9,
+      -0.722953216374269,
+      0.9608564303175774,
+      0.3614766081871345,
+      389
+    ],
+    [
+      -2.949986920994295,
+      8,
+      6,
+      -0.7385477582846004,
+      0.9652164137135217,
+      0.3692738791423002,
+      295
+    ],
+    [
+      -2.965658295486261,
+      8,
+      1,
+      -0.7422027290448343,
+      0.9661990307840662,
+      0.37110136452241715,
+      106
+    ],
+    [
+      -2.974004244482578,
+      8,
+      2,
+      -0.7441520467836257,
+      0.9667170345219909,
+      0.37207602339181284,
+      142
+    ],
+    [
+      -2.9854661919207572,
+      8,
+      7,
+      -0.746832358674464,
+      0.9674224234457586,
+      0.373416179337232,
+      331
+    ],
+    [
+      -3.0041878914886597,
+      8,
+      5,
+      -0.7512183235867447,
+      0.9685595890191837,
+      0.37560916179337234,
+      258
+    ],
+    [
+      -3.0124950464304687,
+      8,
+      0,
+      -0.753167641325536,
+      0.9690581957298542,
+      0.376583820662768,
+      69
+    ],
+    [
+      -3.28603243114817,
+      8,
+      8,
+      -0.8184697855750487,
+      0.9833853676208689,
+      0.40923489278752434,
+      355
+    ],
+    [
+      -3.2910493824477745,
+      8,
+      3,
+      -0.8196881091617934,
+      0.9836094865455247,
+      0.4098440545808967,
+      166
+    ],
+    [
+      -5.52770885688868,
+      9,
+      4,
+      -0.9878167641325536,
+      1.7249594479375174,
+      0.2469541910331384,
+      197
+    ],
+    [
+      -5.686855824425908,
+      9,
+      9,
+      -1.0194931773879143,
+      1.74315988102387,
+      0.2548732943469786,
+      386
+    ],
+    [
+      -6.6592187716145155,
+      10,
+      4,
+      -0.8703703703703703,
+      2.491067719140591,
+      0.1087962962962963,
+      201
+    ],
+    [
+      -7.707156943198119,
+      9,
+      6,
+      -1.4483430799220274,
+      1.9224137542501314,
+      0.36208576998050684,
+      296
+    ],
+    [
+      -7.9076404735101296,
+      9,
+      2,
+      -1.493664717348928,
+      1.934844846891517,
+      0.373416179337232,
+      143
+    ],
+    [
+      -7.9269210230290446,
+      9,
+      7,
+      -1.4980506822612085,
+      1.9359873146334308,
+      0.37451267056530213,
+      332
+    ],
+    [
+      -8.027264603335638,
+      9,
+      1,
+      -1.5209551656920077,
+      1.9417816681395539,
+      0.38023879142300193,
+      107
+    ],
+    [
+      -8.035777942125097,
+      9,
+      3,
+      -1.5229044834307992,
+      1.9422615344153753,
+      0.3807261208576998,
+      179
+    ],
+    [
+      -8.13761525761364,
+      9,
+      8,
+      -1.5462962962962963,
+      1.9478585547327458,
+      0.38657407407407407,
+      368
+    ],
+    [
+      -11.807209331571382,
+      9,
+      0,
+      -2.4990253411306043,
+      1.9367430673451458,
+      0.6247563352826511,
+      72
+    ],
+    [
+      -11.864353188450549,
+      9,
+      5,
+      -2.5160818713450293,
+      1.9322679684942803,
+      0.6290204678362573,
+      261
+    ],
+    [
+      -12.978673383599732,
+      10,
+      8,
+      -1.9853801169590644,
+      3.455619586536708,
+      0.24817251461988304,
+      382
+    ],
+    [
+      -13.196828756498407,
+      10,
+      3,
+      -2.0282651072124755,
+      3.4802674484246423,
+      0.25353313840155944,
+      193
+    ],
+    [
+      -17.568915677173692,
+      10,
+      0,
+      -2.9463937621832357,
+      3.8587451192886015,
+      0.36829922027290446,
+      108
+    ],
+    [
+      -17.686712330229863,
+      10,
+      2,
+      -2.97270955165692,
+      3.8658342352903694,
+      0.371588693957115,
+      180
+    ],
+    [
+      -17.734593470655497,
+      10,
+      5,
+      -2.983430799220273,
+      3.868667349362836,
+      0.3729288499025341,
+      297
+    ],
+    [
+      -17.734593470655497,
+      10,
+      1,
+      -2.983430799220273,
+      3.868667349362836,
+      0.3729288499025341,
+      144
+    ],
+    [
+      -17.760683671700352,
+      10,
+      7,
+      -2.9892787524366473,
+      3.8701992919905273,
+      0.3736598440545809,
+      369
+    ],
+    [
+      -17.942787727076478,
+      10,
+      6,
+      -3.030214424951267,
+      3.880659214415432,
+      0.3787768031189084,
+      333
+    ],
+    [
+      -30.8,
+      10,
+      10,
+      -8.0,
+      0.0,
+      1.0,
+      1
+    ]
+  ],
+  "population_size": 37,
+  "outcome": {
+    "selection": "verified unchanged parent",
+    "reason": "80 configurations screened, no candidate passed shortlist EVM threshold",
+    "verified_gate_cost": 1010.6,
+    "verified_evm_db": -58.18330682718984,
+    "verified_partial_product_count": 93,
+    "complete_stimulus_cases": 1050624,
+    "source_sha256": "c1fafbe0d08b6f72826c2007fbb8bc1cbcfdf8d333f84c0f10f5b64c23f15b40",
+    "global_post_build_optimizer": false
+  }
+}

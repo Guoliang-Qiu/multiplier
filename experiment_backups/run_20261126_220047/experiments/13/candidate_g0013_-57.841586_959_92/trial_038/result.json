@@ -1,0 +1,22 @@
+{
+  "index": 38,
+  "deletions": [
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "compensation": [],
+  "observations": [],
+  "seed": 731008,
+  "tag": "sparse",
+  "proxy": 0.353781166948175,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_038/candidate.py",
+  "gate_cost": 937.0,
+  "partial_product_count": 90,
+  "screen_evm": -54.96364245085015
+}

@@ -1,0 +1,3066 @@
+[
+  {
+    "index": 0,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 984,
+    "partial_product_count": 90,
+    "screen": [
+      -57.13095963116288,
+      -0.045464409722222224,
+      0.1099976210566292
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_000/candidate.py",
+    "seed": 120005,
+    "time": 115511.752292672
+  },
+  {
+    "index": 1,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 984,
+    "partial_product_count": 90,
+    "screen": [
+      -57.13095963116288,
+      -0.045464409722222224,
+      0.1099976210566292
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_001/candidate.py",
+    "seed": 120005,
+    "time": 115511.917935778
+  },
+  {
+    "index": 2,
+    "deletions": [
+      [
+        5,
+        0
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 986,
+    "partial_product_count": 90,
+    "screen": [
+      -56.24586941880637,
+      -0.13488936098927876,
+      0.13486284400984558
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_002/candidate.py",
+    "seed": 120005,
+    "time": 115512.080696684
+  },
+  {
+    "index": 3,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 984,
+    "partial_product_count": 89,
+    "screen": [
+      -57.13095963116288,
+      -0.045464409722222224,
+      0.1099976210566292
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_003/candidate.py",
+    "seed": 120005,
+    "time": 115512.370938195
+  },
+  {
+    "index": 4,
+    "deletions": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 977,
+    "partial_product_count": 89,
+    "screen": [
+      -54.387186951487024,
+      -0.12441177814327485,
+      0.20690003333733095
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_004/candidate.py",
+    "seed": 120005,
+    "time": 115512.554097401
+  },
+  {
+    "index": 5,
+    "deletions": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 977,
+    "partial_product_count": 89,
+    "screen": [
+      -54.421123879983504,
+      -0.11880748964424952,
+      0.2052895618461029
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_005/candidate.py",
+    "seed": 120005,
+    "time": 115512.701552906
+  },
+  {
+    "index": 6,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "compensation": [
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 973,
+    "partial_product_count": 88,
+    "screen": [
+      -55.5379786176438,
+      -0.18971392239278753,
+      0.15873817904883195
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_006/candidate.py",
+    "seed": 120005,
+    "time": 115513.004308617
+  },
+  {
+    "index": 7,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "compensation": [
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 973,
+    "partial_product_count": 88,
+    "screen": [
+      -55.41981283222675,
+      -0.1999478405214425,
+      0.16311652943869548
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_007/candidate.py",
+    "seed": 120005,
+    "time": 115513.145175622
+  },
+  {
+    "index": 8,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "compensation": [
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 973,
+    "partial_product_count": 88,
+    "screen": [
+      -55.32000641332992,
+      -0.20579579373781676,
+      0.16690856160243817
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_008/candidate.py",
+    "seed": 120005,
+    "time": 115513.354738127
+  },
+  {
+    "index": 9,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "compensation": [
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 964,
+    "partial_product_count": 87,
+    "screen": [
+      -53.80037551193592,
+      -0.2006788346734893,
+      0.23683272095916333
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_009/candidate.py",
+    "seed": 120005,
+    "time": 115513.754326658
+  },
+  {
+    "index": 10,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "compensation": [
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 962,
+    "partial_product_count": 87,
+    "screen": [
+      -53.83584689804174,
+      -0.19678019919590642,
+      0.23490624678762337
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_010/candidate.py",
+    "seed": 120005,
+    "time": 115513.931204927
+  },
+  {
+    "index": 11,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "compensation": [
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 964,
+    "partial_product_count": 87,
+    "screen": [
+      -53.92250956555495,
+      -0.18825193408869395,
+      0.230265195374368
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_011/candidate.py",
+    "seed": 120005,
+    "time": 115514.091382799
+  },
+  {
+    "index": 12,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 920,
+    "partial_product_count": 86,
+    "screen": [
+      -54.513105172595566,
+      -0.14171197307504874,
+      0.20098735668041087
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_012/candidate.py",
+    "seed": 120005,
+    "time": 115514.771334081
+  },
+  {
+    "index": 13,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 922,
+    "partial_product_count": 86,
+    "screen": [
+      -54.65594139312475,
+      -0.1351330257066277,
+      0.19448455453616137
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_013/candidate.py",
+    "seed": 120005,
+    "time": 115515.002973241
+  },
+  {
+    "index": 14,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 920,
+    "partial_product_count": 86,
+    "screen": [
+      -54.56849383202397,
+      -0.14293029666179338,
+      0.19844029893187287
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_014/candidate.py",
+    "seed": 120005,
+    "time": 115515.244182399
+  },
+  {
+    "index": 15,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 921,
+    "partial_product_count": 84,
+    "screen": [
+      -53.64565937824136,
+      0.16067594115497075,
+      0.24542190224571303
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_015/candidate.py",
+    "seed": 120005,
+    "time": 115515.947948577
+  },
+  {
+    "index": 16,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 901,
+    "partial_product_count": 84,
+    "screen": [
+      -52.576731030427375,
+      -0.11710183662280702,
+      0.31391072412680465
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_016/candidate.py",
+    "seed": 120005,
+    "time": 115516.129392246
+  },
+  {
+    "index": 17,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 901,
+    "partial_product_count": 84,
+    "screen": [
+      -52.38684225565205,
+      -0.11832016020955166,
+      0.3279404816804109
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_017/candidate.py",
+    "seed": 120005,
+    "time": 115516.371798104
+  },
+  {
+    "index": 18,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 848,
+    "partial_product_count": 80,
+    "screen": [
+      -47.205841258923975,
+      0.795178865131579,
+      1.0811728464464927
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_018/candidate.py",
+    "seed": 120005,
+    "time": 115518.038158815
+  },
+  {
+    "index": 19,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 848,
+    "partial_product_count": 80,
+    "screen": [
+      -47.220517030596874,
+      0.7944478709795322,
+      1.077525490208676
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_019/candidate.py",
+    "seed": 120005,
+    "time": 115518.344888761
+  },
+  {
+    "index": 20,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 845,
+    "partial_product_count": 80,
+    "screen": [
+      -47.208656142356205,
+      0.8000521594785575,
+      1.0804723103841145
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_020/candidate.py",
+    "seed": 120005,
+    "time": 115518.610017615
+  },
+  {
+    "index": 21,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 797,
+    "partial_product_count": 76,
+    "screen": [
+      -42.602240791432365,
+      1.5066798397904484,
+      3.120722675881191
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_021/candidate.py",
+    "seed": 120005,
+    "time": 115520.386508307
+  },
+  {
+    "index": 22,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 794,
+    "partial_product_count": 76,
+    "screen": [
+      -42.602240791432365,
+      1.5066798397904484,
+      3.120722675881191
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_022/candidate.py",
+    "seed": 120005,
+    "time": 115520.608086269
+  },
+  {
+    "index": 23,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 794,
+    "partial_product_count": 76,
+    "screen": [
+      -42.602240791432365,
+      1.5066798397904484,
+      3.120722675881191
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_023/candidate.py",
+    "seed": 120005,
+    "time": 115520.823077231
+  },
+  {
+    "index": 24,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 757,
+    "partial_product_count": 72,
+    "screen": [
+      -38.590332808976456,
+      2.372420580531189,
+      7.86042403431199
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_024/candidate.py",
+    "seed": 120005,
+    "time": 115522.517183475
+  },
+  {
+    "index": 25,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 755,
+    "partial_product_count": 72,
+    "screen": [
+      -38.56757124266985,
+      2.36535430372807,
+      7.901729011163842
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_025/candidate.py",
+    "seed": 120005,
+    "time": 115522.696161174
+  },
+  {
+    "index": 26,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 755,
+    "partial_product_count": 72,
+    "screen": [
+      -38.508527312318044,
+      2.3738825688352825,
+      8.009889494838305
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_026/candidate.py",
+    "seed": 120005,
+    "time": 115522.913484374
+  },
+  {
+    "index": 27,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 699,
+    "partial_product_count": 68,
+    "screen": [
+      -34.82333822974551,
+      3.8782685337475633,
+      18.71308683280127
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_027/candidate.py",
+    "seed": 120005,
+    "time": 115524.595930273
+  },
+  {
+    "index": 28,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 699,
+    "partial_product_count": 68,
+    "screen": [
+      -34.84224311261328,
+      3.869496603923002,
+      18.63180561325936
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_028/candidate.py",
+    "seed": 120005,
+    "time": 115524.787515273
+  },
+  {
+    "index": 29,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "ONE",
+        []
+      ],
+      [
+        6,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 699,
+    "partial_product_count": 68,
+    "screen": [
+      -34.825812991045325,
+      3.865841633162768,
+      18.702426501417253
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_029/candidate.py",
+    "seed": 120005,
+    "time": 115524.948369273
+  },
+  {
+    "index": 30,
+    "deletions": [
+      [
+        7,
+        2
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -50.38659056455095,
+      0.4140872471978557,
+      0.5197807594581887
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_030/candidate.py",
+    "seed": 120005,
+    "time": 115566.596442575
+  },
+  {
+    "index": 31,
+    "deletions": [
+      [
+        7,
+        5
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -50.26646320274195,
+      0.4104322764376218,
+      0.5343587626258299
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_031/candidate.py",
+    "seed": 120005,
+    "time": 115566.723945898
+  },
+  {
+    "index": 32,
+    "deletions": [
+      [
+        7,
+        3
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 985,
+    "partial_product_count": 89,
+    "screen": [
+      -50.52794369341126,
+      0.4101886117202729,
+      0.50313541345429
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_032/candidate.py",
+    "seed": 120005,
+    "time": 115566.847637921
+  },
+  {
+    "index": 33,
+    "deletions": [
+      [
+        7,
+        0
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -50.39719655449372,
+      0.40823929398148145,
+      0.5185129414757326
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_033/candidate.py",
+    "seed": 120005,
+    "time": 115567.069117362
+  },
+  {
+    "index": 34,
+    "deletions": [
+      [
+        7,
+        4
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -50.465429569688496,
+      0.4058026468079922,
+      0.5104301259299235
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_034/candidate.py",
+    "seed": 120005,
+    "time": 115567.197687986
+  },
+  {
+    "index": 35,
+    "deletions": [
+      [
+        7,
+        6
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -50.53317211522524,
+      0.403122334917154,
+      0.5025300589221263
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_035/candidate.py",
+    "seed": 120005,
+    "time": 115567.314033908
+  },
+  {
+    "index": 36,
+    "deletions": [
+      [
+        7,
+        1
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -50.560534684976695,
+      0.40166034661306044,
+      0.49937383938021596
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_036/candidate.py",
+    "seed": 120005,
+    "time": 115567.430887729
+  },
+  {
+    "index": 37,
+    "deletions": [
+      [
+        7,
+        7
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 985,
+    "partial_product_count": 89,
+    "screen": [
+      -50.57423106787607,
+      0.40166034661306044,
+      0.49780144050107367
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_037/candidate.py",
+    "seed": 120005,
+    "time": 115567.557518953
+  },
+  {
+    "index": 38,
+    "deletions": [
+      [
+        8,
+        8
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -45.046115158078806,
+      0.8473231146442495,
+      1.7777379353841145
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_038/candidate.py",
+    "seed": 120005,
+    "time": 115567.684864176
+  },
+  {
+    "index": 39,
+    "deletions": [
+      [
+        8,
+        3
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -45.11483221364578,
+      0.8385511848196882,
+      1.749830710725245
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_039/candidate.py",
+    "seed": 120005,
+    "time": 115567.814833495
+  },
+  {
+    "index": 40,
+    "deletions": [
+      [
+        8,
+        5
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -45.24516596002851,
+      0.7971281828703703,
+      1.698097645423101
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_040/candidate.py",
+    "seed": 120005,
+    "time": 115567.937129795
+  },
+  {
+    "index": 41,
+    "deletions": [
+      [
+        8,
+        7
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -45.320460315319764,
+      0.7912802296539961,
+      1.6689111809981496
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_041/candidate.py",
+    "seed": 120005,
+    "time": 115568.166794496
+  },
+  {
+    "index": 42,
+    "deletions": [
+      [
+        8,
+        2
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -45.314915660356796,
+      0.7800716526559455,
+      1.6710432472749528
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_042/candidate.py",
+    "seed": 120005,
+    "time": 115568.408110697
+  },
+  {
+    "index": 43,
+    "deletions": [
+      [
+        8,
+        6
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -45.320876449949175,
+      0.7708123933966862,
+      1.6687512760273895
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_043/candidate.py",
+    "seed": 120005,
+    "time": 115568.683861999
+  },
+  {
+    "index": 44,
+    "deletions": [
+      [
+        8,
+        0
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -45.36625556999445,
+      0.7693504050925926,
+      1.6514053939611126
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_044/candidate.py",
+    "seed": 120005,
+    "time": 115568.816082899
+  },
+  {
+    "index": 45,
+    "deletions": [
+      [
+        8,
+        1
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -45.3874939033753,
+      0.7615531341374269,
+      1.6433492292437637
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_045/candidate.py",
+    "seed": 120005,
+    "time": 115568.9450128
+  },
+  {
+    "index": 46,
+    "deletions": [
+      [
+        8,
+        9
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -45.55264683723916,
+      0.741085297880117,
+      1.5820294802184225
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_046/candidate.py",
+    "seed": 120005,
+    "time": 115569.0779619
+  },
+  {
+    "index": 47,
+    "deletions": [
+      [
+        8,
+        4
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -45.99002805527324,
+      0.6738338358918129,
+      1.4304624115049722
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_047/candidate.py",
+    "seed": 120005,
+    "time": 115569.221987701
+  },
+  {
+    "index": 48,
+    "deletions": [
+      [
+        9,
+        8
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -39.507738327480084,
+      1.5763679489522417,
+      6.363637362772029
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_048/candidate.py",
+    "seed": 120005,
+    "time": 115569.351376501
+  },
+  {
+    "index": 49,
+    "deletions": [
+      [
+        9,
+        3
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -39.53397725348557,
+      1.5675960191276803,
+      6.325305856924076
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_049/candidate.py",
+    "seed": 120005,
+    "time": 115569.480752102
+  },
+  {
+    "index": 50,
+    "deletions": [
+      [
+        9,
+        1
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 980,
+    "partial_product_count": 89,
+    "screen": [
+      -39.48961916225565,
+      1.5607734070419104,
+      6.390242504097565
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_050/candidate.py",
+    "seed": 120005,
+    "time": 115569.610984004
+  },
+  {
+    "index": 51,
+    "deletions": [
+      [
+        9,
+        5
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 980,
+    "partial_product_count": 89,
+    "screen": [
+      -37.45768163941844,
+      2.5237363700048734,
+      10.202605442694056
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_051/candidate.py",
+    "seed": 120005,
+    "time": 115569.794372906
+  },
+  {
+    "index": 52,
+    "deletions": [
+      [
+        9,
+        0
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 980,
+    "partial_product_count": 89,
+    "screen": [
+      -37.44478109624372,
+      2.535432276437622,
+      10.232956929048832
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_052/candidate.py",
+    "seed": 120005,
+    "time": 115569.927673707
+  },
+  {
+    "index": 53,
+    "deletions": [
+      [
+        9,
+        2
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 980,
+    "partial_product_count": 89,
+    "screen": [
+      -39.6182939859344,
+      1.521787052266082,
+      6.203686704877292
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_053/candidate.py",
+    "seed": 120005,
+    "time": 115570.061149809
+  },
+  {
+    "index": 54,
+    "deletions": [
+      [
+        9,
+        6
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 980,
+    "partial_product_count": 89,
+    "screen": [
+      -39.619594850223095,
+      1.508141828094542,
+      6.201828761407507
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_054/candidate.py",
+    "seed": 120005,
+    "time": 115570.199064711
+  },
+  {
+    "index": 55,
+    "deletions": [
+      [
+        9,
+        7
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 980,
+    "partial_product_count": 89,
+    "screen": [
+      -39.763193150755086,
+      1.4720794499269005,
+      6.000120062577097
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_055/candidate.py",
+    "seed": 120005,
+    "time": 115570.330645112
+  },
+  {
+    "index": 56,
+    "deletions": [
+      [
+        9,
+        9
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 982,
+    "partial_product_count": 89,
+    "screen": [
+      -41.166892257295366,
+      1.0802665844298245,
+      4.343002007021542
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_056/candidate.py",
+    "seed": 120005,
+    "time": 115570.486040414
+  },
+  {
+    "index": 57,
+    "deletions": [
+      [
+        9,
+        4
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 982,
+    "partial_product_count": 89,
+    "screen": [
+      -41.330935891982065,
+      1.0325082998294346,
+      4.182015774078072
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_057/candidate.py",
+    "seed": 120005,
+    "time": 115570.638596116
+  },
+  {
+    "index": 58,
+    "deletions": [
+      [
+        10,
+        5
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -33.62488156495174,
+      3.055900112694932,
+      24.659887971933824
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_058/candidate.py",
+    "seed": 120005,
+    "time": 115570.867053719
+  },
+  {
+    "index": 59,
+    "deletions": [
+      [
+        10,
+        7
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -33.69857830129971,
+      3.0286096643518516,
+      24.244957416378266
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_059/candidate.py",
+    "seed": 120005,
+    "time": 115571.122232122
+  },
+  {
+    "index": 60,
+    "deletions": [
+      [
+        10,
+        6
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -33.70474237262822,
+      3.011065804702729,
+      24.2105702331424
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_060/candidate.py",
+    "seed": 120005,
+    "time": 115571.288881724
+  },
+  {
+    "index": 61,
+    "deletions": [
+      [
+        10,
+        2
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 986,
+    "partial_product_count": 89,
+    "screen": [
+      -33.74140471871032,
+      2.991572627314815,
+      24.00704927797671
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_061/candidate.py",
+    "seed": 120005,
+    "time": 115571.474390026
+  },
+  {
+    "index": 62,
+    "deletions": [
+      [
+        10,
+        0
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -33.74708920268864,
+      2.9798767208820665,
+      23.975646987528364
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_062/candidate.py",
+    "seed": 120005,
+    "time": 115571.619265528
+  },
+  {
+    "index": 63,
+    "deletions": [
+      [
+        10,
+        1
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 89,
+    "screen": [
+      -33.81406844106111,
+      2.9408903661062378,
+      23.608718381290547
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_063/candidate.py",
+    "seed": 120005,
+    "time": 115571.770424029
+  },
+  {
+    "index": 64,
+    "deletions": [
+      [
+        10,
+        3
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 988,
+    "partial_product_count": 89,
+    "screen": [
+      -35.33923373853312,
+      2.069545336866472,
+      16.617124814039084
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_064/candidate.py",
+    "seed": 120005,
+    "time": 115571.931365531
+  },
+  {
+    "index": 65,
+    "deletions": [
+      [
+        10,
+        8
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 988,
+    "partial_product_count": 89,
+    "screen": [
+      -35.45756963840345,
+      2.030558982090643,
+      16.170456929048832
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_065/candidate.py",
+    "seed": 120005,
+    "time": 115572.095752533
+  },
+  {
+    "index": 66,
+    "deletions": [
+      [
+        10,
+        4
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 988,
+    "partial_product_count": 89,
+    "screen": [
+      -38.92214380190885,
+      0.9213971887183235,
+      7.2822381181326525
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_066/candidate.py",
+    "seed": 120005,
+    "time": 115572.241857635
+  },
+  {
+    "index": 67,
+    "deletions": [
+      [
+        10,
+        9
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 988,
+    "partial_product_count": 89,
+    "screen": [
+      -47.23661313093376,
+      0.1514166818957115,
+      1.0735392877232959
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_067/candidate.py",
+    "seed": 120005,
+    "time": 115572.366107837
+  },
+  {
+    "index": 68,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -54.197741947601855,
+      -0.09565934149610136,
+      0.21612502724571303
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_068/candidate.py",
+    "seed": 120005,
+    "time": 115572.512671838
+  },
+  {
+    "index": 69,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "ONE",
+        []
+      ]
+    ],
+    "gate_cost": 984,
+    "partial_product_count": 90,
+    "screen": [
+      -57.13095963116288,
+      -0.045464409722222224,
+      0.1099976210566292
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_069/candidate.py",
+    "seed": 120005,
+    "time": 115572.707070241
+  },
+  {
+    "index": 70,
+    "deletions": [
+      [
+        4,
+        1
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 995,
+    "partial_product_count": 89,
+    "screen": [
+      -55.01477427096168,
+      0.008141828094541911,
+      0.17906133938021596
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_070/candidate.py",
+    "seed": 120005,
+    "time": 115617.791568539
+  },
+  {
+    "index": 71,
+    "deletions": [
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -54.197741947601855,
+      -0.09565934149610136,
+      0.21612502724571303
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_071/candidate.py",
+    "seed": 120005,
+    "time": 115617.916788338
+  },
+  {
+    "index": 72,
+    "deletions": [
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 992,
+    "partial_product_count": 89,
+    "screen": [
+      -54.093651483183564,
+      -0.1326963785331384,
+      0.22136762592992354
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_072/candidate.py",
+    "seed": 120005,
+    "time": 115618.046062437
+  },
+  {
+    "index": 73,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [],
+    "gate_cost": 983,
+    "partial_product_count": 88,
+    "screen": [
+      -55.13005511737548,
+      0.11486697429337232,
+      0.1743707935712491
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_073/candidate.py",
+    "seed": 120005,
+    "time": 115618.174132036
+  },
+  {
+    "index": 74,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "OR",
+        [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      ]
+    ],
+    "gate_cost": 987,
+    "partial_product_count": 89,
+    "screen": [
+      -53.35536845418445,
+      -0.18484062804580897,
+      0.2623870581911321
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_074/candidate.py",
+    "seed": 120005,
+    "time": 115618.388444534
+  },
+  {
+    "index": 75,
+    "deletions": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "COPY",
+        [
+          4,
+          2
+        ]
+      ]
+    ],
+    "gate_cost": 989,
+    "partial_product_count": 89,
+    "screen": [
+      -54.197741947601855,
+      -0.09565934149610136,
+      0.21612502724571303
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_075/candidate.py",
+    "seed": 120005,
+    "time": 115618.569263133
+  },
+  {
+    "index": 76,
+    "deletions": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "COPY",
+        [
+          4,
+          0
+        ]
+      ]
+    ],
+    "gate_cost": 992,
+    "partial_product_count": 89,
+    "screen": [
+      -54.093651483183564,
+      -0.1326963785331384,
+      0.22136762592992354
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_076/candidate.py",
+    "seed": 120005,
+    "time": 115618.696906932
+  },
+  {
+    "index": 77,
+    "deletions": [
+      [
+        4,
+        1
+      ]
+    ],
+    "compensation": [
+      [
+        4,
+        "COPY",
+        [
+          5,
+          0
+        ]
+      ]
+    ],
+    "gate_cost": 1000,
+    "partial_product_count": 90,
+    "screen": [
+      -56.951769551949326,
+      0.10658237390350878,
+      0.1146310579474674
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_077/candidate.py",
+    "seed": 120005,
+    "time": 115618.826948131
+  },
+  {
+    "index": 78,
+    "deletions": [
+      [
+        5,
+        0
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "COPY",
+        [
+          5,
+          2
+        ]
+      ]
+    ],
+    "gate_cost": 990,
+    "partial_product_count": 90,
+    "screen": [
+      -56.553061202852426,
+      0.02446736415692008,
+      0.1256530791462978
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_078/candidate.py",
+    "seed": 120005,
+    "time": 115618.949298829
+  },
+  {
+    "index": 79,
+    "deletions": [
+      [
+        5,
+        1
+      ]
+    ],
+    "compensation": [
+      [
+        5,
+        "COPY",
+        [
+          5,
+          3
+        ]
+      ]
+    ],
+    "gate_cost": 992,
+    "partial_product_count": 90,
+    "screen": [
+      -56.5564838988046,
+      0.02885332906920078,
+      0.12555409035487483
+    ],
+    "validation": null,
+    "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0005/trials/trial_079/candidate.py",
+    "seed": 120005,
+    "time": 115619.072939128
+  }
+]

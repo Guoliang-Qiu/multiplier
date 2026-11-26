@@ -1,0 +1,25 @@
+{
+  "name": "p959_CD_row01",
+  "gate_cost": 955.0,
+  "counts": {
+    "AND": 423,
+    "NOT": 231,
+    "OR": 385,
+    "MUX_XOR": 30,
+    "XOR": 1
+  },
+  "partial_product_count": 91,
+  "evaluation": {
+    "avg_abs_error": 0.3332181413736027,
+    "bias": 0.23439587301213374,
+    "error_cases": 1040098,
+    "error_rate": 0.9899811921296297,
+    "evm_db": -55.39352487805488,
+    "mae": 0.3332181413736027,
+    "max_abs_error": 1.25,
+    "mse": 0.1297282374974115,
+    "rmse": 0.41016963659636085,
+    "runtime_seconds": 35.71616409398848,
+    "total_cases": 1050624
+  }
+}

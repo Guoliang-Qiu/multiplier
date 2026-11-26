@@ -1,0 +1,99 @@
+{
+  "broad": {
+    "avg_abs_error": 3.7112274169921875,
+    "bias": 0.19253031412760416,
+    "error_cases": 1533,
+    "error_rate": 0.998046875,
+    "evm_db": -34.79748839699414,
+    "mae": 3.7112274169921875,
+    "max_abs_error": 12.53125,
+    "mse": 20.165279110272724,
+    "rmse": 4.502827184510527,
+    "total_cases": 1536
+  },
+  "compensation": [
+    {
+      "column": 8,
+      "predicate": [
+        "slot",
+        9,
+        5
+      ]
+    },
+    {
+      "column": 8,
+      "predicate": [
+        "input",
+        "c0"
+      ]
+    },
+    {
+      "column": 8,
+      "predicate": [
+        "input",
+        "d7"
+      ]
+    },
+    {
+      "column": 9,
+      "predicate": [
+        "slot",
+        9,
+        3
+      ]
+    },
+    {
+      "column": 9,
+      "predicate": [
+        "slot",
+        10,
+        9
+      ]
+    }
+  ],
+  "deleted": [
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      10,
+      2
+    ]
+  ],
+  "gate_cost": 996.6,
+  "gate_counts": {
+    "AND": 474,
+    "MUX_XOR": 22,
+    "NOT": 260,
+    "OR": 417
+  },
+  "name": "trial_076",
+  "partial_product_count": 99,
+  "proxy_score": 30.30300543705622,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0006/wide_search/trial_076/candidate.py",
+  "validation": {
+    "avg_abs_error": 3.7065353393554688,
+    "bias": 0.07753753662109375,
+    "error_cases": 3071,
+    "error_rate": 0.9996744791666666,
+    "evm_db": -34.75465354820194,
+    "mae": 3.7065353393554688,
+    "max_abs_error": 12.3359375,
+    "mse": 20.054619252681732,
+    "rmse": 4.494013205784165,
+    "total_cases": 3072
+  }
+}

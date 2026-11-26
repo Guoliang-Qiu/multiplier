@@ -1,0 +1,104 @@
+{
+  "id": 26,
+  "deleted": [
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ]
+  ],
+  "observations": [
+    1,
+    29,
+    30,
+    106,
+    494,
+    720
+  ],
+  "compensation": [
+    {
+      "operation": "one",
+      "inputs": [
+        1,
+        null
+      ],
+      "column": 9
+    },
+    {
+      "operation": "or",
+      "inputs": [
+        30,
+        720
+      ],
+      "column": 8
+    },
+    {
+      "operation": "not",
+      "inputs": [
+        106,
+        null
+      ],
+      "column": 7
+    },
+    {
+      "operation": "and",
+      "inputs": [
+        29,
+        494
+      ],
+      "column": 7
+    }
+  ],
+  "proxy": {
+    "rmse": 2.3755057483171833,
+    "evm_db": -39.95164221180899,
+    "estimated_savings": 46.0
+  },
+  "cost": 853.4,
+  "slots": 83,
+  "screen_evm_db": -39.95164221180899,
+  "screen_rmse": 2.3755057483171833
+}

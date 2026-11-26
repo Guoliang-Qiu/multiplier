@@ -1,0 +1,422 @@
+[
+  {
+    "column": 3,
+    "position": 0,
+    "mean": 3.083984375,
+    "variance": 15.16091537475586,
+    "node": 89
+  },
+  {
+    "column": 3,
+    "position": 1,
+    "mean": 3.025390625,
+    "variance": 15.05013656616211,
+    "node": 438
+  },
+  {
+    "column": 4,
+    "position": 0,
+    "mean": 5.96484375,
+    "variance": 59.85813903808594,
+    "node": 92
+  },
+  {
+    "column": 4,
+    "position": 1,
+    "mean": 6.58203125,
+    "variance": 61.98936462402344,
+    "node": 153
+  },
+  {
+    "column": 4,
+    "position": 2,
+    "mean": 5.5546875,
+    "variance": 58.02044677734375,
+    "node": 235
+  },
+  {
+    "column": 4,
+    "position": 3,
+    "mean": 5.9921875,
+    "variance": 59.96868896484375,
+    "node": 441
+  },
+  {
+    "column": 4,
+    "position": 4,
+    "mean": 6.69921875,
+    "variance": 62.30796813964844,
+    "node": 502
+  },
+  {
+    "column": 4,
+    "position": 5,
+    "mean": 5.3671875,
+    "variance": 57.06829833984375,
+    "node": 584
+  },
+  {
+    "column": 5,
+    "position": 0,
+    "mean": 12.328125,
+    "variance": 242.517333984375,
+    "node": 95
+  },
+  {
+    "column": 5,
+    "position": 1,
+    "mean": 12.0078125,
+    "variance": 240.06243896484375,
+    "node": 164
+  },
+  {
+    "column": 5,
+    "position": 2,
+    "mean": 11.9765625,
+    "variance": 239.81195068359375,
+    "node": 233
+  },
+  {
+    "column": 5,
+    "position": 3,
+    "mean": 12.0859375,
+    "variance": 240.68011474609375,
+    "node": 444
+  },
+  {
+    "column": 5,
+    "position": 4,
+    "mean": 12.109375,
+    "variance": 240.863037109375,
+    "node": 513
+  },
+  {
+    "column": 5,
+    "position": 5,
+    "mean": 12.21875,
+    "variance": 241.7021484375,
+    "node": 582
+  },
+  {
+    "column": 6,
+    "position": 0,
+    "mean": 23.875,
+    "variance": 957.984375,
+    "node": 98
+  },
+  {
+    "column": 6,
+    "position": 1,
+    "mean": 24.09375,
+    "variance": 961.4912109375,
+    "node": 167
+  },
+  {
+    "column": 6,
+    "position": 2,
+    "mean": 25.75,
+    "variance": 984.9375,
+    "node": 228
+  },
+  {
+    "column": 6,
+    "position": 3,
+    "mean": 21.71875,
+    "variance": 918.2958984375,
+    "node": 310
+  },
+  {
+    "column": 6,
+    "position": 4,
+    "mean": 23.546875,
+    "variance": 952.544677734375,
+    "node": 447
+  },
+  {
+    "column": 6,
+    "position": 5,
+    "mean": 24.0,
+    "variance": 960.0,
+    "node": 516
+  },
+  {
+    "column": 6,
+    "position": 6,
+    "mean": 25.890625,
+    "variance": 986.675537109375,
+    "node": 577
+  },
+  {
+    "column": 6,
+    "position": 7,
+    "mean": 22.515625,
+    "variance": 934.046630859375,
+    "node": 659
+  },
+  {
+    "column": 7,
+    "position": 0,
+    "mean": 48.15625,
+    "variance": 3844.9755859375,
+    "node": 101
+  },
+  {
+    "column": 7,
+    "position": 1,
+    "mean": 47.25,
+    "variance": 3815.4375,
+    "node": 170
+  },
+  {
+    "column": 7,
+    "position": 2,
+    "mean": 48.8125,
+    "variance": 3865.33984375,
+    "node": 239
+  },
+  {
+    "column": 7,
+    "position": 3,
+    "mean": 48.4375,
+    "variance": 3853.80859375,
+    "node": 308
+  },
+  {
+    "column": 7,
+    "position": 4,
+    "mean": 47.78125,
+    "variance": 3832.9521484375,
+    "node": 450
+  },
+  {
+    "column": 7,
+    "position": 5,
+    "mean": 48.375,
+    "variance": 3851.859375,
+    "node": 519
+  },
+  {
+    "column": 7,
+    "position": 6,
+    "mean": 47.5,
+    "variance": 3823.75,
+    "node": 588
+  },
+  {
+    "column": 7,
+    "position": 7,
+    "mean": 47.34375,
+    "variance": 3818.5693359375,
+    "node": 657
+  },
+  {
+    "column": 8,
+    "position": 0,
+    "mean": 94.3125,
+    "variance": 15249.15234375,
+    "node": 104
+  },
+  {
+    "column": 8,
+    "position": 1,
+    "mean": 93.3125,
+    "variance": 15180.77734375,
+    "node": 173
+  },
+  {
+    "column": 8,
+    "position": 2,
+    "mean": 95.5625,
+    "variance": 15331.80859375,
+    "node": 242
+  },
+  {
+    "column": 8,
+    "position": 3,
+    "mean": 103.375,
+    "variance": 15777.609375,
+    "node": 303
+  },
+  {
+    "column": 8,
+    "position": 4,
+    "mean": 82.0,
+    "variance": 14268.0,
+    "node": 345
+  },
+  {
+    "column": 8,
+    "position": 5,
+    "mean": 97.875,
+    "variance": 15476.484375,
+    "node": 453
+  },
+  {
+    "column": 8,
+    "position": 6,
+    "mean": 94.5,
+    "variance": 15261.75,
+    "node": 522
+  },
+  {
+    "column": 8,
+    "position": 7,
+    "mean": 97.25,
+    "variance": 15438.4375,
+    "node": 591
+  },
+  {
+    "column": 8,
+    "position": 8,
+    "mean": 104.5,
+    "variance": 15831.75,
+    "node": 652
+  },
+  {
+    "column": 8,
+    "position": 9,
+    "mean": 90.625,
+    "variance": 14987.109375,
+    "node": 694
+  },
+  {
+    "column": 9,
+    "position": 0,
+    "mean": 320.5,
+    "variance": 61375.75,
+    "node": 107
+  },
+  {
+    "column": 9,
+    "position": 1,
+    "mean": 195.625,
+    "variance": 61890.859375,
+    "node": 176
+  },
+  {
+    "column": 9,
+    "position": 2,
+    "mean": 190.75,
+    "variance": 61278.4375,
+    "node": 245
+  },
+  {
+    "column": 9,
+    "position": 3,
+    "mean": 196.875,
+    "variance": 62040.234375,
+    "node": 314
+  },
+  {
+    "column": 9,
+    "position": 4,
+    "mean": 127.5,
+    "variance": 49023.75,
+    "node": 342
+  },
+  {
+    "column": 9,
+    "position": 5,
+    "mean": 318.75,
+    "variance": 61598.4375,
+    "node": 456
+  },
+  {
+    "column": 9,
+    "position": 6,
+    "mean": 188.875,
+    "variance": 61030.234375,
+    "node": 525
+  },
+  {
+    "column": 9,
+    "position": 7,
+    "mean": 184.5,
+    "variance": 60423.75,
+    "node": 594
+  },
+  {
+    "column": 9,
+    "position": 8,
+    "mean": 198.0,
+    "variance": 62172.0,
+    "node": 663
+  },
+  {
+    "column": 9,
+    "position": 9,
+    "mean": 133.875,
+    "variance": 50621.484375,
+    "node": 691
+  },
+  {
+    "column": 10,
+    "position": 0,
+    "mean": 376.75,
+    "variance": 243851.4375,
+    "node": 179
+  },
+  {
+    "column": 10,
+    "position": 1,
+    "mean": 371.75,
+    "variance": 242473.9375,
+    "node": 248
+  },
+  {
+    "column": 10,
+    "position": 2,
+    "mean": 379.5,
+    "variance": 244587.75,
+    "node": 317
+  },
+  {
+    "column": 10,
+    "position": 3,
+    "mean": 260.25,
+    "variance": 198765.9375,
+    "node": 373
+  },
+  {
+    "column": 10,
+    "position": 4,
+    "mean": 114.0,
+    "variance": 103740.0,
+    "node": 346
+  },
+  {
+    "column": 10,
+    "position": 5,
+    "mean": 387.0,
+    "variance": 246519.0,
+    "node": 528
+  },
+  {
+    "column": 10,
+    "position": 6,
+    "mean": 381.5,
+    "variance": 245113.75,
+    "node": 597
+  },
+  {
+    "column": 10,
+    "position": 7,
+    "mean": 384.25,
+    "variance": 245823.9375,
+    "node": 666
+  },
+  {
+    "column": 10,
+    "position": 8,
+    "mean": 254.75,
+    "variance": 195966.4375,
+    "node": 722
+  },
+  {
+    "column": 10,
+    "position": 9,
+    "mean": 15.25,
+    "variance": 15383.4375,
+    "node": 695
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "index": 46,
+  "deletions": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "COPY",
+      [
+        [
+          6,
+          7
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      7
+    ]
+  ],
+  "seed": 731008,
+  "tag": "weighted-beam-copy",
+  "proxy": 0.4211431178967765,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_046/candidate.py",
+  "gate_cost": 951.0,
+  "partial_product_count": 91,
+  "screen_evm": -54.690939492119824
+}

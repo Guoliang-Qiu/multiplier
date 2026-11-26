@@ -1,0 +1,110 @@
+{
+  "id": 55,
+  "deletions": [
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      8
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 10,
+      "observation": 716,
+      "mode": "or",
+      "other": 233
+    },
+    {
+      "column": 10,
+      "observation": 296,
+      "mode": "or",
+      "other": 298
+    },
+    {
+      "column": 10,
+      "observation": 619,
+      "mode": "or",
+      "other": 621
+    },
+    {
+      "column": 9,
+      "observation": 228,
+      "mode": "or",
+      "other": 223
+    },
+    {
+      "column": 7,
+      "observation": 552,
+      "mode": "or",
+      "other": 476
+    }
+  ],
+  "proxy_score": 103.97252396621195,
+  "cost": 839.2,
+  "slots": 82,
+  "small_evm": -27.213451517776505,
+  "large_evm": null,
+  "small_mse": 97.55128773053487,
+  "large_mse": null,
+  "eligible_subset": false,
+  "source": "/home/guoliang/multiplier/experiments/5/candidate_g0005_0001/trials/055/candidate.py"
+}

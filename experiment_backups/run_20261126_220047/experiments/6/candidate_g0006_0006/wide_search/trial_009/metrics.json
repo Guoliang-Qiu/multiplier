@@ -1,0 +1,121 @@
+{
+  "broad": {
+    "avg_abs_error": 0.5292307535807291,
+    "bias": 0.07404073079427083,
+    "error_cases": 1528,
+    "error_rate": 0.9947916666666666,
+    "evm_db": -51.54008007149349,
+    "mae": 0.5292307535807291,
+    "max_abs_error": 2.0859375,
+    "mse": 0.2690541346867879,
+    "rmse": 0.6551725534475284,
+    "total_cases": 1536
+  },
+  "compensation": [
+    {
+      "column": 6,
+      "predicate": [
+        "input",
+        "c0"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b1"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "slot",
+        9,
+        0
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "input",
+        "b0"
+      ]
+    },
+    {
+      "column": 5,
+      "predicate": [
+        "slot",
+        8,
+        0
+      ]
+    }
+  ],
+  "deleted": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "gate_cost": 993.6,
+  "gate_counts": {
+    "AND": 473,
+    "MUX_XOR": 22,
+    "NOT": 258,
+    "OR": 415
+  },
+  "name": "trial_009",
+  "official_full_eval": {
+    "avg_abs_error": 0.5128880774068554,
+    "bias": 0.10150437234205577,
+    "error_cases": 1042540,
+    "error_rate": 0.9923055250974658,
+    "evm_db": -51.52704639925102,
+    "mae": 0.5128880774068554,
+    "max_abs_error": 2.3125,
+    "mse": 0.278862919898061,
+    "rmse": 0.6401583754035117,
+    "runtime_seconds": 25.61105141500593,
+    "total_cases": 1050624
+  },
+  "official_gate_cost": {
+    "counts": {
+      "AND": 473,
+      "MUX_XOR": 22,
+      "NOT": 258,
+      "OR": 415
+    },
+    "gate_cost": 993.6,
+    "partial_product_count": 99
+  },
+  "partial_product_count": 99,
+  "proxy_score": 0.41372066736221313,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0006/wide_search/trial_009/candidate.py",
+  "validation": {
+    "avg_abs_error": 0.5101140340169271,
+    "bias": 0.10032399495442708,
+    "error_cases": 3050,
+    "error_rate": 0.9928385416666666,
+    "evm_db": -51.7206258151949,
+    "mae": 0.5101140340169271,
+    "max_abs_error": 2.203125,
+    "mse": 0.27426443497339886,
+    "rmse": 0.6372879853838017,
+    "total_cases": 3072
+  }
+}

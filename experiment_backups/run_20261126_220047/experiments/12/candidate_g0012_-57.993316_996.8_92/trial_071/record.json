@@ -1,0 +1,43 @@
+{
+  "trial": 71,
+  "deletions": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "observations": [
+    {
+      "kind": "slot",
+      "index": 5
+    }
+  ],
+  "compensation": [
+    {
+      "column": 6,
+      "kind": "obs",
+      "observation": 5
+    }
+  ],
+  "proxy": 0.2110699083267212,
+  "gate_cost": 942.6,
+  "partial_product_count": 88,
+  "screen_evm_db": -55.19455691391982,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0004/trial_071/candidate.py"
+}

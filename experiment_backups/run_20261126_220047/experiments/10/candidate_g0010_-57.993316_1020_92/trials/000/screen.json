@@ -1,0 +1,24 @@
+{
+  "id": 0,
+  "deletions": [
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "compensation": [
+    [
+      3,
+      "one"
+    ]
+  ],
+  "cost": 1005.0,
+  "slots": 91,
+  "screen_evm": -57.15156984845565,
+  "stage": "screen",
+  "proxy": -1.107169
+}

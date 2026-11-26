@@ -1,0 +1,78 @@
+{
+  "trials": 80,
+  "elapsed": 10.298344127993914,
+  "best_small": [
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_035_plain.py",
+      "evm_db": -56.50672629469256,
+      "cost": 932.2,
+      "slots": 89
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_016_comp.py",
+      "evm_db": -56.4617824003382,
+      "cost": 957.2,
+      "slots": 92
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_037_plain.py",
+      "evm_db": -56.40049607769812,
+      "cost": 929.2,
+      "slots": 89
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_010_comp.py",
+      "evm_db": -56.297794890924905,
+      "cost": 959.2,
+      "slots": 92
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_002_comp.py",
+      "evm_db": -56.020234637367636,
+      "cost": 967.2,
+      "slots": 93
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_021_plain.py",
+      "evm_db": -56.016744135207745,
+      "cost": 950.2,
+      "slots": 90
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_004_comp.py",
+      "evm_db": -55.999681109422525,
+      "cost": 970.2,
+      "slots": 93
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_000_comp.py",
+      "evm_db": -55.997017439013874,
+      "cost": 970.2,
+      "slots": 93
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_027_plain.py",
+      "evm_db": -55.97887850073021,
+      "cost": 939.2,
+      "slots": 90
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_029_plain.py",
+      "evm_db": -55.95404619059898,
+      "cost": 938.4,
+      "slots": 90
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_023_plain.py",
+      "evm_db": -55.893936111356325,
+      "cost": 942.2,
+      "slots": 90
+    },
+    {
+      "source": "experiments/6/candidate_g0006_0003/trials/trial_025_plain.py",
+      "evm_db": -55.860822850076836,
+      "cost": 942.2,
+      "slots": 90
+    }
+  ]
+}

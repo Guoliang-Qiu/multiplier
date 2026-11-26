@@ -1,0 +1,46 @@
+{
+  "index": 29,
+  "deletions": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "OR",
+      [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "seed": 731008,
+  "tag": "sparse-OR",
+  "proxy": 0.248530194240759,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_029/candidate.py",
+  "gate_cost": 955.0,
+  "partial_product_count": 91,
+  "screen_evm": -56.14899729060521
+}

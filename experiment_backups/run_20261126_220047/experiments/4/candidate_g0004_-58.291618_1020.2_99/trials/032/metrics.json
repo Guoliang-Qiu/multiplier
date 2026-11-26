@@ -1,0 +1,49 @@
+{
+  "id": 32,
+  "label": "beam-8",
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.38494474171638493,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/032/candidate.py",
+  "gate_cost": 963,
+  "counts": {
+    "AND": 528,
+    "NOT": 253,
+    "OR": 435
+  },
+  "partial_product_count": 92,
+  "screen_evm_db": -54.492581905618785
+}

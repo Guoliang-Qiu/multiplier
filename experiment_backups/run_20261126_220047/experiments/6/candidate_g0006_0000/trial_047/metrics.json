@@ -1,0 +1,110 @@
+{
+  "trial": 47,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0000/trial_047/candidate.py",
+  "tag": "repeated",
+  "deletion_slots": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "observations": [
+    [
+      10,
+      "one",
+      1
+    ],
+    [
+      7,
+      "one",
+      1
+    ],
+    [
+      4,
+      "node",
+      435
+    ],
+    [
+      3,
+      "node",
+      109
+    ]
+  ],
+  "compensation_bits": 4,
+  "seed": 6000,
+  "budget_seconds": 1800,
+  "proxy": 0.2172440491755376,
+  "proxy_mse": 0.2172900491755376,
+  "elapsed_seconds": 25.94025461000274,
+  "gate_cost": 916,
+  "partial_product_count": 86,
+  "broad_evm_db": -52.65035685184394
+}

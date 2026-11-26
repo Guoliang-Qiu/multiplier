@@ -1,0 +1,24 @@
+{
+  "outcome": "no_new_eligible_Pareto_point; restore_frozen_parent",
+  "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "architecture": "FIFO three-stage Booth two-product sum, Q4.14 output with low six bits masked",
+  "structural_deltas": [
+    {"motif": "omit explicitly inserted column-4 ZERO before compression", "source": "generations/pareto_archive/candidate_e30bcefb84adff526a55fe2e99a132cd98b731b07c0a4cce5baf3f1d44210a54.py", "precondition": "ZERO is the last column-4 slot and has no nontrivial arithmetic value", "standalone": [997.8, -57.99331559074916, 92], "delta_from_parent": [0.0, 0.0, -1]},
+    {"motif": "construct only majority carry of masked final column-5 FIFO compressor", "source": "archive e30b... implements same masked-sum idea in output stage, relocated here to construction-time FIFO compressor", "precondition": "final col-5 compressor sum feeds only masked output bit 5; retain genuine FIFO compression", "standalone_cost_slots": [996.8, 93], "sample_raw_mismatches": 0, "delta_from_parent_cost_slots": [-1.0, 0]},
+    {"motif": "combine ZERO omission and column-5 compressor carry-only", "source": "compatible archive e30b... plus local compressor relocation", "combined_full_metrics": {"gate_cost": 996.8, "evm_db": -57.99331559074916, "partial_product_count": 92, "mae": 0.2590682938782095, "rmse": 0.30407027879248544, "max_abs_error": 0.796875, "error_rate": 0.9884830348440545, "bias": 0.27374534532573025, "mse": 0.10435040251553407, "total_cases": 1050624}, "raw_19bit_mismatches_vs_parent_on_complete_stimulus": 0, "formal_equivalence_proved": false, "archive_comparison": "identical three-objective point to archived e30b..., thus not a genuinely new Pareto improvement/trade-off"}
+  ],
+  "frozen_parent_full_metrics": {"gate_cost": 997.8, "evm_db": -57.99331559074916, "partial_product_count": 93, "mae": 0.2590682938782095, "rmse": 0.30407027879248544, "max_abs_error": 0.796875, "error_rate": 0.9884830348440545, "bias": 0.27374534532573025, "mse": 0.10435040251553407, "total_cases": 1050624},
+  "rejected": [
+    "share cell_neg with d_tmp: fails raw equivalence on 3504 of 4096 subset cases, subset EVM -5.90 dB; semantic precondition absent",
+    "carry-only column 4: no cost savings, even combined with ZERO omission",
+    "output-stage col5 majority: no standalone cost reduction in target",
+    "single-column compressor input rotations/swaps across columns 6–17: none lower than archived 996.8",
+    "single-column ripple adder input rotations/swaps across columns 6–17: none lower than archived 996.8",
+    "reposition each correction constant in cols 10,11,13,15: all tie archived cost 996.8",
+    "step-4 sign sharing previously tested in-memory by archive comparison: cost rises 997.8 to 1009.8",
+    "target already includes profitable MUX_XOR Booth digits and saturated top-cell factoring; no duplicate transfers",
+    "prior deletion/compensation layout trials (80) in search_manifest.json: fully evaluated eligible trials dominated; deletion search not repeated"
+  ],
+  "final_choice": "original frozen parent (mandatory fallback; archive already includes best compatible local combined motif)",
+  "no_global_postbuild_optimizer": true
+}

@@ -1,0 +1,25 @@
+{
+  "outcome": "no eligible local improvement; restore immutable original parent",
+  "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "cases": 1050624,
+  "final_source_sha256": "4aaa57f439394f726b5ba616bb326ed9978caadc866adc970eaf8266587ac670",
+  "verified_final": {"gate_cost": 986.2, "partial_product_count": 93, "evm_db": -57.90019115841574, "bias": 0.2191387496264125, "rmse": 0.30734786025452343, "max_abs_error": 0.796875, "mae": 0.2610722666363038},
+  "parent_archive_comparison": "Existing archive contains a record at (986.2, -57.90019115841574, 92 slots); original parent restored under no-improvement instruction, not claimed as a new Pareto winner.",
+  "trial_search": {
+    "cost_screened": "Seven bounded Booth-selector/MUX_XOR and XOR component alternatives, nine carry-only compressor omissions, nine constant-one sum omissions, fifteen small compressor replacement sum variants, and five output carry-threshold trials; no deletion-layout search.",
+    "full_evaluations": [
+      {"trial": "carry_only_4_0", "cost": 980.2, "slots": 93, "evm_db": -57.7229269657134, "bias": 0.28280377155623704, "rmse": 0.3136847484637663, "max_abs_error": 0.90625, "decision": "dominated by archive 980.2/-58.026732/94? Not strictly on slots; archive 960.2/-57.841586/92 dominates"},
+      {"trial": "carry_only_5_0", "cost": 980.2, "slots": 93, "evm_db": -56.6954999960582, "decision": "fails EVM limit"},
+      {"trial": "carry_only_6_0", "cost": 980.2, "slots": 93, "evm_db": -54.20013661070168, "decision": "fails EVM limit"},
+      {"trial": "one_sum_4_0", "cost": 980.2, "slots": 93, "evm_db": -57.46018232580711, "decision": "fails EVM limit"},
+      {"trial": "approx_sum_4_0_x0", "cost": 984.2, "slots": 93, "evm_db": -57.59416312634356, "decision": "fails EVM limit"},
+      {"trial": "approx_sum_4_0_x1", "cost": 980.2, "slots": 93, "evm_db": -57.46018232580711, "decision": "fails EVM limit"},
+      {"trial": "approx_sum_4_0_and01", "cost": 984.2, "slots": 93, "evm_db": -57.59416312634356, "decision": "fails EVM limit"},
+      {"trial": "output_or_below_8", "cost": 985.2, "slots": 93, "evm_db": -55.98087287295311, "decision": "fails EVM limit"},
+      {"trial": "output_or_below_9", "cost": 985.2, "slots": 93, "evm_db": -55.98087287295311, "decision": "fails EVM limit"},
+      {"trial": "output_or_below_10", "cost": 984.2, "slots": 93, "evm_db": -44.05750291522841, "decision": "fails EVM limit"},
+      {"trial": "output_or_below_5_and_6", "cost": 986.2, "slots": 93, "evm_db": -57.90019115841574, "decision": "same reachable circuit; not an improvement"}
+    ]
+  },
+  "source_audit": "Confirmed no whole-circuit post-build optimizer, completed-DAG reconstruction, or assignment replacing self.nodes/input_ids/output_ids from another circuit."
+}

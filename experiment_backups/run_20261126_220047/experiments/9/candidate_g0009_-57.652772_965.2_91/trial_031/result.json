@@ -1,0 +1,96 @@
+{
+  "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0001/trial_031/candidate.py",
+  "deleted": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ]
+  ],
+  "observations": [
+    103,
+    171
+  ],
+  "compensation": [
+    {
+      "column": 8,
+      "node": 1,
+      "invert": false
+    },
+    {
+      "column": 5,
+      "node": 103,
+      "invert": false
+    },
+    {
+      "column": 4,
+      "node": 171,
+      "invert": false
+    }
+  ],
+  "proxy_score": 0.5818635222214539,
+  "proxy_loss": 0.5819335222214539,
+  "subset_mse": 0.6659843731128638,
+  "validation_mse": null,
+  "gate_cost": 790.8,
+  "partial_product_count": 78
+}

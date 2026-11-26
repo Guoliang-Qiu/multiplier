@@ -1,0 +1,41 @@
+{
+  "index": 1,
+  "deletions": [
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "observation_bits": [
+    {
+      "node": 230,
+      "original_slot": [
+        5,
+        7
+      ],
+      "invert": true,
+      "column": 6
+    },
+    {
+      "node": 230,
+      "original_slot": [
+        5,
+        7
+      ],
+      "invert": false,
+      "column": 5
+    }
+  ],
+  "proxy": 0.10062629052544012,
+  "proxy_mse": 0.10062795122232121,
+  "proxy_bias": -3.3930311890838207,
+  "proxy_variance": 952.645477751464,
+  "cost": 961.2,
+  "partial_product_count": 91,
+  "screen_mse": 0.17815140395136606,
+  "status": "screen_rejected"
+}

@@ -1,0 +1,24 @@
+{
+  "id": 33,
+  "deletions": [
+    [
+      8,
+      5
+    ]
+  ],
+  "observations_and_compensation": [
+    [
+      7,
+      "input",
+      27,
+      0
+    ]
+  ],
+  "proxy_evm_db": -47.01593444101244,
+  "proxy_bias": 97.625,
+  "proxy_variance": 15461.359375,
+  "directory": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0003/trial_033",
+  "gate_cost": 963.2,
+  "partial_product_count": 93,
+  "screen_evm_db": -47.01693444101244
+}

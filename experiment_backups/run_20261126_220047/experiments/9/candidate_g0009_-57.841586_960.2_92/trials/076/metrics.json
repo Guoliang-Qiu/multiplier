@@ -1,0 +1,57 @@
+{
+  "index": 76,
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      9,
+      "one",
+      null
+    ],
+    [
+      4,
+      "signal",
+      [
+        5,
+        2
+      ]
+    ]
+  ],
+  "proxy_mse": 5.3309253744679355,
+  "cost": 886.6,
+  "slots": 86,
+  "small_evm": -40.1918018333011,
+  "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0002/trials/076/candidate.py"
+}

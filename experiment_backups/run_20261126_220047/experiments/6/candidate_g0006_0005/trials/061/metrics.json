@@ -1,0 +1,57 @@
+{
+  "id": 61,
+  "deleted": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "observations": [
+    1,
+    12,
+    29
+  ],
+  "compensation": [
+    {
+      "operation": "one",
+      "inputs": [
+        1,
+        null
+      ],
+      "column": 6
+    },
+    {
+      "operation": "or",
+      "inputs": [
+        29,
+        12
+      ],
+      "column": 5
+    }
+  ],
+  "proxy": {
+    "rmse": 0.39919055142921334,
+    "evm_db": -55.44315885970726,
+    "estimated_savings": 17.5
+  },
+  "cost": 922.4,
+  "slots": 88,
+  "screen_evm_db": -52.38821471454006,
+  "screen_rmse": 0.5674498173237601
+}

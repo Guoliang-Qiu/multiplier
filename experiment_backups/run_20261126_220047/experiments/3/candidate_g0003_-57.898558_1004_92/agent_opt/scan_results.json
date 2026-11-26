@@ -1,0 +1,410 @@
+[
+  {
+    "name": "direct_majority_demorgan.py",
+    "gate_cost": 1261,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 798,
+      "NOT": 396,
+      "OR": 463
+    }
+  },
+  {
+    "name": "direct_majority_native.py",
+    "gate_cost": 1261,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 376,
+      "NOT": 64,
+      "OR": 252,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "direct_majority_xnor.py",
+    "gate_cost": 1117,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 723,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "direct_original_demorgan.py",
+    "gate_cost": 1054,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 589,
+      "NOT": 275,
+      "OR": 465
+    }
+  },
+  {
+    "name": "direct_original_native.py",
+    "gate_cost": 1054,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 447,
+      "NOT": 204,
+      "OR": 394,
+      "XOR": 71
+    }
+  },
+  {
+    "name": "direct_original_xnor.py",
+    "gate_cost": 1048,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 583,
+      "NOT": 269,
+      "OR": 465
+    }
+  },
+  {
+    "name": "direct_xor_demorgan.py",
+    "gate_cost": 1192,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 798,
+      "NOT": 396,
+      "OR": 394
+    }
+  },
+  {
+    "name": "direct_xor_native.py",
+    "gate_cost": 1192,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 376,
+      "NOT": 64,
+      "OR": 183,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "direct_xor_xnor.py",
+    "gate_cost": 1048,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 654,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "factor_majority_demorgan.py",
+    "gate_cost": 1255,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 792,
+      "NOT": 345,
+      "OR": 463
+    }
+  },
+  {
+    "name": "factor_majority_native.py",
+    "gate_cost": 1255,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 370,
+      "NOT": 64,
+      "OR": 252,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "factor_majority_xnor.py",
+    "gate_cost": 1111,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 717,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "factor_original_demorgan.py",
+    "gate_cost": 1048,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 583,
+      "NOT": 224,
+      "OR": 465
+    }
+  },
+  {
+    "name": "factor_original_native.py",
+    "gate_cost": 1048,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 441,
+      "NOT": 204,
+      "OR": 394,
+      "XOR": 71
+    }
+  },
+  {
+    "name": "factor_original_xnor.py",
+    "gate_cost": 1042,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 577,
+      "NOT": 269,
+      "OR": 465
+    }
+  },
+  {
+    "name": "factor_xor_demorgan.py",
+    "gate_cost": 1186,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 792,
+      "NOT": 345,
+      "OR": 394
+    }
+  },
+  {
+    "name": "factor_xor_native.py",
+    "gate_cost": 1186,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 370,
+      "NOT": 64,
+      "OR": 183,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "factor_xor_xnor.py",
+    "gate_cost": 1042,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 648,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "guard_majority_demorgan.py",
+    "gate_cost": 1263,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 800,
+      "NOT": 398,
+      "OR": 463
+    }
+  },
+  {
+    "name": "guard_majority_native.py",
+    "gate_cost": 1263,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 378,
+      "NOT": 64,
+      "OR": 252,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "guard_majority_xnor.py",
+    "gate_cost": 1119,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 725,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "guard_original_demorgan.py",
+    "gate_cost": 1056,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 591,
+      "NOT": 277,
+      "OR": 465
+    }
+  },
+  {
+    "name": "guard_original_native.py",
+    "gate_cost": 1056,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 449,
+      "NOT": 204,
+      "OR": 394,
+      "XOR": 71
+    }
+  },
+  {
+    "name": "guard_original_xnor.py",
+    "gate_cost": 1050,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 585,
+      "NOT": 269,
+      "OR": 465
+    }
+  },
+  {
+    "name": "guard_xor_demorgan.py",
+    "gate_cost": 1194,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 800,
+      "NOT": 398,
+      "OR": 394
+    }
+  },
+  {
+    "name": "guard_xor_native.py",
+    "gate_cost": 1194,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 378,
+      "NOT": 64,
+      "OR": 183,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "guard_xor_xnor.py",
+    "gate_cost": 1050,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 656,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "shared_majority_demorgan.py",
+    "gate_cost": 1255,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 792,
+      "NOT": 345,
+      "OR": 463
+    }
+  },
+  {
+    "name": "shared_majority_native.py",
+    "gate_cost": 1255,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 370,
+      "NOT": 64,
+      "OR": 252,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "shared_majority_xnor.py",
+    "gate_cost": 1111,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 717,
+      "NOT": 269,
+      "OR": 394
+    }
+  },
+  {
+    "name": "shared_original_demorgan.py",
+    "gate_cost": 1048,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 583,
+      "NOT": 224,
+      "OR": 465
+    }
+  },
+  {
+    "name": "shared_original_native.py",
+    "gate_cost": 1048,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 441,
+      "NOT": 204,
+      "OR": 394,
+      "XOR": 71
+    }
+  },
+  {
+    "name": "shared_original_xnor.py",
+    "gate_cost": 1042,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 577,
+      "NOT": 269,
+      "OR": 465
+    }
+  },
+  {
+    "name": "shared_xor_demorgan.py",
+    "gate_cost": 1186,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 792,
+      "NOT": 345,
+      "OR": 394
+    }
+  },
+  {
+    "name": "shared_xor_native.py",
+    "gate_cost": 1186,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 370,
+      "NOT": 64,
+      "OR": 183,
+      "XOR": 211
+    }
+  },
+  {
+    "name": "shared_xor_xnor.py",
+    "gate_cost": 1042,
+    "partial_product_count": 92,
+    "exact_5k": true,
+    "counts": {
+      "AND": 648,
+      "NOT": 269,
+      "OR": 394
+    }
+  }
+]

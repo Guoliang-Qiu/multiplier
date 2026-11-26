@@ -1,0 +1,47 @@
+{
+  "index": 72,
+  "deletions": [
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      [
+        "slot",
+        [
+          6,
+          3
+        ]
+      ]
+    ],
+    [
+      4,
+      [
+        "one"
+      ]
+    ]
+  ],
+  "observations": [
+    "(6, 3)"
+  ],
+  "seed": 15000,
+  "proxy": [
+    -57.64058077412262,
+    -57.650580774122616,
+    11.910331384015594,
+    48.70930846718269
+  ],
+  "remaining_at_start": 1602.8986886950006,
+  "gate_cost": 952.0,
+  "partial_product_count": 92,
+  "status": "rejected_validation",
+  "screen_evm": -57.4084064160523,
+  "validation_evm": -57.53354965523236
+}

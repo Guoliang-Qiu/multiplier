@@ -1,0 +1,4268 @@
+[
+  {
+    "name": "trial_000",
+    "seed": 130004,
+    "deletions": [
+      [
+        9,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      },
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -60.78475,
+    "estimated_removed_weight": 320.5,
+    "estimated_variance": 61375.75,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -41.74409122013117,
+      "rmse": 1.9500020453340854,
+      "bias": 0.02568568774366472,
+      "gate_cost": 1017,
+      "partial_product_count": 99
+    }
+  },
+  {
+    "name": "trial_001",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ]
+    ],
+    "compensation": [],
+    "proxy": 1.9293273658752441,
+    "estimated_removed_weight": 3.083984375,
+    "estimated_variance": 15.16091537475586,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.71250517616318,
+      "rmse": 0.4381414781520827,
+      "bias": -0.13074706079434698,
+      "gate_cost": 1015,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_002",
+    "seed": 130004,
+    "deletions": [
+      [
+        7,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -2.83871484375,
+    "estimated_removed_weight": 48.8125,
+    "estimated_variance": 3865.33984375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -52.32785009559069,
+      "rmse": 0.5765634703864914,
+      "bias": -0.09565934149610136,
+      "gate_cost": 1010,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_003",
+    "seed": 130004,
+    "deletions": [
+      [
+        9,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      },
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -60.78475,
+    "estimated_removed_weight": 320.5,
+    "estimated_variance": 61375.75,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -41.74409122013117,
+      "rmse": 1.9500020453340854,
+      "bias": 0.02568568774366472,
+      "gate_cost": 1017,
+      "partial_product_count": 99
+    }
+  },
+  {
+    "name": "trial_004",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ]
+    ],
+    "compensation": [],
+    "proxy": 1.9293273658752441,
+    "estimated_removed_weight": 3.083984375,
+    "estimated_variance": 15.16091537475586,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.71250517616318,
+      "rmse": 0.4381414781520827,
+      "bias": -0.13074706079434698,
+      "gate_cost": 1015,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_005",
+    "seed": 130004,
+    "deletions": [
+      [
+        7,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -2.83871484375,
+    "estimated_removed_weight": 48.8125,
+    "estimated_variance": 3865.33984375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -52.32785009559069,
+      "rmse": 0.5765634703864914,
+      "bias": -0.09565934149610136,
+      "gate_cost": 1010,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_006",
+    "seed": 130004,
+    "deletions": [
+      [
+        8,
+        4
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      },
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -13.704,
+    "estimated_removed_weight": 82.0,
+    "estimated_variance": 14268.0,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -47.537184403631315,
+      "rmse": 1.000876304862682,
+      "bias": -0.0020920900341130605,
+      "gate_cost": 1021,
+      "partial_product_count": 99
+    }
+  },
+  {
+    "name": "trial_007",
+    "seed": 130004,
+    "deletions": [
+      [
+        10,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -198.2334375,
+    "estimated_removed_weight": 260.25,
+    "estimated_variance": 198765.9375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -36.63503298237985,
+      "rmse": 3.5114620469357596,
+      "bias": 0.013502451876218324,
+      "gate_cost": 1004,
+      "partial_product_count": 99
+    }
+  },
+  {
+    "name": "trial_008",
+    "seed": 130004,
+    "deletions": [
+      [
+        6,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 0.20256249999999998,
+    "estimated_removed_weight": 25.75,
+    "estimated_variance": 984.9375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -53.99572038030182,
+      "rmse": 0.47583196014191464,
+      "bias": -0.13025973135964913,
+      "gate_cost": 1015,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_009",
+    "seed": 130004,
+    "deletions": [
+      [
+        4,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 1.2038906860351564,
+    "estimated_removed_weight": 5.9921875,
+    "estimated_variance": 59.96868896484375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.937982992871994,
+      "rmse": 0.42691407980319884,
+      "bias": -0.12270612512183236,
+      "gate_cost": 998,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_010",
+    "seed": 130004,
+    "deletions": [
+      [
+        7,
+        7
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -3.2303818359375,
+    "estimated_removed_weight": 47.34375,
+    "estimated_variance": 3818.5693359375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -52.45534571730265,
+      "rmse": 0.568162207095165,
+      "bias": 0.013258787158869396,
+      "gate_cost": 1015,
+      "partial_product_count": 99
+    }
+  },
+  {
+    "name": "trial_011",
+    "seed": 130004,
+    "deletions": [
+      [
+        9,
+        6
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      },
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -60.486484374999996,
+    "estimated_removed_weight": 188.875,
+    "estimated_variance": 61030.234375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -41.663831575625004,
+      "rmse": 1.9681040231303064,
+      "bias": -0.0016047605994152048,
+      "gate_cost": 1007,
+      "partial_product_count": 99
+    }
+  },
+  {
+    "name": "trial_012",
+    "seed": 130004,
+    "deletions": [
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 9,
+        "predicate": "ONE"
+      },
+      {
+        "column": 7,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -120.3876875,
+    "estimated_removed_weight": 639.25,
+    "estimated_variance": 122974.1875,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -38.55648862803384,
+      "rmse": 2.8145903640410848,
+      "bias": 0.021543387548732945,
+      "gate_cost": 1002,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_013",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 3.235757698059082,
+    "estimated_removed_weight": 6.109375,
+    "estimated_variance": 30.21105194091797,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -53.4455936587039,
+      "rmse": 0.5069439506085249,
+      "bias": -0.2779205500730994,
+      "gate_cost": 1008,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_014",
+    "seed": 130004,
+    "deletions": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -4.972648437500001,
+    "estimated_removed_weight": 97.25,
+    "estimated_variance": 7719.1484375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -49.598934259825,
+      "rmse": 0.7893923528567002,
+      "bias": -0.21334939997563354,
+      "gate_cost": 1002,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_015",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 3.206102039337158,
+    "estimated_removed_weight": 9.048828125,
+    "estimated_variance": 75.0190544128418,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.97726157004734,
+      "rmse": 0.42498788447827,
+      "bias": -0.11661450718810916,
+      "gate_cost": 998,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_016",
+    "seed": 130004,
+    "deletions": [
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -60.82875,
+    "estimated_removed_weight": 209.5,
+    "estimated_variance": 63291.75,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -40.77204522715925,
+      "rmse": 2.1809081052850336,
+      "bias": -0.3312831231725146,
+      "gate_cost": 999,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_017",
+    "seed": 130004,
+    "deletions": [
+      [
+        4,
+        5
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -196.25211517333983,
+    "estimated_removed_weight": 265.6171875,
+    "estimated_variance": 198823.00579833984,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -36.609656879258445,
+      "rmse": 3.5217358954850457,
+      "bias": -0.07299852278265107,
+      "gate_cost": 995,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_018",
+    "seed": 130004,
+    "deletions": [
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 2.2421035766601562,
+    "estimated_removed_weight": 31.1171875,
+    "estimated_variance": 1042.0057983398438,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.72388960575175,
+      "rmse": 0.43756759066201395,
+      "bias": -0.03425583272417154,
+      "gate_cost": 1007,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_019",
+    "seed": 130004,
+    "deletions": [
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 2.2431897583007814,
+    "estimated_removed_weight": 29.5390625,
+    "estimated_variance": 1012.5133666992188,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.640665017407535,
+      "rmse": 0.4417803317868567,
+      "bias": -0.041809438961988306,
+      "gate_cost": 1008,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_020",
+    "seed": 130004,
+    "deletions": [
+      [
+        5,
+        0
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -0.8389929199218746,
+    "estimated_removed_weight": 59.671875,
+    "estimated_variance": 4061.086669921875,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -52.17700384584964,
+      "rmse": 0.5866639953787715,
+      "bias": -0.021097937987329434,
+      "gate_cost": 1002,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_021",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        1
+      ],
+      [
+        9,
+        6
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      },
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -58.44707748031617,
+    "estimated_removed_weight": 191.900390625,
+    "estimated_variance": 61045.28451156616,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -41.66885453114436,
+      "rmse": 1.9669662189982855,
+      "bias": 0.023005375852826512,
+      "gate_cost": 1003,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_022",
+    "seed": 130004,
+    "deletions": [
+      [
+        8,
+        7
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      },
+      {
+        "column": 7,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": -212.081375,
+    "estimated_removed_weight": 357.5,
+    "estimated_variance": 214204.375,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -36.26822359248877,
+      "rmse": 3.662928558272185,
+      "bias": -0.17679969237329435,
+      "gate_cost": 1005,
+      "partial_product_count": 98
+    }
+  },
+  {
+    "name": "trial_023",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 5.139266746520996,
+    "estimated_removed_weight": 12.07421875,
+    "estimated_variance": 90.0691909790039,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.97726157004734,
+      "rmse": 0.42498788447827,
+      "bias": -0.11661450718810916,
+      "gate_cost": 998,
+      "partial_product_count": 96
+    }
+  },
+  {
+    "name": "trial_024",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 4,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 4.235248767852783,
+    "estimated_removed_weight": 21.376953125,
+    "estimated_variance": 317.5363883972168,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.937982992871994,
+      "rmse": 0.42691407980319884,
+      "bias": -0.09785232395224172,
+      "gate_cost": 985,
+      "partial_product_count": 97
+    }
+  },
+  {
+    "name": "trial_025",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 4.2755233230590814,
+    "estimated_removed_weight": 29.984375,
+    "estimated_variance": 988.195426940918,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.82647701456271,
+      "rmse": 0.4324299616572497,
+      "bias": -0.0035540783382066276,
+      "gate_cost": 1004,
+      "partial_product_count": 96
+    }
+  },
+  {
+    "name": "trial_026",
+    "seed": 130004,
+    "deletions": [
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 3.138103576660156,
+    "estimated_removed_weight": 55.1171875,
+    "estimated_variance": 2002.0057983398438,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.05883485285666,
+      "rmse": 0.4723869432737717,
+      "bias": -0.040834780092592594,
+      "gate_cost": 992,
+      "partial_product_count": 96
+    }
+  },
+  {
+    "name": "trial_027",
+    "seed": 130004,
+    "deletions": [
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 1.1495942535400394,
+    "estimated_removed_weight": 65.63671875,
+    "estimated_variance": 4120.944808959961,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -52.08229698011802,
+      "rmse": 0.5930957048086566,
+      "bias": 0.025198358308966863,
+      "gate_cost": 992,
+      "partial_product_count": 96
+    }
+  },
+  {
+    "name": "trial_028",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 7.100128944396973,
+    "estimated_removed_weight": 18.65625,
+    "estimated_variance": 152.05855560302734,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.75738028907793,
+      "rmse": 0.3884817428482512,
+      "bias": -0.011107684576023392,
+      "gate_cost": 985,
+      "partial_product_count": 95
+    }
+  },
+  {
+    "name": "trial_029",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 5.275014392852784,
+    "estimated_removed_weight": 45.251953125,
+    "estimated_variance": 1275.5207633972168,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.503162197002254,
+      "rmse": 0.4488296283520605,
+      "bias": 0.01277145772417154,
+      "gate_cost": 980,
+      "partial_product_count": 96
+    }
+  },
+  {
+    "name": "trial_030",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 5.171719612121581,
+    "estimated_removed_weight": 54.078125,
+    "estimated_variance": 1949.686637878418,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -53.98988206150241,
+      "rmse": 0.4761519034816335,
+      "bias": -0.03547415631091618,
+      "gate_cost": 989,
+      "partial_product_count": 95
+    }
+  },
+  {
+    "name": "trial_031",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 7.122590049743652,
+    "estimated_removed_weight": 17.62890625,
+    "estimated_variance": 148.08963775634766,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.75562766769116,
+      "rmse": 0.3885601378239307,
+      "bias": -0.025727567616959063,
+      "gate_cost": 987,
+      "partial_product_count": 95
+    }
+  },
+  {
+    "name": "trial_032",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 8.94971787261963,
+    "estimated_removed_weight": 24.2109375,
+    "estimated_variance": 210.0790023803711,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.25911432648654,
+      "rmse": 0.41141859011297405,
+      "bias": -0.09980164169103314,
+      "gate_cost": 974,
+      "partial_product_count": 94
+    }
+  },
+  {
+    "name": "trial_033",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      },
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 3.4328513069152824,
+    "estimated_removed_weight": 93.408203125,
+    "estimated_variance": 5120.496349334717,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -49.59620206437866,
+      "rmse": 0.7896406997192587,
+      "bias": -0.13147805494639375,
+      "gate_cost": 972,
+      "partial_product_count": 95
+    }
+  },
+  {
+    "name": "trial_034",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      },
+      {
+        "column": 4,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 5.6622821121215825,
+    "estimated_removed_weight": 79.828125,
+    "estimated_variance": 2934.624137878418,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -52.98842755380345,
+      "rmse": 0.5343406940281135,
+      "bias": 0.06126073647660819,
+      "gate_cost": 982,
+      "partial_product_count": 95
+    }
+  },
+  {
+    "name": "trial_035",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 8.951508644104004,
+    "estimated_removed_weight": 24.328125,
+    "estimated_variance": 210.3976058959961,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.28488184813731,
+      "rmse": 0.4101998861441719,
+      "bias": -0.1029692830165692,
+      "gate_cost": 974,
+      "partial_product_count": 94
+    }
+  },
+  {
+    "name": "trial_036",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 10.997608558654784,
+    "estimated_removed_weight": 30.203125,
+    "estimated_variance": 270.04769134521484,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.90650400690323,
+      "rmse": 0.38186902077720153,
+      "bias": -0.013300667032163743,
+      "gate_cost": 964,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_037",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 6.970923713684081,
+    "estimated_removed_weight": 101.546875,
+    "estimated_variance": 3852.920036315918,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -50.621252128696966,
+      "rmse": 0.7017412747725456,
+      "bias": -0.2925404331140351,
+      "gate_cost": 971,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_038",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 11.007995841979982,
+    "estimated_removed_weight": 30.91015625,
+    "estimated_variance": 272.38697052001953,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -56.24648248212027,
+      "rmse": 0.3672108491096126,
+      "bias": 0.00473052205165692,
+      "gate_cost": 964,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_039",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 14.169724479675292,
+    "estimated_removed_weight": 42.26953125,
+    "estimated_variance": 389.42395782470703,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 92
+    }
+  },
+  {
+    "name": "trial_040",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      },
+      {
+        "column": 4,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 8.082222785949709,
+    "estimated_removed_weight": 149.09375,
+    "estimated_variance": 5765.464714050293,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -50.397037113711214,
+      "rmse": 0.7200916454047883,
+      "bias": -0.03547415631091618,
+      "gate_cost": 964,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_041",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 18.381097831726073,
+    "estimated_removed_weight": 66.60546875,
+    "estimated_variance": 872.0037307739258,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.337874744213394,
+      "rmse": 0.4077048621060268,
+      "bias": 0.003268533747563353,
+      "gate_cost": 918,
+      "partial_product_count": 89
+    }
+  },
+  {
+    "name": "trial_042",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 10.560813117980956,
+    "estimated_removed_weight": 197.5,
+    "estimated_variance": 7686.186882019043,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -47.69230334336696,
+      "rmse": 0.9831605881838398,
+      "bias": -0.5686125578703703,
+      "gate_cost": 934,
+      "partial_product_count": 89
+    }
+  },
+  {
+    "name": "trial_043",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 18.381910820007324,
+    "estimated_removed_weight": 66.57421875,
+    "estimated_variance": 871.7532424926758,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -55.374635953250646,
+      "rmse": 0.40598298296866825,
+      "bias": 0.010091145833333334,
+      "gate_cost": 920,
+      "partial_product_count": 89
+    }
+  },
+  {
+    "name": "trial_044",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      },
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 21.15152764129639,
+    "estimated_removed_weight": 90.66796875,
+    "estimated_variance": 1352.4957962036133,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.35573410691414,
+      "rmse": 0.45651276161211407,
+      "bias": -0.03791080348440546,
+      "gate_cost": 897,
+      "partial_product_count": 88
+    }
+  },
+  {
+    "name": "trial_045",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 6,
+        "predicate": "ONE"
+      },
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 21.151766593933104,
+    "estimated_removed_weight": 90.69140625,
+    "estimated_variance": 1352.6787185668945,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -54.422976774068204,
+      "rmse": 0.4529922679674628,
+      "bias": -0.04448975085282651,
+      "gate_cost": 897,
+      "partial_product_count": 88
+    }
+  },
+  {
+    "name": "trial_046",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      },
+      {
+        "column": 5,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 26.79209624481201,
+    "estimated_removed_weight": 162.96484375,
+    "estimated_variance": 3754.5365676879883,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -51.094178209228495,
+      "rmse": 0.6645546748695228,
+      "bias": 0.1416700932017544,
+      "gate_cost": 856,
+      "partial_product_count": 84
+    }
+  },
+  {
+    "name": "trial_047",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 7,
+        "predicate": "ONE"
+      },
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 26.061196830749516,
+    "estimated_removed_weight": 164.62109375,
+    "estimated_variance": 3777.9828567504883,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -51.23952945808733,
+      "rmse": 0.6535264283841857,
+      "bias": 0.14971102887426901,
+      "gate_cost": 856,
+      "partial_product_count": 85
+    }
+  },
+  {
+    "name": "trial_048",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 31.694036918640133,
+    "estimated_removed_weight": 257.98046875,
+    "estimated_variance": 7570.314643859863,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -48.530651195113414,
+      "rmse": 0.8927031518668037,
+      "bias": -0.08956772356237817,
+      "gate_cost": 797,
+      "partial_product_count": 79
+    }
+  },
+  {
+    "name": "trial_049",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 8,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 31.633330131530766,
+    "estimated_removed_weight": 259.87109375,
+    "estimated_variance": 7596.990180969238,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -48.78379674030747,
+      "rmse": 0.8670612766747635,
+      "bias": -0.09346635903996102,
+      "gate_cost": 797,
+      "partial_product_count": 79
+    }
+  },
+  {
+    "name": "trial_050",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 9,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 28.164823539733884,
+    "estimated_removed_weight": 401.79296875,
+    "estimated_variance": 17151.449897766113,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -44.22919844051794,
+      "rmse": 1.4648046362143152,
+      "bias": -0.7484371192738791,
+      "gate_cost": 754,
+      "partial_product_count": 75
+    }
+  },
+  {
+    "name": "trial_051",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 9,
+        "predicate": "ONE"
+      }
+    ],
+    "proxy": 28.14304619598389,
+    "estimated_removed_weight": 403.35546875,
+    "estimated_variance": 17201.352241516113,
+    "budget_seconds": 1800,
+    "screen": {
+      "evm_db": -44.38190621581065,
+      "rmse": 1.4392767739463947,
+      "bias": -0.7360102186890838,
+      "gate_cost": 754,
+      "partial_product_count": 75
+    }
+  },
+  {
+    "name": "trial_052",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(5, 0)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(5, 0)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_053",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(5, 1)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(5, 1)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_054",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(5, 2)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(5, 2)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_055",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(5, 3)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(5, 3)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_056",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(5, 4)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(5, 4)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_057",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(5, 5)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(5, 5)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_058",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 0)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 0)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_059",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 1)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 1)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_060",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 2)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 2)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_061",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 3)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 3)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_062",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 4)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 4)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_063",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 5)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 5)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_064",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 6)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 6)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_065",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(6, 7)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(6, 7)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_066",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 0)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 0)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_067",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 1)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 1)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_068",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 2)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 2)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_069",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 3)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 3)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_070",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 4)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 4)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_071",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 5)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 5)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_072",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 6)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 6)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_073",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(7, 7)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(7, 7)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_074",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(8, 0)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(8, 0)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_075",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(8, 1)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(8, 1)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_076",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(8, 2)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(8, 2)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_077",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(8, 3)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(8, 3)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_078",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(8, 4)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(8, 4)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  },
+  {
+    "name": "trial_079",
+    "seed": 130004,
+    "deletions": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "compensation": [
+      {
+        "column": 5,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "ONE"
+      },
+      {
+        "column": 3,
+        "predicate": "(8, 5)"
+      }
+    ],
+    "proxy_rmse": 0.34732017161717627,
+    "proxy_score": 0.35332017161717627,
+    "budget_seconds": 1800,
+    "observations": [
+      "(8, 5)"
+    ],
+    "screen": {
+      "evm_db": -56.730192419044236,
+      "rmse": 0.34732017161717627,
+      "bias": 0.06345371893274854,
+      "gate_cost": 941,
+      "partial_product_count": 93
+    }
+  }
+]

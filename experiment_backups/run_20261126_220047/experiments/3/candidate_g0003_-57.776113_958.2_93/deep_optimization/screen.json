@@ -1,0 +1,82 @@
+[
+  {
+    "name": "parent",
+    "cost": 958.2,
+    "slots": 93,
+    "screen_evm_db": -57.76323665032152,
+    "screen_rmse": 0.31039240132074886,
+    "raw_equal_parent": true
+  },
+  {
+    "name": "handoff",
+    "cost": 951.2,
+    "slots": 93,
+    "screen_evm_db": -57.643583849173496,
+    "screen_rmse": 0.3146978101585063,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "col3_reference_trial",
+    "cost": 951.2,
+    "slots": 93,
+    "screen_evm_db": -57.643583849173496,
+    "screen_rmse": 0.3146978101585063,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "half_adder_trial",
+    "cost": 951.2,
+    "slots": 93,
+    "screen_evm_db": -57.643583849173496,
+    "screen_rmse": 0.3146978101585063,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "majority_trial",
+    "cost": 951.2,
+    "slots": 93,
+    "screen_evm_db": -57.643583849173496,
+    "screen_rmse": 0.3146978101585063,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "round_and",
+    "cost": 949.2,
+    "slots": 93,
+    "screen_evm_db": -51.28455466909699,
+    "screen_rmse": 0.6544028466793194,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "round_one",
+    "cost": 949.2,
+    "slots": 93,
+    "screen_evm_db": -51.85821507845902,
+    "screen_rmse": 0.6125790773648737,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "round_or",
+    "cost": 950.2,
+    "slots": 93,
+    "screen_evm_db": -54.59791002107921,
+    "screen_rmse": 0.44686610273027033,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "round_zero",
+    "cost": 949.2,
+    "slots": 93,
+    "screen_evm_db": -52.44817200822645,
+    "screen_rmse": 0.5723534604518571,
+    "raw_equal_parent": false
+  },
+  {
+    "name": "bit7_or",
+    "cost": 950.2,
+    "slots": 93,
+    "screen_evm_db": -55.93113859917689,
+    "screen_rmse": 0.38327984600844145,
+    "raw_equal_parent": false
+  }
+]

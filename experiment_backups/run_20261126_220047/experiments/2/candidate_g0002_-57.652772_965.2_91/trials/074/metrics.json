@@ -1,0 +1,22 @@
+{
+  "index": 74,
+  "deletions": [
+    [
+      4,
+      0
+    ]
+  ],
+  "observations": [
+    {
+      "column": 4,
+      "node": 689,
+      "invert": false
+    }
+  ],
+  "proxy": "direct rounded-output subset",
+  "cost": 965.2,
+  "partial_product_count": 91,
+  "screen_mse": 0.10062795122232121,
+  "validation_mse": 0.1001527815999111,
+  "status": "validated"
+}

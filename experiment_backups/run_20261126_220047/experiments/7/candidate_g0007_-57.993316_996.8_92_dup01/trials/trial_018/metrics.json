@@ -1,0 +1,29 @@
+{
+  "number": 18,
+  "deletions": [
+    [
+      4,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      null
+    ],
+    [
+      6,
+      null
+    ]
+  ],
+  "proxy_weight": 8.0,
+  "proxy_variance": 64.0,
+  "source": "/home/guoliang/multiplier/experiments/7/candidate_g0007_0004/trials/trial_018/candidate.py",
+  "gate_cost": 988.8,
+  "partial_product_count": 93,
+  "broad": [
+    -47.62724027325784,
+    -0.9301433563232422,
+    0.9608506113290787
+  ]
+}

@@ -1,0 +1,3055 @@
+{
+  "seed": 270007,
+  "budget_seconds": 1800,
+  "start_monotonic": 55405.286481937,
+  "deadline_monotonic": 57205.286481937,
+  "original_columns": [
+    0,
+    0,
+    0,
+    0,
+    7,
+    6,
+    8,
+    8,
+    10,
+    10,
+    11,
+    9,
+    6,
+    7,
+    4,
+    5,
+    2,
+    0,
+    1
+  ],
+  "parent_screen": {
+    "gate_cost": 997.2,
+    "partial_product_count": 94,
+    "evm_db": -58.024583250092896,
+    "mae": 0.25527191162109375
+  },
+  "trials": [
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.09358200642948505,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 988.2,
+        "partial_product_count": 93,
+        "evm_db": -54.72938685274845,
+        "mae": 0.35601043701171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.09358200642948505,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 988.2,
+        "partial_product_count": 93,
+        "evm_db": -54.72938685274845,
+        "mae": 0.35601043701171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "id",
+          [
+            5,
+            0
+          ],
+          null
+        ]
+      ],
+      "proxy": 0.0959373839825159,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 994.2,
+        "partial_product_count": 94,
+        "evm_db": -57.768192570303384,
+        "mae": 0.2607154846191406
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.0959373839825159,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 989.2,
+        "partial_product_count": 93,
+        "evm_db": -54.683352849410205,
+        "mae": 0.35733795166015625
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "or",
+          [
+            8,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.11120956483033953,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 997.2,
+        "partial_product_count": 94,
+        "evm_db": -54.38753051188793,
+        "mae": 0.367584228515625
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.11120956483033953,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 989.2,
+        "partial_product_count": 93,
+        "evm_db": -55.30663099347657,
+        "mae": 0.3320960998535156
+      }
+    },
+    {
+      "deleted": [
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "or",
+          [
+            5,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.15712167662305293,
+      "pattern": "contiguous-6",
+      "screen": {
+        "gate_cost": 997.2,
+        "partial_product_count": 94,
+        "evm_db": -54.2233360744952,
+        "mae": 0.368621826171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.15712167662305293,
+      "pattern": "contiguous-6",
+      "screen": {
+        "gate_cost": 984.2,
+        "partial_product_count": 93,
+        "evm_db": -55.18087874231767,
+        "mae": 0.3375205993652344
+      }
+    },
+    {
+      "deleted": [
+        [
+          7,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "or",
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        [
+          4,
+          "id",
+          [
+            6,
+            0
+          ],
+          null
+        ]
+      ],
+      "proxy": 0.34638801981431894,
+      "pattern": "contiguous-7",
+      "screen": {
+        "gate_cost": 1007.2,
+        "partial_product_count": 95,
+        "evm_db": -52.204373128529866,
+        "mae": 0.4686126708984375
+      }
+    },
+    {
+      "deleted": [
+        [
+          7,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "or",
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.34638801981431894,
+      "pattern": "contiguous-7",
+      "screen": {
+        "gate_cost": 992.2,
+        "partial_product_count": 94,
+        "evm_db": -52.55653860631568,
+        "mae": 0.4584312438964844
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.09775710408573504,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 988.2,
+        "partial_product_count": 93,
+        "evm_db": -54.72938685274845,
+        "mae": 0.35601043701171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.09775710408573504,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 985.2,
+        "partial_product_count": 92,
+        "evm_db": -55.668321030736514,
+        "mae": 0.31975555419921875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "id",
+          [
+            10,
+            0
+          ],
+          null
+        ]
+      ],
+      "proxy": 0.09867352110331412,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 979.2,
+        "partial_product_count": 93,
+        "evm_db": -54.71666582063379,
+        "mae": 0.35561370849609375
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.09867352110331412,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 972.2,
+        "partial_product_count": 92,
+        "evm_db": -55.522132681818405,
+        "mae": 0.3246650695800781
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "id",
+          [
+            5,
+            0
+          ],
+          null
+        ]
+      ],
+      "proxy": 0.09870267176998314,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 984.2,
+        "partial_product_count": 93,
+        "evm_db": -54.27290541158209,
+        "mae": 0.37375640869140625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.09870267176998314,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 977.2,
+        "partial_product_count": 92,
+        "evm_db": -55.562891045055174,
+        "mae": 0.3231544494628906
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "id",
+          [
+            5,
+            0
+          ],
+          null
+        ]
+      ],
+      "proxy": 0.10052823215720709,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 980.2,
+        "partial_product_count": 93,
+        "evm_db": -54.51779165250209,
+        "mae": 0.3630027770996094
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10052823215720709,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 973.2,
+        "partial_product_count": 92,
+        "evm_db": -55.57888052936683,
+        "mae": 0.3227996826171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.1272862661815947,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 980.4,
+        "partial_product_count": 93,
+        "evm_db": -55.74363129668545,
+        "mae": 0.3155670166015625
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.1272862661815947,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 972.4,
+        "partial_product_count": 92,
+        "evm_db": -55.895905253144704,
+        "mae": 0.31165313720703125
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10146272543144877,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 972.2,
+        "partial_product_count": 92,
+        "evm_db": -54.2644097984991,
+        "mae": 0.3734779357910156
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10146272543144877,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 972.2,
+        "partial_product_count": 91,
+        "evm_db": -55.78664345701434,
+        "mae": 0.3156166076660156
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10154490782206411,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 972.2,
+        "partial_product_count": 92,
+        "evm_db": -54.230592567334234,
+        "mae": 0.37503814697265625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10154490782206411,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 972.2,
+        "partial_product_count": 91,
+        "evm_db": -55.707983735676585,
+        "mae": 0.31835174560546875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10178157801998314,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 977.2,
+        "partial_product_count": 92,
+        "evm_db": -55.562891045055174,
+        "mae": 0.3231544494628906
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10178157801998314,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 977.2,
+        "partial_product_count": 91,
+        "evm_db": -55.7126546606372,
+        "mae": 0.3181877136230469
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10340895626021084,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 961.2,
+        "partial_product_count": 92,
+        "evm_db": -55.0899100548462,
+        "mae": 0.33885955810546875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10340895626021084,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 964.2,
+        "partial_product_count": 91,
+        "evm_db": -55.938971437065,
+        "mae": 0.31017303466796875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10488848567267414,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 962.2,
+        "partial_product_count": 92,
+        "evm_db": -55.23681741796011,
+        "mae": 0.3336982727050781
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10488848567267414,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 965.2,
+        "partial_product_count": 91,
+        "evm_db": -55.94630552827091,
+        "mae": 0.3098487854003906
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            10,
+            4
+          ],
+          null
+        ]
+      ],
+      "proxy": 0.14480575450954492,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 968.4,
+        "partial_product_count": 92,
+        "evm_db": -56.21429871344862,
+        "mae": 0.3014869689941406
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.14480575450954492,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 964.4,
+        "partial_product_count": 91,
+        "evm_db": -54.509792326289855,
+        "mae": 0.36333465576171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.1051176555134123,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 956.2,
+        "partial_product_count": 91,
+        "evm_db": -55.1322075082518,
+        "mae": 0.3376922607421875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.1051176555134123,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 948.2,
+        "partial_product_count": 90,
+        "evm_db": -55.519844850039405,
+        "mae": 0.3250160217285156
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10740733979789073,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 967.2,
+        "partial_product_count": 91,
+        "evm_db": -55.17972498633227,
+        "mae": 0.33547210693359375
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10740733979789073,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 959.2,
+        "partial_product_count": 90,
+        "evm_db": -55.628910666450125,
+        "mae": 0.3210716247558594
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.10839416468103881,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 948.2,
+        "partial_product_count": 91,
+        "evm_db": -56.27931691214849,
+        "mae": 0.29871368408203125
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.10839416468103881,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 940.2,
+        "partial_product_count": 90,
+        "evm_db": -56.29494788779897,
+        "mae": 0.2990226745605469
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.1110023152228212,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 952.2,
+        "partial_product_count": 91,
+        "evm_db": -56.00194192263807,
+        "mae": 0.3066558837890625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.1110023152228212,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 944.2,
+        "partial_product_count": 90,
+        "evm_db": -56.27845017196955,
+        "mae": 0.2995262145996094
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ],
+        [
+          4,
+          "or",
+          [
+            8,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.16360114673671777,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 965.4,
+        "partial_product_count": 92,
+        "evm_db": -55.66305276977715,
+        "mae": 0.3190498352050781
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.16360114673671777,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 957.4,
+        "partial_product_count": 91,
+        "evm_db": -55.346006678092515,
+        "mae": 0.3295936584472656
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.11023283655603881,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 948.2,
+        "partial_product_count": 90,
+        "evm_db": -56.27931691214849,
+        "mae": 0.29871368408203125
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.11023283655603881,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 940.2,
+        "partial_product_count": 89,
+        "evm_db": -54.83154310381011,
+        "mae": 0.3519477844238281
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.11497924126533325,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 942.2,
+        "partial_product_count": 90,
+        "evm_db": -54.748582064256645,
+        "mae": 0.3476524353027344
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.11497924126533325,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 934.2,
+        "partial_product_count": 89,
+        "evm_db": -55.52942017510621,
+        "mae": 0.324554443359375
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ],
+        [
+          4,
+          "or",
+          [
+            5,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.12403863387031014,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 959.4,
+        "partial_product_count": 91,
+        "evm_db": -55.55711985019555,
+        "mae": 0.31982421875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.12403863387031014,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 943.4,
+        "partial_product_count": 90,
+        "evm_db": -56.505398512125716,
+        "mae": 0.2927436828613281
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ],
+        [
+          4,
+          "or",
+          [
+            8,
+            1
+          ],
+          [
+            10,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.12443074291420636,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 966.4,
+        "partial_product_count": 91,
+        "evm_db": -55.51818172904922,
+        "mae": 0.3207664489746094
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.12443074291420636,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 950.4,
+        "partial_product_count": 90,
+        "evm_db": -56.6487546093978,
+        "mae": 0.28857421875
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.18074270130915102,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 945.6,
+        "partial_product_count": 90,
+        "evm_db": -54.97652088432194,
+        "mae": 0.344573974609375
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.18074270130915102,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 944.6,
+        "partial_product_count": 89,
+        "evm_db": -51.91588097502974,
+        "mae": 0.49853515625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ],
+        [
+          4,
+          "or",
+          [
+            9,
+            6
+          ],
+          [
+            6,
+            4
+          ]
+        ]
+      ],
+      "proxy": 0.11591260600944515,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 943.2,
+        "partial_product_count": 90,
+        "evm_db": -55.25555969197473,
+        "mae": 0.3305473327636719
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.11591260600944515,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 926.2,
+        "partial_product_count": 89,
+        "evm_db": -56.90964173230529,
+        "mae": 0.28147125244140625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.12022346204256174,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 926.2,
+        "partial_product_count": 89,
+        "evm_db": -56.90964173230529,
+        "mae": 0.28147125244140625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.12022346204256174,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 926.2,
+        "partial_product_count": 88,
+        "evm_db": -54.25802953939246,
+        "mae": 0.37650299072265625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.128776279409579,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 940.4,
+        "partial_product_count": 89,
+        "evm_db": -54.71891308840991,
+        "mae": 0.3504676818847656
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.128776279409579,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 935.4,
+        "partial_product_count": 88,
+        "evm_db": -53.34264645741183,
+        "mae": 0.4223594665527344
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.14062273481038864,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 939.4,
+        "partial_product_count": 89,
+        "evm_db": -55.95238846178168,
+        "mae": 0.30999755859375
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.14062273481038864,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 939.4,
+        "partial_product_count": 88,
+        "evm_db": -52.63715522530256,
+        "mae": 0.4609527587890625
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.1967549834131962,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 934.6,
+        "partial_product_count": 89,
+        "evm_db": -54.74962677057807,
+        "mae": 0.35256195068359375
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.1967549834131962,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 931.6,
+        "partial_product_count": 88,
+        "evm_db": -50.7277617475693,
+        "mae": 0.5819740295410156
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.12206213391756172,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 931.2,
+        "partial_product_count": 88,
+        "evm_db": -53.67658599400178,
+        "mae": 0.3951416015625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.12206213391756172,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 926.2,
+        "partial_product_count": 87,
+        "evm_db": -54.25802953939246,
+        "mae": 0.37650299072265625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.13434266172719653,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 914.4,
+        "partial_product_count": 88,
+        "evm_db": -55.95009201412854,
+        "mae": 0.31008148193359375
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.13434266172719653,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 914.4,
+        "partial_product_count": 87,
+        "evm_db": -52.653620897204846,
+        "mae": 0.46085357666015625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.13813707138111347,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 915.2,
+        "partial_product_count": 87,
+        "evm_db": -56.08095542449382,
+        "mae": 0.3057975769042969
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.13813707138111347,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 915.2,
+        "partial_product_count": 86,
+        "evm_db": -52.81616708332056,
+        "mae": 0.450439453125
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.1423230571921682,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 914.4,
+        "partial_product_count": 87,
+        "evm_db": -55.95009201412854,
+        "mae": 0.31008148193359375
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.1423230571921682,
+      "pattern": "weighted-rank",
+      "screen": {
+        "gate_cost": 914.4,
+        "partial_product_count": 86,
+        "evm_db": -52.653620897204846,
+        "mae": 0.46085357666015625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.14710483259221072,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 913.2,
+        "partial_product_count": 87,
+        "evm_db": -56.01473954047285,
+        "mae": 0.3079490661621094
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.14710483259221072,
+      "pattern": "contiguous-4",
+      "screen": {
+        "gate_cost": 913.2,
+        "partial_product_count": 86,
+        "evm_db": -52.71471647341927,
+        "mae": 0.45554351806640625
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ],
+        [
+          5,
+          "or",
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ]
+      ],
+      "proxy": 0.22383681242985182,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 927.4,
+        "partial_product_count": 88,
+        "evm_db": -54.04590388069459,
+        "mae": 0.3821754455566406
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.22383681242985182,
+      "pattern": "sparse-rank",
+      "screen": {
+        "gate_cost": 921.4,
+        "partial_product_count": 87,
+        "evm_db": -53.077472516676735,
+        "mae": 0.428131103515625
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          7,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.3428348961815005,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 909.8,
+        "partial_product_count": 87,
+        "evm_db": -52.474038571595116,
+        "mae": 0.4607963562011719
+      }
+    },
+    {
+      "deleted": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.3428348961815005,
+      "pattern": "contiguous-5",
+      "screen": {
+        "gate_cost": 897.8,
+        "partial_product_count": 86,
+        "evm_db": -46.92032720904394,
+        "mae": 0.93096923828125
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.15484532335733528,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 907.2,
+        "partial_product_count": 86,
+        "evm_db": -55.8685563279544,
+        "mae": 0.3125038146972656
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "proxy": 0.15484532335733528,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 906.2,
+        "partial_product_count": 85,
+        "evm_db": -51.88493295388692,
+        "mae": 0.5037040710449219
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ],
+        [
+          4,
+          "or",
+          [
+            10,
+            5
+          ],
+          [
+            9,
+            6
+          ]
+        ]
+      ],
+      "proxy": 0.15807034464513417,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 906.4,
+        "partial_product_count": 87,
+        "evm_db": -55.738598934911,
+        "mae": 0.31694793701171875
+      }
+    },
+    {
+      "deleted": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "one",
+          null,
+          null
+        ]
+      ],
+      "proxy": 0.15807034464513417,
+      "pattern": "greedy-beam",
+      "screen": {
+        "gate_cost": 906.4,
+        "partial_product_count": 86,
+        "evm_db": -55.738598934911,
+        "mae": 0.31694793701171875
+      }
+    }
+  ],
+  "elapsed_seconds": 10.115766306000296,
+  "trial_count": 80,
+  "full_verification": {
+    "source": "experiments/2/candidate_g0002_0007/parent.py",
+    "gate_cost": 986.2,
+    "partial_product_count": 93,
+    "evm_db": -57.90019115841574,
+    "mae": 0.2610722666363038,
+    "rmse": 0.30734786025452343,
+    "error_rate": 0.9884830348440545,
+    "total_cases": 1050624,
+    "method": "python gate_cost.py parent.py; python eval.py parent.py --stimulus-file /home/guoliang/multiplier/stimulus.npy",
+    "status": "verified parent; no shortlisted trial passed subset funnel"
+  },
+  "population_objectives": [
+    [
+      986.2,
+      -57.90019115841574,
+      93.0
+    ],
+    [
+      980.2,
+      -58.026732013627964,
+      94.0
+    ],
+    [
+      1067.0,
+      -58.291617784559755,
+      100.0
+    ],
+    [
+      1067.2,
+      -58.34955620145295,
+      101.0
+    ],
+    [
+      1010.6,
+      -58.18330682718984,
+      93.0
+    ],
+    [
+      965.2,
+      -57.65277192275167,
+      91.0
+    ],
+    [
+      958.2,
+      -57.77611271366918,
+      93.0
+    ],
+    [
+      967.2,
+      -57.83461265306508,
+      93.0
+    ],
+    [
+      973.2,
+      -57.852453944355204,
+      92.0
+    ],
+    [
+      970.2,
+      -57.71198998619433,
+      91.0
+    ],
+    [
+      963.2,
+      -57.8151798686191,
+      92.0
+    ],
+    [
+      969.2,
+      -57.84158629896105,
+      92.0
+    ],
+    [
+      953.2,
+      -57.65402447296011,
+      92.0
+    ],
+    [
+      960.2,
+      -57.61668813404249,
+      90.0
+    ],
+    [
+      996.8,
+      -57.99331559074916,
+      92.0
+    ],
+    [
+      992.8,
+      -57.898557989441954,
+      92.0
+    ]
+  ],
+  "selected": "parent",
+  "search_note": "80 configurations screened; no candidate cleared validation and cost/slot/EVM gates; no unverified trial delivered"
+}

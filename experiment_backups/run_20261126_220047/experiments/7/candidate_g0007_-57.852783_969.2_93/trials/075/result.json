@@ -1,0 +1,45 @@
+{
+  "id": 75,
+  "deleted_original_slots": [
+    [
+      4,
+      3
+    ]
+  ],
+  "observation": "watch_10_9",
+  "compensation": [
+    [
+      4,
+      "NOT watch_10_9"
+    ]
+  ],
+  "proxy": 0.09737918724060059,
+  "seed": 70008,
+  "screen_cases": 2048,
+  "gate_cost": 964.2,
+  "partial_product_count": 93,
+  "screen": {
+    "evm_db": -57.11377881675266,
+    "mse": 0.10674071311950684,
+    "bias": -0.0664215087890625,
+    "mae": 0.273406982421875
+  },
+  "full": {
+    "avg_abs_error": 0.26871233934547467,
+    "bias": 0.17791943615175362,
+    "error_cases": 1038524,
+    "error_rate": 0.9884830348440545,
+    "evm_db": -57.56241937076374,
+    "mae": 0.26871233934547467,
+    "max_abs_error": 0.90625,
+    "mse": 0.0661089696266033,
+    "rmse": 0.3195352561333491,
+    "runtime_seconds": 25.670430662008584,
+    "total_cases": 1050624
+  },
+  "objectives": [
+    964.2,
+    -57.56241937076374,
+    93
+  ]
+}

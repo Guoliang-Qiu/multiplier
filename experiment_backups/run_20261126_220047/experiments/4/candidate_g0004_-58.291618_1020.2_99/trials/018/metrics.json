@@ -1,0 +1,37 @@
+{
+  "id": 18,
+  "label": "beam-5",
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.2920948247241974,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/018/candidate.py",
+  "gate_cost": 999,
+  "counts": {
+    "AND": 548,
+    "NOT": 259,
+    "OR": 451
+  },
+  "partial_product_count": 95,
+  "screen_evm_db": -55.49853143530426
+}

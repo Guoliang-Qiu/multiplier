@@ -1,0 +1,279 @@
+{
+  "seed": 140004,
+  "start": 122023.543190946,
+  "deadline": 123823.543190946,
+  "parent": {
+    "gate_cost": 986.2,
+    "evm_db": -57.90019115841574,
+    "partial_product_count": 92
+  },
+  "trials": [
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/007/candidate.py",
+      "deletions": [
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.795651910673264,
+        "crossings": 0,
+        "bias_raw": -19.90739357729649,
+        "variance_raw": 240.73227543210214
+      },
+      "subset_evm_db": -56.31192668751613,
+      "gate_cost": 979.2,
+      "partial_product_count": 92
+    }
+  ],
+  "previous_trials": [
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/004/candidate.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        },
+        {
+          "observation": null,
+          "column": 4
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.795651910673264,
+        "crossings": 0,
+        "bias_raw": -30.643764002987304,
+        "variance_raw": 298.80289427141525
+      },
+      "subset_evm_db": -56.48294617713944,
+      "gate_cost": 965.2,
+      "partial_product_count": 92
+    },
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/005/candidate.py",
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        },
+        {
+          "observation": null,
+          "column": 4
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.3744503719055,
+        "crossings": 79,
+        "bias_raw": -24.01194921583271,
+        "variance_raw": 373.1499692401394
+      },
+      "subset_evm_db": -53.93532208562334,
+      "gate_cost": 951.2,
+      "partial_product_count": 91
+    },
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/006/candidate.py",
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        },
+        {
+          "observation": null,
+          "column": 4
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.0270799728397,
+        "crossings": 154,
+        "bias_raw": -17.98356982823002,
+        "variance_raw": 433.8847188470657
+      },
+      "subset_evm_db": -54.7887819436156,
+      "gate_cost": 931.2,
+      "partial_product_count": 90
+    },
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/007/candidate.py",
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        },
+        {
+          "observation": null,
+          "column": 4
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.520573089739955,
+        "crossings": 28,
+        "bias_raw": -23.539955190440626,
+        "variance_raw": 241.01912800396673
+      },
+      "subset_evm_db": -51.334269599792734,
+      "gate_cost": 941.2,
+      "partial_product_count": 90
+    },
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/008/candidate.py",
+      "deletions": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 4
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.795651910673264,
+        "crossings": 0,
+        "bias_raw": -10.736370425690813,
+        "variance_raw": 56.51227689340468
+      },
+      "subset_evm_db": -58.65380081830145,
+      "gate_cost": 975.2,
+      "partial_product_count": 92,
+      "validation_evm_db": -57.20841721060702
+    },
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/009/candidate.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.795651910673264,
+        "crossings": 0,
+        "bias_raw": -20.707991038088124,
+        "variance_raw": 113.38672479155522
+      },
+      "subset_evm_db": -57.58988359890501,
+      "gate_cost": 965.2,
+      "partial_product_count": 91,
+      "validation_evm_db": -56.18817452225214
+    },
+    {
+      "path": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0004/trials/010/candidate.py",
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "compensation": [
+        {
+          "observation": null,
+          "column": 5
+        },
+        {
+          "observation": null,
+          "column": 4
+        }
+      ],
+      "proxy": {
+        "evm_db": -57.10636325663869,
+        "crossings": 90,
+        "bias_raw": -24.651232262882747,
+        "variance_raw": 407.33093761521
+      },
+      "subset_evm_db": -53.53021274250193,
+      "gate_cost": 951.2,
+      "partial_product_count": 91
+    }
+  ],
+  "search_end": 122397.976925376,
+  "trial_count": 8,
+  "finalists": []
+}

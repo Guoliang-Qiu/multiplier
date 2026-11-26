@@ -1,0 +1,41 @@
+{
+  "id": 72,
+  "deletions": [
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "observations": [],
+  "compensation": [
+    [
+      10,
+      "one"
+    ],
+    [
+      5,
+      "one"
+    ]
+  ],
+  "proxy": 0.10318263602943421,
+  "source": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0006/trials/072/candidate.py",
+  "seed": 110006,
+  "phase": "local_refinement",
+  "gate_cost": 954.0,
+  "counts": {
+    "AND": 425,
+    "NOT": 232,
+    "OR": 385,
+    "MUX_XOR": 30
+  },
+  "partial_product_count": 91,
+  "screen_evm_db": -57.324500609119255
+}

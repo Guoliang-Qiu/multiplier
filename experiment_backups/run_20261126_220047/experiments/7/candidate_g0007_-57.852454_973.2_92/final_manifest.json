@@ -1,0 +1,22 @@
+{
+  "outcome": "verified_parent_retained_no_eligible_tradeoff",
+  "search_seed": 170006,
+  "search_budget_seconds": 1800,
+  "search_start_monotonic": 92376.622393923,
+  "search_deadline_monotonic": 94176.622393923,
+  "search_stopped_monotonic": 92774.932723132,
+  "trial_count": 80,
+  "trial_manifest": "search_state.json",
+  "parent_sha256": "6b49410fe0b4eb8c3a927a75f2cfd753975302d543538330506b398916816711",
+  "parent_precompression_column_lengths": [0,0,0,0,5,7,8,8,10,10,11,9,6,7,4,5,2,0,0],
+  "parent_gate_cost": 973.2,
+  "parent_partial_product_count": 92,
+  "parent_full_fixed_stimulus_evm_db": -57.852453944355204,
+  "parent_full_fixed_stimulus_mae": 0.2621163187900714,
+  "parent_full_fixed_stimulus_rmse": 0.3090416789962185,
+  "parent_full_fixed_stimulus_max_abs_error": 0.9140625,
+  "parent_full_fixed_stimulus_cases": 1050624,
+  "population": "generations/pareto_archive/archive.json (all 13 records)",
+  "search_summary": "Explored original column-position deletions of widths 1 to 24, reverse-index deletion, constant and retained-column observations with up to 8 Boolean compensation slots, seeded greedy expansion, beam, backward and restart search. Broad screening used deterministic subsets exclusively from stimulus.npy. None passed the larger-validation threshold; no new candidate was promoted to final full evaluation. Parent passes -57.6 dB and remains undominated in current archive.",
+  "hard_exclusion_check": "Parent has no post-build whole-circuit optimizer, no completed DAG reconstruction, and no replacement assignment to self.nodes/input_ids/output_ids. The existing self.output_ids assignment is the required original output-construction stage."
+}

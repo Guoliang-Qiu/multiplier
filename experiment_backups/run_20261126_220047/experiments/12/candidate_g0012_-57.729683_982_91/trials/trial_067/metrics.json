@@ -1,0 +1,44 @@
+{
+  "id": 67,
+  "deleted": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "observation": [
+    4,
+    0
+  ],
+  "compensation": [
+    [
+      5,
+      "retained original observation"
+    ]
+  ],
+  "proxy": 0.15682206793772077,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0008/trials/trial_067/candidate.py",
+  "cost": 977.2,
+  "slots": 91,
+  "screen_mse": 0.12017062300594694
+}

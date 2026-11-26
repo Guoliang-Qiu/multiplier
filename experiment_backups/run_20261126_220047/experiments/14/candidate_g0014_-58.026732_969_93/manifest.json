@@ -1,0 +1,3134 @@
+{
+  "seed": 140000,
+  "start": 122014.477810991,
+  "deadline": 123814.477810991,
+  "parent": {
+    "gate_cost": 969.0,
+    "evm_db": -58.026732013627964,
+    "partial_product_count": 93
+  },
+  "trials": [
+    {
+      "deletions": [
+        [
+          4,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.2734960183138149,
+      "gate_cost": 961.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -57.379752070335485
+    },
+    {
+      "deletions": [
+        [
+          4,
+          4
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.27539654648656986,
+      "gate_cost": 958.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -57.41563755365767
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.27717629784257275,
+      "gate_cost": 961.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -57.38613848356252
+    },
+    {
+      "deletions": [
+        [
+          6,
+          3
+        ]
+      ],
+      "actions": [],
+      "proxy": 0.3077119525652931,
+      "gate_cost": 956.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.117872983114104
+    },
+    {
+      "deletions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "actions": [],
+      "proxy": 0.3142810020567397,
+      "gate_cost": 956.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.02615913276907
+    },
+    {
+      "deletions": [
+        [
+          4,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.32478183120792087,
+      "gate_cost": 956.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -57.35255555150199
+    },
+    {
+      "deletions": [
+        [
+          6,
+          6
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "original[8][7]",
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "proxy": 0.3383621705338212,
+      "gate_cost": 963.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -54.91593887854001
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.3492827478405098,
+      "gate_cost": 959.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -57.42868734706537
+    },
+    {
+      "deletions": [
+        [
+          6,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "original[8][6]",
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "proxy": 0.3546539380478798,
+      "gate_cost": 964.2,
+      "partial_product_count": 93,
+      "screen_evm_db": -54.8349160474088
+    },
+    {
+      "deletions": [
+        [
+          5,
+          4
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.3577443854590999,
+      "gate_cost": 960.2,
+      "partial_product_count": 93,
+      "screen_evm_db": -56.24281634341457
+    },
+    {
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.3578381477479918,
+      "gate_cost": 953.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.36157269087618
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.3590403130802069,
+      "gate_cost": 956.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.33841372487928
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.3612766470807454,
+      "gate_cost": 953.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.33791163808936
+    },
+    {
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.37466959784494835,
+      "gate_cost": 953.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -55.15814862096644
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.3851268296033786,
+      "gate_cost": 953.0,
+      "partial_product_count": 93,
+      "screen_evm_db": -55.15939234187321
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.42311991886592343,
+      "gate_cost": 942.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.07608968471361
+    },
+    {
+      "deletions": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.4350754878747126,
+      "gate_cost": 943.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -52.50747421004039
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.4357537961155854,
+      "gate_cost": 946.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -52.479404044157164
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.4366541463590454,
+      "gate_cost": 946.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -52.62571433920658
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.44352460078299716,
+      "gate_cost": 943.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -52.484776153669735
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.4888622706097773,
+      "gate_cost": 950.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.868318251664945
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.48986750261174145,
+      "gate_cost": 933.0,
+      "partial_product_count": 91,
+      "screen_evm_db": -52.42854465455765
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.4948235695757711,
+      "gate_cost": 934.0,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.48917733340359
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.49536718439178057,
+      "gate_cost": 934.0,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.53442107776772
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5082825109033365,
+      "gate_cost": 933.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.62560819297955
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5104856158835966,
+      "gate_cost": 932.0,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.31590168811495
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5192403839878853,
+      "gate_cost": 939.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.413451072897566
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5497343705661897,
+      "gate_cost": 930.0,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.272371399363074
+    },
+    {
+      "deletions": [
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ],
+        [
+          6,
+          "original[8][6]",
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "proxy": 0.5612832505402194,
+      "gate_cost": 956.2,
+      "partial_product_count": 93,
+      "screen_evm_db": -54.59675622431313
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5672242758052145,
+      "gate_cost": 925.0,
+      "partial_product_count": 89,
+      "screen_evm_db": -51.88646386963953
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5732903860862356,
+      "gate_cost": 925.0,
+      "partial_product_count": 89,
+      "screen_evm_db": -52.68078859507172
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5740833331523048,
+      "gate_cost": 920.0,
+      "partial_product_count": 89,
+      "screen_evm_db": -52.684413005789494
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5764138334096228,
+      "gate_cost": 923.0,
+      "partial_product_count": 89,
+      "screen_evm_db": -52.59157141349428
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5799933047837956,
+      "gate_cost": 924.2,
+      "partial_product_count": 89,
+      "screen_evm_db": -52.88232769903458
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5821224699819433,
+      "gate_cost": 925.0,
+      "partial_product_count": 89,
+      "screen_evm_db": -52.69964692435188
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.5989793454209851,
+      "gate_cost": 920.0,
+      "partial_product_count": 88,
+      "screen_evm_db": -53.67658599400177
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.6613688794503656,
+      "gate_cost": 903.0,
+      "partial_product_count": 88,
+      "screen_evm_db": -56.08095542449382
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.6645659853058652,
+      "gate_cost": 902.2,
+      "partial_product_count": 88,
+      "screen_evm_db": -56.10432399836465
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.6666481376881233,
+      "gate_cost": 903.0,
+      "partial_product_count": 88,
+      "screen_evm_db": -56.05818263402561
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.6684078149132091,
+      "gate_cost": 898.0,
+      "partial_product_count": 88,
+      "screen_evm_db": -55.996717383478
+    },
+    {
+      "deletions": [
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          6,
+          "original[8][7]",
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "proxy": 0.6687641961015716,
+      "gate_cost": 954.2,
+      "partial_product_count": 93,
+      "screen_evm_db": -53.99335529195395
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.6717591648869891,
+      "gate_cost": 898.0,
+      "partial_product_count": 88,
+      "screen_evm_db": -56.01473954047285
+    },
+    {
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "actions": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.6950497025732746,
+      "gate_cost": 944.0,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.36492622108013
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.7503612889818969,
+      "gate_cost": 929.0,
+      "partial_product_count": 91,
+      "screen_evm_db": -55.20382512229635
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.76505075922957,
+      "gate_cost": 903.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -56.08095542449382
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.7682816019178479,
+      "gate_cost": 903.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -56.05818263402561
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.774943833291074,
+      "gate_cost": 902.2,
+      "partial_product_count": 87,
+      "screen_evm_db": -56.10432399836465
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.77510523102591,
+      "gate_cost": 898.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.996717383478
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.7797729398446016,
+      "gate_cost": 898.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -56.01473954047285
+    },
+    {
+      "deletions": [
+        [
+          7,
+          6
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 0.8382243665731016,
+      "gate_cost": 957.2,
+      "partial_product_count": 93,
+      "screen_evm_db": -52.21820484605347
+    },
+    {
+      "deletions": [
+        [
+          7,
+          0
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "b[0]",
+          null
+        ],
+        [
+          6,
+          "self._not(a[6])",
+          null
+        ]
+      ],
+      "proxy": 0.8617851597003965,
+      "gate_cost": 971.2,
+      "partial_product_count": 94,
+      "screen_evm_db": -52.25663017576849
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "d[0]",
+          null
+        ]
+      ],
+      "proxy": 0.9625878587889751,
+      "gate_cost": 893.2,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.3707487847624
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "original[8][6]",
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "proxy": 0.9626684443751432,
+      "gate_cost": 898.2,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.41598803800365
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "original[8][1]",
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "proxy": 0.9662812775820944,
+      "gate_cost": 898.2,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.43124102939202
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "a[0]",
+          null
+        ]
+      ],
+      "proxy": 0.9707207868753932,
+      "gate_cost": 899.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.406861890963484
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "d[0]",
+          null
+        ]
+      ],
+      "proxy": 0.973991590325505,
+      "gate_cost": 894.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.46098548341854
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "b[0]",
+          null
+        ]
+      ],
+      "proxy": 0.9961617332632761,
+      "gate_cost": 893.2,
+      "partial_product_count": 87,
+      "screen_evm_db": -55.346705934099695
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.193758582428205,
+      "gate_cost": 930.0,
+      "partial_product_count": 90,
+      "screen_evm_db": -52.61233364995201
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.2015561579428162,
+      "gate_cost": 883.0,
+      "partial_product_count": 86,
+      "screen_evm_db": -54.802713930415656
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.2024696201068876,
+      "gate_cost": 886.4,
+      "partial_product_count": 86,
+      "screen_evm_db": -54.81065380004224
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.2057602906566667,
+      "gate_cost": 882.2,
+      "partial_product_count": 86,
+      "screen_evm_db": -54.768649485304536
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.2132554220452958,
+      "gate_cost": 887.2,
+      "partial_product_count": 86,
+      "screen_evm_db": -54.88106801687355
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.2184742899215524,
+      "gate_cost": 882.2,
+      "partial_product_count": 86,
+      "screen_evm_db": -54.73719366999631
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.2517795197336263,
+      "gate_cost": 882.2,
+      "partial_product_count": 86,
+      "screen_evm_db": -54.746754432682884
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          4,
+          "c[0]",
+          null
+        ]
+      ],
+      "proxy": 1.3407024962862386,
+      "gate_cost": 924.0,
+      "partial_product_count": 90,
+      "screen_evm_db": -52.77386542279247
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.4901502017015131,
+      "gate_cost": 867.4,
+      "partial_product_count": 84,
+      "screen_evm_db": -52.93395056239521
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.4952968845802368,
+      "gate_cost": 902.0,
+      "partial_product_count": 87,
+      "screen_evm_db": -51.32112725746843
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.497094384970077,
+      "gate_cost": 868.2,
+      "partial_product_count": 84,
+      "screen_evm_db": -52.85376121993008
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.502326466329445,
+      "gate_cost": 872.4,
+      "partial_product_count": 84,
+      "screen_evm_db": -53.00095467808088
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.508109253621378,
+      "gate_cost": 868.2,
+      "partial_product_count": 84,
+      "screen_evm_db": -52.961262725302056
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.513958772391368,
+      "gate_cost": 864.0,
+      "partial_product_count": 84,
+      "screen_evm_db": -52.96980783631664
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.5256719140394586,
+      "gate_cost": 863.2,
+      "partial_product_count": 84,
+      "screen_evm_db": -52.99990702347904
+    },
+    {
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.7802506681657597,
+      "gate_cost": 889.0,
+      "partial_product_count": 86,
+      "screen_evm_db": -51.905645989741785
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.83757730930039,
+      "gate_cost": 849.4,
+      "partial_product_count": 83,
+      "screen_evm_db": -53.24316086705336
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.843991192798556,
+      "gate_cost": 849.4,
+      "partial_product_count": 83,
+      "screen_evm_db": -53.24316086705336
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.8461202642467038,
+      "gate_cost": 849.4,
+      "partial_product_count": 83,
+      "screen_evm_db": -53.24316086705336
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.8472688764277234,
+      "gate_cost": 849.4,
+      "partial_product_count": 83,
+      "screen_evm_db": -53.24316086705336
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.8588335916365897,
+      "gate_cost": 849.4,
+      "partial_product_count": 83,
+      "screen_evm_db": -53.24316086705336
+    },
+    {
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "actions": [
+        [
+          7,
+          "one",
+          null
+        ]
+      ],
+      "proxy": 1.8736768810996232,
+      "gate_cost": 849.4,
+      "partial_product_count": 83,
+      "screen_evm_db": -53.24316086705336
+    },
+    {
+      "deletions": [
+        [
+          10,
+          9
+        ]
+      ],
+      "actions": [
+        [
+          6,
+          "d[8]",
+          null
+        ],
+        [
+          6,
+          "self._not(d[7])",
+          null
+        ]
+      ],
+      "proxy": 1.9173445971049206,
+      "gate_cost": 972.0,
+      "partial_product_count": 94,
+      "screen_evm_db": -47.413103133851365
+    }
+  ],
+  "shortlist": [],
+  "outcome": "verified_parent_no_eligible_tradeoff",
+  "reason": "All 80 completed deletion/compensation trials failed the deterministic screening threshold; no trial advanced to complete finalist validation. Parent remains eligible and was verified against the full fixed stimulus.",
+  "selection": {
+    "source_sha256": "58c53842540580ac728b08019742af451817561838073682900df67a4e969c16",
+    "deletions": [],
+    "observations": [],
+    "compensation_bits": [],
+    "gate_cost": 969.0,
+    "evm_db": -58.026732013627964,
+    "partial_product_count": 93,
+    "full_cases": 1050624,
+    "population_size": 17,
+    "heuristic_seed": 140000,
+    "budget_seconds": 1800,
+    "evaluated_trials": 80
+  },
+  "finalized_monotonic": 122398.562107982
+}

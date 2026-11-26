@@ -1,0 +1,65 @@
+{
+  "deletion_slots": [
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ]
+  ],
+  "observations": [],
+  "compensation": [
+    [
+      10,
+      "one"
+    ]
+  ],
+  "proxy": 10.663441015306141,
+  "uncompensated_proxy": 43.35915240906832,
+  "subset_evm_db": -37.26576182993479,
+  "validation_evm_db": null,
+  "gate_cost": 838.4,
+  "partial_product_count": 81
+}

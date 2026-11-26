@@ -1,0 +1,25 @@
+{
+  "id": 11,
+  "label": "hill-6",
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.24440056965827942,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/011/candidate.py",
+  "gate_cost": 1030,
+  "counts": {
+    "AND": 565,
+    "NOT": 266,
+    "OR": 465
+  },
+  "partial_product_count": 98,
+  "screen_evm_db": -55.47763386372962
+}

@@ -1,0 +1,44 @@
+{
+  "trial": 72,
+  "source": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0000/trials/trial_072/candidate.py",
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      6
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      [
+        "one"
+      ]
+    ]
+  ],
+  "compensated_proxy": 0.11286985874176025,
+  "proxy": 0.31828060474395753,
+  "screen_evm": -56.09890942765369,
+  "cost": 953.0,
+  "slots": 92,
+  "seed": 110000
+}

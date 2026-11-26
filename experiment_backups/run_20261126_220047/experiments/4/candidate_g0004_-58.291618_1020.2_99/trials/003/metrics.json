@@ -1,0 +1,25 @@
+{
+  "id": 3,
+  "label": "bias-ranked",
+  "deletions": [
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.17973919667243957,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/003/candidate.py",
+  "gate_cost": 1038,
+  "counts": {
+    "AND": 570,
+    "NOT": 266,
+    "OR": 468
+  },
+  "partial_product_count": 98,
+  "screen_evm_db": -54.599171999747526
+}

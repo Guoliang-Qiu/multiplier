@@ -1,0 +1,31 @@
+{
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ]
+  ],
+  "compensation": [],
+  "cost": 936.2,
+  "slots": 88,
+  "screen": {
+    "evm_db": -54.64354644168799,
+    "rounded_rmse": 0.44163380155125537,
+    "rounded_bias": 0.29079290021929827
+  },
+  "path": "/home/guoliang/multiplier/experiments/7/candidate_g0007_0007/trial_010/candidate.py",
+  "seed": 70407,
+  "deadline": 94363.038224082
+}

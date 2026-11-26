@@ -1,0 +1,41 @@
+{
+  "outcome": "verified_parent_restored",
+  "search_seed": 120005,
+  "deadline": {
+    "start": 115291.710407265,
+    "deadline": 117091.710407265,
+    "pid": 3,
+    "seed": 120005
+  },
+  "trial_count": 80,
+  "full_parent": {
+    "gate_cost": 996,
+    "partial_product_count": 90,
+    "evm_db": -57.61668813404249,
+    "rmse": 0.3175450484969813,
+    "mae": 0.2674444172582199
+  },
+  "full_trial_000": {
+    "gate_cost": 984,
+    "partial_product_count": 90,
+    "evm_db": -57.376813031756306,
+    "rmse": 0.3264367912516143,
+    "mae": 0.2731705381159197
+  },
+  "archive_population_count": 16,
+  "parent_dominated_by": [
+    {
+      "source": "/home/guoliang/multiplier/generations/pareto_archive/candidate_1f80314f72102bc68c3f4ba73ae0ea58f1e8ca33f5cd08d6be4e5ce1b9262621.py",
+      "objectives": [
+        959.2,
+        -57.61668813404249,
+        90.0
+      ]
+    }
+  ],
+  "reason": "No screened mutation met strict full-workload EVM threshold; parent retained as required.",
+  "chosen_deletions": [],
+  "chosen_observations": [],
+  "chosen_compensation": [],
+  "finished_monotonic": 115704.639235249
+}

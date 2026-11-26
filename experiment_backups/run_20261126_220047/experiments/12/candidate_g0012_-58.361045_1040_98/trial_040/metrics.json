@@ -1,0 +1,30 @@
+{
+  "id": 40,
+  "deletions": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "observations": [
+    [
+      156,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      3,
+      156,
+      1
+    ]
+  ],
+  "proxy_score": 0.33276904579200745,
+  "screen_evm_db": -58.27781831011174,
+  "gate_cost": 1043.0,
+  "partial_product_count": 99
+}

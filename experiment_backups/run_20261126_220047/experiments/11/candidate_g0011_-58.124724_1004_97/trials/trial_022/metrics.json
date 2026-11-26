@@ -1,0 +1,5 @@
+{
+  "trial": 22,
+  "source": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0000/trials/trial_022/candidate.py",
+  "failure": "IndexError('list assignment index out of range')"
+}

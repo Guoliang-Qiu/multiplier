@@ -1,0 +1,1959 @@
+[
+  {
+    "parent": "/home/guoliang/multiplier/generations/3/candidate_g0003_-57.898558_992.8_92.py",
+    "reported_partial_product_count": 92,
+    "observed_slot_count": 92,
+    "columns": [
+      {
+        "column": 4,
+        "slots": [
+          {
+            "position": 0,
+            "node": 135,
+            "kind": "OR",
+            "inputs": [
+              100,
+              134
+            ]
+          },
+          {
+            "position": 1,
+            "node": 254,
+            "kind": "MUX_XOR",
+            "inputs": [
+              29,
+              24,
+              232,
+              23,
+              30
+            ]
+          },
+          {
+            "position": 2,
+            "node": 279,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              22,
+              265,
+              276,
+              278
+            ]
+          },
+          {
+            "position": 3,
+            "node": 324,
+            "kind": "OR",
+            "inputs": [
+              289,
+              323
+            ]
+          },
+          {
+            "position": 4,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 5,
+        "slots": [
+          {
+            "position": 0,
+            "node": 66,
+            "kind": "MUX_XOR",
+            "inputs": [
+              11,
+              7,
+              43,
+              6,
+              12
+            ]
+          },
+          {
+            "position": 1,
+            "node": 103,
+            "kind": "MUX_XOR",
+            "inputs": [
+              73,
+              5,
+              76,
+              4,
+              102
+            ]
+          },
+          {
+            "position": 2,
+            "node": 133,
+            "kind": "OR",
+            "inputs": [
+              131,
+              132
+            ]
+          },
+          {
+            "position": 3,
+            "node": 255,
+            "kind": "MUX_XOR",
+            "inputs": [
+              29,
+              25,
+              232,
+              24,
+              30
+            ]
+          },
+          {
+            "position": 4,
+            "node": 292,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              23,
+              265,
+              22,
+              291
+            ]
+          },
+          {
+            "position": 5,
+            "node": 322,
+            "kind": "OR",
+            "inputs": [
+              320,
+              321
+            ]
+          },
+          {
+            "position": 6,
+            "node": 65,
+            "kind": "MUX_XOR",
+            "inputs": [
+              11,
+              6,
+              43,
+              5,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "column": 6,
+        "slots": [
+          {
+            "position": 0,
+            "node": 67,
+            "kind": "MUX_XOR",
+            "inputs": [
+              11,
+              8,
+              43,
+              7,
+              12
+            ]
+          },
+          {
+            "position": 1,
+            "node": 104,
+            "kind": "MUX_XOR",
+            "inputs": [
+              73,
+              6,
+              76,
+              5,
+              102
+            ]
+          },
+          {
+            "position": 2,
+            "node": 128,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              4,
+              114,
+              125,
+              127
+            ]
+          },
+          {
+            "position": 3,
+            "node": 173,
+            "kind": "OR",
+            "inputs": [
+              138,
+              172
+            ]
+          },
+          {
+            "position": 4,
+            "node": 256,
+            "kind": "MUX_XOR",
+            "inputs": [
+              29,
+              26,
+              232,
+              25,
+              30
+            ]
+          },
+          {
+            "position": 5,
+            "node": 293,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              24,
+              265,
+              23,
+              291
+            ]
+          },
+          {
+            "position": 6,
+            "node": 317,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              22,
+              303,
+              314,
+              316
+            ]
+          },
+          {
+            "position": 7,
+            "node": 362,
+            "kind": "OR",
+            "inputs": [
+              327,
+              361
+            ]
+          }
+        ]
+      },
+      {
+        "column": 7,
+        "slots": [
+          {
+            "position": 0,
+            "node": 68,
+            "kind": "MUX_XOR",
+            "inputs": [
+              11,
+              9,
+              43,
+              8,
+              12
+            ]
+          },
+          {
+            "position": 1,
+            "node": 105,
+            "kind": "MUX_XOR",
+            "inputs": [
+              73,
+              7,
+              76,
+              6,
+              102
+            ]
+          },
+          {
+            "position": 2,
+            "node": 141,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              5,
+              114,
+              4,
+              140
+            ]
+          },
+          {
+            "position": 3,
+            "node": 171,
+            "kind": "OR",
+            "inputs": [
+              169,
+              170
+            ]
+          },
+          {
+            "position": 4,
+            "node": 257,
+            "kind": "MUX_XOR",
+            "inputs": [
+              29,
+              27,
+              232,
+              26,
+              30
+            ]
+          },
+          {
+            "position": 5,
+            "node": 294,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              25,
+              265,
+              24,
+              291
+            ]
+          },
+          {
+            "position": 6,
+            "node": 330,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              23,
+              303,
+              22,
+              329
+            ]
+          },
+          {
+            "position": 7,
+            "node": 360,
+            "kind": "OR",
+            "inputs": [
+              358,
+              359
+            ]
+          }
+        ]
+      },
+      {
+        "column": 8,
+        "slots": [
+          {
+            "position": 0,
+            "node": 69,
+            "kind": "MUX_XOR",
+            "inputs": [
+              11,
+              10,
+              43,
+              9,
+              12
+            ]
+          },
+          {
+            "position": 1,
+            "node": 106,
+            "kind": "MUX_XOR",
+            "inputs": [
+              73,
+              8,
+              76,
+              7,
+              102
+            ]
+          },
+          {
+            "position": 2,
+            "node": 142,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              6,
+              114,
+              5,
+              140
+            ]
+          },
+          {
+            "position": 3,
+            "node": 166,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              4,
+              152,
+              163,
+              165
+            ]
+          },
+          {
+            "position": 4,
+            "node": 200,
+            "kind": "OR",
+            "inputs": [
+              176,
+              199
+            ]
+          },
+          {
+            "position": 5,
+            "node": 258,
+            "kind": "MUX_XOR",
+            "inputs": [
+              29,
+              28,
+              232,
+              27,
+              30
+            ]
+          },
+          {
+            "position": 6,
+            "node": 295,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              26,
+              265,
+              25,
+              291
+            ]
+          },
+          {
+            "position": 7,
+            "node": 331,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              24,
+              303,
+              23,
+              329
+            ]
+          },
+          {
+            "position": 8,
+            "node": 355,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              22,
+              341,
+              352,
+              354
+            ]
+          },
+          {
+            "position": 9,
+            "node": 389,
+            "kind": "OR",
+            "inputs": [
+              365,
+              388
+            ]
+          }
+        ]
+      },
+      {
+        "column": 9,
+        "slots": [
+          {
+            "position": 0,
+            "node": 72,
+            "kind": "NOT",
+            "inputs": [
+              71
+            ]
+          },
+          {
+            "position": 1,
+            "node": 107,
+            "kind": "MUX_XOR",
+            "inputs": [
+              73,
+              9,
+              76,
+              8,
+              102
+            ]
+          },
+          {
+            "position": 2,
+            "node": 143,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              7,
+              114,
+              6,
+              140
+            ]
+          },
+          {
+            "position": 3,
+            "node": 179,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              5,
+              152,
+              4,
+              178
+            ]
+          },
+          {
+            "position": 4,
+            "node": 197,
+            "kind": "OR",
+            "inputs": [
+              194,
+              196
+            ]
+          },
+          {
+            "position": 5,
+            "node": 261,
+            "kind": "NOT",
+            "inputs": [
+              260
+            ]
+          },
+          {
+            "position": 6,
+            "node": 296,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              27,
+              265,
+              26,
+              291
+            ]
+          },
+          {
+            "position": 7,
+            "node": 332,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              25,
+              303,
+              24,
+              329
+            ]
+          },
+          {
+            "position": 8,
+            "node": 368,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              23,
+              341,
+              22,
+              367
+            ]
+          },
+          {
+            "position": 9,
+            "node": 386,
+            "kind": "OR",
+            "inputs": [
+              383,
+              385
+            ]
+          }
+        ]
+      },
+      {
+        "column": 10,
+        "slots": [
+          {
+            "position": 0,
+            "node": 108,
+            "kind": "MUX_XOR",
+            "inputs": [
+              73,
+              10,
+              76,
+              9,
+              102
+            ]
+          },
+          {
+            "position": 1,
+            "node": 144,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              8,
+              114,
+              7,
+              140
+            ]
+          },
+          {
+            "position": 2,
+            "node": 180,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              6,
+              152,
+              5,
+              178
+            ]
+          },
+          {
+            "position": 3,
+            "node": 193,
+            "kind": "OR",
+            "inputs": [
+              190,
+              192
+            ]
+          },
+          {
+            "position": 4,
+            "node": 201,
+            "kind": "AND",
+            "inputs": [
+              41,
+              189
+            ]
+          },
+          {
+            "position": 5,
+            "node": 297,
+            "kind": "MUX_XOR",
+            "inputs": [
+              262,
+              28,
+              265,
+              27,
+              291
+            ]
+          },
+          {
+            "position": 6,
+            "node": 333,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              26,
+              303,
+              25,
+              329
+            ]
+          },
+          {
+            "position": 7,
+            "node": 369,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              24,
+              341,
+              23,
+              367
+            ]
+          },
+          {
+            "position": 8,
+            "node": 382,
+            "kind": "OR",
+            "inputs": [
+              379,
+              381
+            ]
+          },
+          {
+            "position": 9,
+            "node": 390,
+            "kind": "AND",
+            "inputs": [
+              230,
+              378
+            ]
+          },
+          {
+            "position": 10,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 11,
+        "slots": [
+          {
+            "position": 0,
+            "node": 110,
+            "kind": "NOT",
+            "inputs": [
+              109
+            ]
+          },
+          {
+            "position": 1,
+            "node": 145,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              9,
+              114,
+              8,
+              140
+            ]
+          },
+          {
+            "position": 2,
+            "node": 181,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              7,
+              152,
+              6,
+              178
+            ]
+          },
+          {
+            "position": 3,
+            "node": 205,
+            "kind": "OR",
+            "inputs": [
+              202,
+              204
+            ]
+          },
+          {
+            "position": 4,
+            "node": 299,
+            "kind": "NOT",
+            "inputs": [
+              298
+            ]
+          },
+          {
+            "position": 5,
+            "node": 334,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              27,
+              303,
+              26,
+              329
+            ]
+          },
+          {
+            "position": 6,
+            "node": 370,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              25,
+              341,
+              24,
+              367
+            ]
+          },
+          {
+            "position": 7,
+            "node": 394,
+            "kind": "OR",
+            "inputs": [
+              391,
+              393
+            ]
+          },
+          {
+            "position": 8,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 12,
+        "slots": [
+          {
+            "position": 0,
+            "node": 146,
+            "kind": "MUX_XOR",
+            "inputs": [
+              111,
+              10,
+              114,
+              9,
+              140
+            ]
+          },
+          {
+            "position": 1,
+            "node": 182,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              8,
+              152,
+              7,
+              178
+            ]
+          },
+          {
+            "position": 2,
+            "node": 209,
+            "kind": "OR",
+            "inputs": [
+              206,
+              208
+            ]
+          },
+          {
+            "position": 3,
+            "node": 335,
+            "kind": "MUX_XOR",
+            "inputs": [
+              300,
+              28,
+              303,
+              27,
+              329
+            ]
+          },
+          {
+            "position": 4,
+            "node": 371,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              26,
+              341,
+              25,
+              367
+            ]
+          },
+          {
+            "position": 5,
+            "node": 398,
+            "kind": "OR",
+            "inputs": [
+              395,
+              397
+            ]
+          }
+        ]
+      },
+      {
+        "column": 13,
+        "slots": [
+          {
+            "position": 0,
+            "node": 148,
+            "kind": "NOT",
+            "inputs": [
+              147
+            ]
+          },
+          {
+            "position": 1,
+            "node": 183,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              9,
+              152,
+              8,
+              178
+            ]
+          },
+          {
+            "position": 2,
+            "node": 213,
+            "kind": "OR",
+            "inputs": [
+              210,
+              212
+            ]
+          },
+          {
+            "position": 3,
+            "node": 337,
+            "kind": "NOT",
+            "inputs": [
+              336
+            ]
+          },
+          {
+            "position": 4,
+            "node": 372,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              27,
+              341,
+              26,
+              367
+            ]
+          },
+          {
+            "position": 5,
+            "node": 402,
+            "kind": "OR",
+            "inputs": [
+              399,
+              401
+            ]
+          },
+          {
+            "position": 6,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 14,
+        "slots": [
+          {
+            "position": 0,
+            "node": 184,
+            "kind": "MUX_XOR",
+            "inputs": [
+              149,
+              10,
+              152,
+              9,
+              178
+            ]
+          },
+          {
+            "position": 1,
+            "node": 217,
+            "kind": "OR",
+            "inputs": [
+              214,
+              216
+            ]
+          },
+          {
+            "position": 2,
+            "node": 373,
+            "kind": "MUX_XOR",
+            "inputs": [
+              338,
+              28,
+              341,
+              27,
+              367
+            ]
+          },
+          {
+            "position": 3,
+            "node": 406,
+            "kind": "OR",
+            "inputs": [
+              403,
+              405
+            ]
+          }
+        ]
+      },
+      {
+        "column": 15,
+        "slots": [
+          {
+            "position": 0,
+            "node": 186,
+            "kind": "NOT",
+            "inputs": [
+              185
+            ]
+          },
+          {
+            "position": 1,
+            "node": 221,
+            "kind": "OR",
+            "inputs": [
+              218,
+              220
+            ]
+          },
+          {
+            "position": 2,
+            "node": 375,
+            "kind": "NOT",
+            "inputs": [
+              374
+            ]
+          },
+          {
+            "position": 3,
+            "node": 410,
+            "kind": "OR",
+            "inputs": [
+              407,
+              409
+            ]
+          },
+          {
+            "position": 4,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 16,
+        "slots": [
+          {
+            "position": 0,
+            "node": 226,
+            "kind": "NOT",
+            "inputs": [
+              225
+            ]
+          },
+          {
+            "position": 1,
+            "node": 415,
+            "kind": "NOT",
+            "inputs": [
+              414
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "parent": "/home/guoliang/multiplier/generations/3/candidate_g0003_-57.616688_963.2_90.py",
+    "reported_partial_product_count": 90,
+    "observed_slot_count": 90,
+    "columns": [
+      {
+        "column": 4,
+        "slots": [
+          {
+            "position": 0,
+            "node": 720,
+            "kind": "OR",
+            "inputs": [
+              119,
+              153
+            ]
+          },
+          {
+            "position": 1,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          },
+          {
+            "position": 2,
+            "node": 726,
+            "kind": "OR",
+            "inputs": [
+              725,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "column": 5,
+        "slots": [
+          {
+            "position": 0,
+            "node": 736,
+            "kind": "MUX_XOR",
+            "inputs": [
+              110,
+              5,
+              119,
+              4,
+              735
+            ]
+          },
+          {
+            "position": 1,
+            "node": 229,
+            "kind": "OR",
+            "inputs": [
+              227,
+              228
+            ]
+          },
+          {
+            "position": 2,
+            "node": 419,
+            "kind": "OR",
+            "inputs": [
+              417,
+              418
+            ]
+          },
+          {
+            "position": 3,
+            "node": 750,
+            "kind": "MUX_XOR",
+            "inputs": [
+              435,
+              23,
+              444,
+              22,
+              749
+            ]
+          },
+          {
+            "position": 4,
+            "node": 554,
+            "kind": "OR",
+            "inputs": [
+              552,
+              553
+            ]
+          },
+          {
+            "position": 5,
+            "node": 733,
+            "kind": "OR",
+            "inputs": [
+              731,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "column": 6,
+        "slots": [
+          {
+            "position": 0,
+            "node": 97,
+            "kind": "OR",
+            "inputs": [
+              95,
+              96
+            ]
+          },
+          {
+            "position": 1,
+            "node": 737,
+            "kind": "MUX_XOR",
+            "inputs": [
+              110,
+              6,
+              119,
+              5,
+              735
+            ]
+          },
+          {
+            "position": 2,
+            "node": 224,
+            "kind": "OR",
+            "inputs": [
+              222,
+              223
+            ]
+          },
+          {
+            "position": 3,
+            "node": 300,
+            "kind": "OR",
+            "inputs": [
+              232,
+              299
+            ]
+          },
+          {
+            "position": 4,
+            "node": 422,
+            "kind": "OR",
+            "inputs": [
+              420,
+              421
+            ]
+          },
+          {
+            "position": 5,
+            "node": 751,
+            "kind": "MUX_XOR",
+            "inputs": [
+              435,
+              24,
+              444,
+              23,
+              749
+            ]
+          },
+          {
+            "position": 6,
+            "node": 549,
+            "kind": "OR",
+            "inputs": [
+              547,
+              548
+            ]
+          },
+          {
+            "position": 7,
+            "node": 625,
+            "kind": "OR",
+            "inputs": [
+              557,
+              624
+            ]
+          },
+          {
+            "position": 8,
+            "node": 734,
+            "kind": "OR",
+            "inputs": [
+              732,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "column": 7,
+        "slots": [
+          {
+            "position": 0,
+            "node": 100,
+            "kind": "OR",
+            "inputs": [
+              98,
+              99
+            ]
+          },
+          {
+            "position": 1,
+            "node": 738,
+            "kind": "MUX_XOR",
+            "inputs": [
+              110,
+              7,
+              119,
+              6,
+              735
+            ]
+          },
+          {
+            "position": 2,
+            "node": 743,
+            "kind": "MUX_XOR",
+            "inputs": [
+              179,
+              5,
+              188,
+              4,
+              742
+            ]
+          },
+          {
+            "position": 3,
+            "node": 298,
+            "kind": "OR",
+            "inputs": [
+              296,
+              297
+            ]
+          },
+          {
+            "position": 4,
+            "node": 425,
+            "kind": "OR",
+            "inputs": [
+              423,
+              424
+            ]
+          },
+          {
+            "position": 5,
+            "node": 752,
+            "kind": "MUX_XOR",
+            "inputs": [
+              435,
+              25,
+              444,
+              24,
+              749
+            ]
+          },
+          {
+            "position": 6,
+            "node": 757,
+            "kind": "MUX_XOR",
+            "inputs": [
+              504,
+              23,
+              513,
+              22,
+              756
+            ]
+          },
+          {
+            "position": 7,
+            "node": 623,
+            "kind": "OR",
+            "inputs": [
+              621,
+              622
+            ]
+          }
+        ]
+      },
+      {
+        "column": 8,
+        "slots": [
+          {
+            "position": 0,
+            "node": 103,
+            "kind": "OR",
+            "inputs": [
+              101,
+              102
+            ]
+          },
+          {
+            "position": 1,
+            "node": 739,
+            "kind": "MUX_XOR",
+            "inputs": [
+              110,
+              8,
+              119,
+              7,
+              735
+            ]
+          },
+          {
+            "position": 2,
+            "node": 744,
+            "kind": "MUX_XOR",
+            "inputs": [
+              179,
+              6,
+              188,
+              5,
+              742
+            ]
+          },
+          {
+            "position": 3,
+            "node": 293,
+            "kind": "OR",
+            "inputs": [
+              291,
+              292
+            ]
+          },
+          {
+            "position": 4,
+            "node": 336,
+            "kind": "OR",
+            "inputs": [
+              301,
+              335
+            ]
+          },
+          {
+            "position": 5,
+            "node": 428,
+            "kind": "OR",
+            "inputs": [
+              426,
+              427
+            ]
+          },
+          {
+            "position": 6,
+            "node": 753,
+            "kind": "MUX_XOR",
+            "inputs": [
+              435,
+              26,
+              444,
+              25,
+              749
+            ]
+          },
+          {
+            "position": 7,
+            "node": 758,
+            "kind": "MUX_XOR",
+            "inputs": [
+              504,
+              24,
+              513,
+              23,
+              756
+            ]
+          },
+          {
+            "position": 8,
+            "node": 618,
+            "kind": "OR",
+            "inputs": [
+              616,
+              617
+            ]
+          },
+          {
+            "position": 9,
+            "node": 661,
+            "kind": "OR",
+            "inputs": [
+              626,
+              660
+            ]
+          }
+        ]
+      },
+      {
+        "column": 9,
+        "slots": [
+          {
+            "position": 0,
+            "node": 106,
+            "kind": "NOT",
+            "inputs": [
+              105
+            ]
+          },
+          {
+            "position": 1,
+            "node": 740,
+            "kind": "MUX_XOR",
+            "inputs": [
+              110,
+              9,
+              119,
+              8,
+              735
+            ]
+          },
+          {
+            "position": 2,
+            "node": 745,
+            "kind": "MUX_XOR",
+            "inputs": [
+              179,
+              7,
+              188,
+              6,
+              742
+            ]
+          },
+          {
+            "position": 3,
+            "node": 304,
+            "kind": "OR",
+            "inputs": [
+              302,
+              303
+            ]
+          },
+          {
+            "position": 4,
+            "node": 333,
+            "kind": "OR",
+            "inputs": [
+              330,
+              332
+            ]
+          },
+          {
+            "position": 5,
+            "node": 431,
+            "kind": "NOT",
+            "inputs": [
+              430
+            ]
+          },
+          {
+            "position": 6,
+            "node": 754,
+            "kind": "MUX_XOR",
+            "inputs": [
+              435,
+              27,
+              444,
+              26,
+              749
+            ]
+          },
+          {
+            "position": 7,
+            "node": 759,
+            "kind": "MUX_XOR",
+            "inputs": [
+              504,
+              25,
+              513,
+              24,
+              756
+            ]
+          },
+          {
+            "position": 8,
+            "node": 629,
+            "kind": "OR",
+            "inputs": [
+              627,
+              628
+            ]
+          },
+          {
+            "position": 9,
+            "node": 658,
+            "kind": "OR",
+            "inputs": [
+              655,
+              657
+            ]
+          }
+        ]
+      },
+      {
+        "column": 10,
+        "slots": [
+          {
+            "position": 0,
+            "node": 741,
+            "kind": "MUX_XOR",
+            "inputs": [
+              110,
+              10,
+              119,
+              9,
+              735
+            ]
+          },
+          {
+            "position": 1,
+            "node": 746,
+            "kind": "MUX_XOR",
+            "inputs": [
+              179,
+              8,
+              188,
+              7,
+              742
+            ]
+          },
+          {
+            "position": 2,
+            "node": 307,
+            "kind": "OR",
+            "inputs": [
+              305,
+              306
+            ]
+          },
+          {
+            "position": 3,
+            "node": 691,
+            "kind": "AND",
+            "inputs": [
+              334,
+              690
+            ]
+          },
+          {
+            "position": 4,
+            "node": 337,
+            "kind": "AND",
+            "inputs": [
+              41,
+              325
+            ]
+          },
+          {
+            "position": 5,
+            "node": 755,
+            "kind": "MUX_XOR",
+            "inputs": [
+              435,
+              28,
+              444,
+              27,
+              749
+            ]
+          },
+          {
+            "position": 6,
+            "node": 760,
+            "kind": "MUX_XOR",
+            "inputs": [
+              504,
+              26,
+              513,
+              25,
+              756
+            ]
+          },
+          {
+            "position": 7,
+            "node": 632,
+            "kind": "OR",
+            "inputs": [
+              630,
+              631
+            ]
+          },
+          {
+            "position": 8,
+            "node": 706,
+            "kind": "AND",
+            "inputs": [
+              659,
+              705
+            ]
+          },
+          {
+            "position": 9,
+            "node": 662,
+            "kind": "AND",
+            "inputs": [
+              366,
+              650
+            ]
+          },
+          {
+            "position": 10,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 11,
+        "slots": [
+          {
+            "position": 0,
+            "node": 175,
+            "kind": "NOT",
+            "inputs": [
+              174
+            ]
+          },
+          {
+            "position": 1,
+            "node": 747,
+            "kind": "MUX_XOR",
+            "inputs": [
+              179,
+              9,
+              188,
+              8,
+              742
+            ]
+          },
+          {
+            "position": 2,
+            "node": 310,
+            "kind": "OR",
+            "inputs": [
+              308,
+              309
+            ]
+          },
+          {
+            "position": 3,
+            "node": 693,
+            "kind": "AND",
+            "inputs": [
+              334,
+              692
+            ]
+          },
+          {
+            "position": 4,
+            "node": 500,
+            "kind": "NOT",
+            "inputs": [
+              499
+            ]
+          },
+          {
+            "position": 5,
+            "node": 761,
+            "kind": "MUX_XOR",
+            "inputs": [
+              504,
+              27,
+              513,
+              26,
+              756
+            ]
+          },
+          {
+            "position": 6,
+            "node": 635,
+            "kind": "OR",
+            "inputs": [
+              633,
+              634
+            ]
+          },
+          {
+            "position": 7,
+            "node": 708,
+            "kind": "AND",
+            "inputs": [
+              659,
+              707
+            ]
+          },
+          {
+            "position": 8,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 12,
+        "slots": [
+          {
+            "position": 0,
+            "node": 748,
+            "kind": "MUX_XOR",
+            "inputs": [
+              179,
+              10,
+              188,
+              9,
+              742
+            ]
+          },
+          {
+            "position": 1,
+            "node": 313,
+            "kind": "OR",
+            "inputs": [
+              311,
+              312
+            ]
+          },
+          {
+            "position": 2,
+            "node": 695,
+            "kind": "AND",
+            "inputs": [
+              334,
+              694
+            ]
+          },
+          {
+            "position": 3,
+            "node": 762,
+            "kind": "MUX_XOR",
+            "inputs": [
+              504,
+              28,
+              513,
+              27,
+              756
+            ]
+          },
+          {
+            "position": 4,
+            "node": 638,
+            "kind": "OR",
+            "inputs": [
+              636,
+              637
+            ]
+          },
+          {
+            "position": 5,
+            "node": 710,
+            "kind": "AND",
+            "inputs": [
+              659,
+              709
+            ]
+          }
+        ]
+      },
+      {
+        "column": 13,
+        "slots": [
+          {
+            "position": 0,
+            "node": 244,
+            "kind": "NOT",
+            "inputs": [
+              243
+            ]
+          },
+          {
+            "position": 1,
+            "node": 316,
+            "kind": "OR",
+            "inputs": [
+              314,
+              315
+            ]
+          },
+          {
+            "position": 2,
+            "node": 697,
+            "kind": "AND",
+            "inputs": [
+              334,
+              696
+            ]
+          },
+          {
+            "position": 3,
+            "node": 569,
+            "kind": "NOT",
+            "inputs": [
+              568
+            ]
+          },
+          {
+            "position": 4,
+            "node": 641,
+            "kind": "OR",
+            "inputs": [
+              639,
+              640
+            ]
+          },
+          {
+            "position": 5,
+            "node": 712,
+            "kind": "AND",
+            "inputs": [
+              659,
+              711
+            ]
+          },
+          {
+            "position": 6,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 14,
+        "slots": [
+          {
+            "position": 0,
+            "node": 319,
+            "kind": "OR",
+            "inputs": [
+              317,
+              318
+            ]
+          },
+          {
+            "position": 1,
+            "node": 699,
+            "kind": "AND",
+            "inputs": [
+              334,
+              698
+            ]
+          },
+          {
+            "position": 2,
+            "node": 644,
+            "kind": "OR",
+            "inputs": [
+              642,
+              643
+            ]
+          },
+          {
+            "position": 3,
+            "node": 714,
+            "kind": "AND",
+            "inputs": [
+              659,
+              713
+            ]
+          }
+        ]
+      },
+      {
+        "column": 15,
+        "slots": [
+          {
+            "position": 0,
+            "node": 322,
+            "kind": "NOT",
+            "inputs": [
+              321
+            ]
+          },
+          {
+            "position": 1,
+            "node": 701,
+            "kind": "AND",
+            "inputs": [
+              334,
+              700
+            ]
+          },
+          {
+            "position": 2,
+            "node": 647,
+            "kind": "NOT",
+            "inputs": [
+              646
+            ]
+          },
+          {
+            "position": 3,
+            "node": 716,
+            "kind": "AND",
+            "inputs": [
+              659,
+              715
+            ]
+          },
+          {
+            "position": 4,
+            "node": 1,
+            "kind": "ONE",
+            "inputs": []
+          }
+        ]
+      },
+      {
+        "column": 16,
+        "slots": [
+          {
+            "position": 0,
+            "node": 704,
+            "kind": "NOT",
+            "inputs": [
+              703
+            ]
+          },
+          {
+            "position": 1,
+            "node": 719,
+            "kind": "NOT",
+            "inputs": [
+              718
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

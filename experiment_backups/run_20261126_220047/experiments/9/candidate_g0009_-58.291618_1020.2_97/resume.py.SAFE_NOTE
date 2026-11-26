@@ -1,0 +1,13 @@
+"""Resume same original-deadline search with thirteen targeted sparse trials."""
+import time
+import search as s
+# Greedy weighted-signal ranking emphasizes rare slots and low rounding impact.
+ranked=sorted((p for p in s.slots if p[0]>=5),key=lambda p:(float(s.bit[p].mean())*(1<<p[0]),p))
+priority=[(6,0),(7,0),(8,0),(9,0),(10,0)]
+candidates=[[p] for p in priority if p in s.slots]
+candidates += [[p] for p in ranked[:16]]
+candidates += [list(sorted(set((ranked[i],ranked[i+1])))) for i in range(min(10,len(ranked)-1))]
+for ds in candidates:
+ if time.monotonic()>=s.END or len(s.manifest['trials'])>=80:break
+ if not s.trial(ds):break
+print('total',len(s.manifest['trials']),'remaining',s.END-time.monotonic())

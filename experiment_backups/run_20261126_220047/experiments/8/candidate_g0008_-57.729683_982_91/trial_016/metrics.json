@@ -1,0 +1,33 @@
+{
+  "id": 16,
+  "deletions": [
+    [
+      4,
+      5
+    ]
+  ],
+  "compensations": [
+    [
+      5,
+      -1,
+      0
+    ]
+  ],
+  "seed": 830008,
+  "proxy": 0.115,
+  "small": {
+    "evm_db": -57.36702421931477,
+    "rmse": 0.3241225754904259,
+    "bias": 0.15091991424560547,
+    "boundary_crossings": 8039
+  },
+  "validation": {
+    "evm_db": -57.4336629394206,
+    "rmse": 0.32224081695322154,
+    "bias": 0.1490020751953125,
+    "boundary_crossings": 32279
+  },
+  "cost": 994.8,
+  "slots": 92,
+  "observations": []
+}

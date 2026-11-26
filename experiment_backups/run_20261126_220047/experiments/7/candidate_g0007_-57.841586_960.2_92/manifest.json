@@ -1,0 +1,3143 @@
+{
+  "start": 91227.929292257,
+  "deadline": 93027.929292257,
+  "seed": 7042002,
+  "parent": {
+    "gate_cost": 960.2,
+    "partial_product_count": 92,
+    "small_evm_db": -57.870290152401296,
+    "validation_evm_db": -57.94476879897648,
+    "full_evm_db": -57.84158629896105
+  },
+  "original_columns": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      {
+        "position": 0,
+        "node": 693,
+        "kind": "OR"
+      },
+      {
+        "position": 1,
+        "node": 231,
+        "kind": "AND"
+      },
+      {
+        "position": 2,
+        "node": 727,
+        "kind": "XOR"
+      },
+      {
+        "position": 3,
+        "node": 1,
+        "kind": "ONE"
+      },
+      {
+        "position": 4,
+        "node": 165,
+        "kind": "OR"
+      }
+    ],
+    "5": [
+      {
+        "position": 0,
+        "node": 94,
+        "kind": "OR"
+      },
+      {
+        "position": 1,
+        "node": 167,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 230,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 421,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 494,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 5,
+        "node": 557,
+        "kind": "OR"
+      },
+      {
+        "position": 6,
+        "node": 726,
+        "kind": "AND"
+      }
+    ],
+    "6": [
+      {
+        "position": 0,
+        "node": 97,
+        "kind": "OR"
+      },
+      {
+        "position": 1,
+        "node": 168,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 225,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 301,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 424,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 495,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 552,
+        "kind": "OR"
+      },
+      {
+        "position": 7,
+        "node": 628,
+        "kind": "OR"
+      }
+    ],
+    "7": [
+      {
+        "position": 0,
+        "node": 100,
+        "kind": "OR"
+      },
+      {
+        "position": 1,
+        "node": 169,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 236,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 3,
+        "node": 299,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 427,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 496,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 563,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 626,
+        "kind": "OR"
+      }
+    ],
+    "8": [
+      {
+        "position": 0,
+        "node": 103,
+        "kind": "OR"
+      },
+      {
+        "position": 1,
+        "node": 170,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 237,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 3,
+        "node": 294,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 338,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 430,
+        "kind": "OR"
+      },
+      {
+        "position": 6,
+        "node": 497,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 564,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 8,
+        "node": 621,
+        "kind": "OR"
+      },
+      {
+        "position": 9,
+        "node": 665,
+        "kind": "OR"
+      }
+    ],
+    "9": [
+      {
+        "position": 0,
+        "node": 107,
+        "kind": "NOT"
+      },
+      {
+        "position": 1,
+        "node": 171,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 238,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 3,
+        "node": 305,
+        "kind": "OR"
+      },
+      {
+        "position": 4,
+        "node": 335,
+        "kind": "OR"
+      },
+      {
+        "position": 5,
+        "node": 434,
+        "kind": "NOT"
+      },
+      {
+        "position": 6,
+        "node": 498,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 565,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 8,
+        "node": 632,
+        "kind": "OR"
+      },
+      {
+        "position": 9,
+        "node": 662,
+        "kind": "OR"
+      }
+    ],
+    "10": [
+      {
+        "position": 0,
+        "node": 172,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 1,
+        "node": 239,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 2,
+        "node": 308,
+        "kind": "OR"
+      },
+      {
+        "position": 3,
+        "node": 695,
+        "kind": "AND"
+      },
+      {
+        "position": 4,
+        "node": 339,
+        "kind": "AND"
+      },
+      {
+        "position": 5,
+        "node": 499,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 6,
+        "node": 566,
+        "kind": "MUX_XOR"
+      },
+      {
+        "position": 7,
+        "node": 635,
+        "kind": "OR"
+      },
+      {
+        "position": 8,
+        "node": 710,
+        "kind": "AND"
+      },
+      {
+        "position": 9,
+        "node": 666,
+        "kind": "AND"
+      },
+      {
+        "position": 10,
+        "node": 1,
+        "kind": "ONE"
+      }
+    ]
+  },
+  "proxy_sets": 1010,
+  "trials": [
+    {
+      "index": 1,
+      "deletions": [
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.12297077883307349,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 960.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.2987602463096
+    },
+    {
+      "index": 2,
+      "deletions": [
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            4,
+            2
+          ]
+        ]
+      ],
+      "proxy_mse": 0.12297077883307349,
+      "compensated_proxy": 0.09487664921703046,
+      "seed": 7042002,
+      "cost": 964.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.549892389891056
+    },
+    {
+      "index": 3,
+      "deletions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.1598685533500703,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 953.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -57.66061325277264,
+      "validation_evm_db": -57.734325648240635,
+      "shortlisted": true
+    },
+    {
+      "index": 4,
+      "deletions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.1598685533500703,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 959.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.75755407037116
+    },
+    {
+      "index": 5,
+      "deletions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "observations": [],
+      "compensation": [],
+      "proxy_mse": 0.17817987641194363,
+      "compensated_proxy": 0.17817987641194363,
+      "seed": 7042002,
+      "cost": 952.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.881381519908686
+    },
+    {
+      "index": 6,
+      "deletions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.17817987641194363,
+      "compensated_proxy": 0.17818487641194364,
+      "seed": 7042002,
+      "cost": 960.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.94825807110915
+    },
+    {
+      "index": 7,
+      "deletions": [
+        [
+          6,
+          3
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "proxy_mse": 0.18294494733392944,
+      "compensated_proxy": 0.17555422930996273,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.44981440047688
+    },
+    {
+      "index": 8,
+      "deletions": [
+        [
+          6,
+          3
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "proxy_mse": 0.18294494733392944,
+      "compensated_proxy": 0.17555422930996273,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.44981440047688
+    },
+    {
+      "index": 9,
+      "deletions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "proxy_mse": 0.18743106863498105,
+      "compensated_proxy": 0.17860739022950295,
+      "seed": 7042002,
+      "cost": 960.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.11958790111143
+    },
+    {
+      "index": 10,
+      "deletions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.18743106863498105,
+      "compensated_proxy": 0.1823063386276443,
+      "seed": 7042002,
+      "cost": 956.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.02808049755382
+    },
+    {
+      "index": 11,
+      "deletions": [
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.18972762647308328,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 957.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.77886337694012
+    },
+    {
+      "index": 12,
+      "deletions": [
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.18972762647308328,
+      "compensated_proxy": 0.1058053603933572,
+      "seed": 7042002,
+      "cost": 961.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.749843368727724
+    },
+    {
+      "index": 13,
+      "deletions": [
+        [
+          6,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19215410605244254,
+      "compensated_proxy": 0.18151152326936598,
+      "seed": 7042002,
+      "cost": 960.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.076439402578785
+    },
+    {
+      "index": 14,
+      "deletions": [
+        [
+          6,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          7,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            7,
+            5
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19215410605244254,
+      "compensated_proxy": 0.18533275095339632,
+      "seed": 7042002,
+      "cost": 960.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.03499009718627
+    },
+    {
+      "index": 15,
+      "deletions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.19341893241585656,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 956.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.665519389266734
+    },
+    {
+      "index": 16,
+      "deletions": [
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "obs",
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19341893241585656,
+      "compensated_proxy": 0.09487664921703046,
+      "seed": 7042002,
+      "cost": 956.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.665519389266734
+    },
+    {
+      "index": 17,
+      "deletions": [
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.19399975902382918,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 957.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.72021049571451
+    },
+    {
+      "index": 18,
+      "deletions": [
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19399975902382918,
+      "compensated_proxy": 0.10724978445792065,
+      "seed": 7042002,
+      "cost": 961.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.69237869668456
+    },
+    {
+      "index": 19,
+      "deletions": [
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.19625428335740708,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 956.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.60928341680866
+    },
+    {
+      "index": 20,
+      "deletions": [
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19625428335740708,
+      "compensated_proxy": 0.10808616963767119,
+      "seed": 7042002,
+      "cost": 964.4,
+      "partial_product_count": 93,
+      "screen_evm_db": -56.23935387292393
+    },
+    {
+      "index": 21,
+      "deletions": [
+        [
+          6,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          7
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19727837237672718,
+      "compensated_proxy": 0.1833533550130686,
+      "seed": 7042002,
+      "cost": 959.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.92919752091116
+    },
+    {
+      "index": 22,
+      "deletions": [
+        [
+          6,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          7,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            7,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.19727837237672718,
+      "compensated_proxy": 0.18536714200255258,
+      "seed": 7042002,
+      "cost": 959.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.95808819823462
+    },
+    {
+      "index": 23,
+      "deletions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "observations": [
+        [
+          9,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "not",
+          [
+            9,
+            0
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2001748629612222,
+      "compensated_proxy": 0.1851913655290872,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.92111761479005
+    },
+    {
+      "index": 24,
+      "deletions": [
+        [
+          6,
+          0
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            5,
+            0
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2001748629612222,
+      "compensated_proxy": 0.1856843039003271,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.929819675240836
+    },
+    {
+      "index": 25,
+      "deletions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2006792650155142,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.61766597553214
+    },
+    {
+      "index": 26,
+      "deletions": [
+        [
+          5,
+          0
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2006792650155142,
+      "compensated_proxy": 0.10525510360685682,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.62948139031223
+    },
+    {
+      "index": 27,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.20218864995070615,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 955.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -57.55928987693787
+    },
+    {
+      "index": 28,
+      "deletions": [
+        [
+          4,
+          0
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.20218864995070615,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 961.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.56657492461015
+    },
+    {
+      "index": 29,
+      "deletions": [
+        [
+          5,
+          3
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.20483293950805515,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.57279877455671
+    },
+    {
+      "index": 30,
+      "deletions": [
+        [
+          5,
+          3
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.20483293950805515,
+      "compensated_proxy": 0.10699758343077465,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.50622750587132
+    },
+    {
+      "index": 31,
+      "deletions": [
+        [
+          6,
+          4
+        ]
+      ],
+      "observations": [
+        [
+          7,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "obs",
+          [
+            7,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.20723649172131023,
+      "compensated_proxy": 0.187938828233905,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.89679127331045
+    },
+    {
+      "index": 32,
+      "deletions": [
+        [
+          6,
+          4
+        ]
+      ],
+      "observations": [
+        [
+          9,
+          5
+        ]
+      ],
+      "compensation": [
+        [
+          6,
+          "not",
+          [
+            9,
+            5
+          ]
+        ]
+      ],
+      "proxy_mse": 0.20723649172131023,
+      "compensated_proxy": 0.18987619066970837,
+      "seed": 7042002,
+      "cost": 962.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.87110941288744
+    },
+    {
+      "index": 33,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.17951730610135425,
+      "compensated_proxy": 0.10332702608178956,
+      "seed": 7042002,
+      "cost": 950.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.44346891295892
+    },
+    {
+      "index": 34,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          9,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            9,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.17951730610135425,
+      "compensated_proxy": 0.12081132150854428,
+      "seed": 7042002,
+      "cost": 954.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.74745456735093
+    },
+    {
+      "index": 35,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2069040449127996,
+      "compensated_proxy": 0.10579936039335719,
+      "seed": 7042002,
+      "cost": 951.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.29080587923765
+    },
+    {
+      "index": 36,
+      "deletions": [
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          9,
+          9
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            9,
+            9
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2069040449127996,
+      "compensated_proxy": 0.1296612848247585,
+      "seed": 7042002,
+      "cost": 955.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.53808972001152
+    },
+    {
+      "index": 37,
+      "deletions": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.20973175339898203,
+      "compensated_proxy": 0.10724378445792064,
+      "seed": 7042002,
+      "cost": 951.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.28881151975509
+    },
+    {
+      "index": 38,
+      "deletions": [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            4,
+            1
+          ]
+        ]
+      ],
+      "proxy_mse": 0.20973175339898203,
+      "compensated_proxy": 0.1308305804960718,
+      "seed": 7042002,
+      "cost": 955.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.64414687599236
+    },
+    {
+      "index": 39,
+      "deletions": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2103851833329512,
+      "compensated_proxy": 0.10884487885752935,
+      "seed": 7042002,
+      "cost": 950.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.22388397358857
+    },
+    {
+      "index": 40,
+      "deletions": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          9,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            9,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2103851833329512,
+      "compensated_proxy": 0.13159482603287787,
+      "seed": 7042002,
+      "cost": 954.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.398311231297676
+    },
+    {
+      "index": 41,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.21157358514268465,
+      "compensated_proxy": 0.10482112610624542,
+      "seed": 7042002,
+      "cost": 950.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.310568780914195
+    },
+    {
+      "index": 42,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "obs",
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.21157358514268465,
+      "compensated_proxy": 0.11213713466579543,
+      "seed": 7042002,
+      "cost": 950.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.310568780914195
+    },
+    {
+      "index": 43,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.22081713491035398,
+      "compensated_proxy": 0.10699158343077464,
+      "seed": 7042002,
+      "cost": 952.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.174752871850586
+    },
+    {
+      "index": 44,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          9,
+          4
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            9,
+            4
+          ]
+        ]
+      ],
+      "proxy_mse": 0.22081713491035398,
+      "compensated_proxy": 0.13193491529675655,
+      "seed": 7042002,
+      "cost": 956.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.41383232787855
+    },
+    {
+      "index": 45,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.22494023958142273,
+      "compensated_proxy": 0.12466094024173087,
+      "seed": 7042002,
+      "cost": 947.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.8645854969333
+    },
+    {
+      "index": 46,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.22494023958142273,
+      "compensated_proxy": 0.13076133471470716,
+      "seed": 7042002,
+      "cost": 956.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.78104090831238
+    },
+    {
+      "index": 47,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2344130630101339,
+      "compensated_proxy": 0.11887942275579298,
+      "seed": 7042002,
+      "cost": 946.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.893965921472144
+    },
+    {
+      "index": 48,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2344130630101339,
+      "compensated_proxy": 0.12821257584945894,
+      "seed": 7042002,
+      "cost": 955.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.453897585764125
+    },
+    {
+      "index": 49,
+      "deletions": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          6,
+          "obs",
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "proxy_mse": 0.236189933883208,
+      "compensated_proxy": 0.17861239022950295,
+      "seed": 7042002,
+      "cost": 955.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.171765872361455
+    },
+    {
+      "index": 50,
+      "deletions": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "proxy_mse": 0.236189933883208,
+      "compensated_proxy": 0.17861839022950296,
+      "seed": 7042002,
+      "cost": 959.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.26434026594684
+    },
+    {
+      "index": 51,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.23627400089225667,
+      "compensated_proxy": 0.11759931148164282,
+      "seed": 7042002,
+      "cost": 947.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.751857359290575
+    },
+    {
+      "index": 52,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.23627400089225667,
+      "compensated_proxy": 0.12451744867900158,
+      "seed": 7042002,
+      "cost": 956.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.657970231347605
+    },
+    {
+      "index": 53,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.23870048047161593,
+      "compensated_proxy": 0.12185233789396858,
+      "seed": 7042002,
+      "cost": 948.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.9801035421413
+    },
+    {
+      "index": 54,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.23870048047161593,
+      "compensated_proxy": 0.1315828986667737,
+      "seed": 7042002,
+      "cost": 957.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.54563503825478
+    },
+    {
+      "index": 55,
+      "deletions": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          8,
+          7
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ],
+        [
+          6,
+          "obs",
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "proxy_mse": 0.24211665802113902,
+      "compensated_proxy": 0.1833583550130686,
+      "seed": 7042002,
+      "cost": 954.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.16207228790454
+    },
+    {
+      "index": 56,
+      "deletions": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "observations": [
+        [
+          4,
+          2
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            8,
+            7
+          ]
+        ]
+      ],
+      "proxy_mse": 0.24211665802113902,
+      "compensated_proxy": 0.1833643550130686,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -54.3405768028908
+    },
+    {
+      "index": 57,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.24231918308839265,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 946.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -57.04930221177753
+    },
+    {
+      "index": 58,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.24231918308839265,
+      "compensated_proxy": 0.09487564921703044,
+      "seed": 7042002,
+      "cost": 946.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.61393449548514
+    },
+    {
+      "index": 59,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2462091928707355,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 954.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.211123691968666
+    },
+    {
+      "index": 60,
+      "deletions": [
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2462091928707355,
+      "compensated_proxy": 0.09487564921703044,
+      "seed": 7042002,
+      "cost": 949.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.001787798596226
+    },
+    {
+      "index": 61,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.25385164823879613,
+      "compensated_proxy": 0.09487064921703045,
+      "seed": 7042002,
+      "cost": 948.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -56.98177226075718
+    },
+    {
+      "index": 62,
+      "deletions": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ],
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.25385164823879613,
+      "compensated_proxy": 0.09487564921703044,
+      "seed": 7042002,
+      "cost": 948.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -55.54774530875819
+    },
+    {
+      "index": 63,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.25692773652444056,
+      "compensated_proxy": 0.1334841549641569,
+      "seed": 7042002,
+      "cost": 949.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.650143353399734
+    },
+    {
+      "index": 64,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.25692773652444056,
+      "compensated_proxy": 0.1398634990580674,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.415685515633726
+    },
+    {
+      "index": 65,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.25838362427205613,
+      "compensated_proxy": 0.1372289580945066,
+      "seed": 7042002,
+      "cost": 948.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.70688864998265
+    },
+    {
+      "index": 66,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.25838362427205613,
+      "compensated_proxy": 0.14399042495682016,
+      "seed": 7042002,
+      "cost": 957.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.404187296810434
+    },
+    {
+      "index": 67,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.25872753476361887,
+      "compensated_proxy": 0.1353756626677519,
+      "seed": 7042002,
+      "cost": 948.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.55697354794321
+    },
+    {
+      "index": 68,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.25872753476361887,
+      "compensated_proxy": 0.1424237216063677,
+      "seed": 7042002,
+      "cost": 957.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.28708106511992
+    },
+    {
+      "index": 69,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2597248751891508,
+      "compensated_proxy": 0.13219640123463866,
+      "seed": 7042002,
+      "cost": 949.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.48125485959478
+    },
+    {
+      "index": 70,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2597248751891508,
+      "compensated_proxy": 0.13717335476851006,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.5465377641647
+    },
+    {
+      "index": 71,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.26017578005586633,
+      "compensated_proxy": 0.136017628918669,
+      "seed": 7042002,
+      "cost": 949.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.41659816443471
+    },
+    {
+      "index": 72,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.26017578005586633,
+      "compensated_proxy": 0.14011952131289743,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.581501172839246
+    },
+    {
+      "index": 73,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.26057700896268954,
+      "compensated_proxy": 0.1378709243454237,
+      "seed": 7042002,
+      "cost": 948.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -53.55329333551957
+    },
+    {
+      "index": 74,
+      "deletions": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.26057700896268954,
+      "compensated_proxy": 0.13997431466090426,
+      "seed": 7042002,
+      "cost": 957.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.445698935768235
+    },
+    {
+      "index": 75,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.2611769417090823,
+      "compensated_proxy": 0.13576160666383896,
+      "seed": 7042002,
+      "cost": 948.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.493406214116746
+    },
+    {
+      "index": 76,
+      "deletions": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.2611769417090823,
+      "compensated_proxy": 0.14075384510844646,
+      "seed": 7042002,
+      "cost": 957.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.24199834821512
+    },
+    {
+      "index": 77,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.261646952714218,
+      "compensated_proxy": 0.1371907458176663,
+      "seed": 7042002,
+      "cost": 949.2,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.463285118173474
+    },
+    {
+      "index": 78,
+      "deletions": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.261646952714218,
+      "compensated_proxy": 0.14039082847846357,
+      "seed": 7042002,
+      "cost": 958.2,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.395708136549686
+    },
+    {
+      "index": 79,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "observations": [],
+      "compensation": [
+        [
+          5,
+          "one",
+          null
+        ]
+      ],
+      "proxy_mse": 0.26267486296122217,
+      "compensated_proxy": 0.13558200896268954,
+      "seed": 7042002,
+      "cost": 948.4,
+      "partial_product_count": 91,
+      "screen_evm_db": -54.51702392601581
+    },
+    {
+      "index": 80,
+      "deletions": [
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "observations": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "compensation": [
+        [
+          5,
+          "not",
+          [
+            5,
+            6
+          ]
+        ],
+        [
+          6,
+          "obs",
+          [
+            5,
+            6
+          ]
+        ]
+      ],
+      "proxy_mse": 0.26267486296122217,
+      "compensated_proxy": 0.14021123077731415,
+      "seed": 7042002,
+      "cost": 957.4,
+      "partial_product_count": 92,
+      "screen_evm_db": -56.296568006088705
+    }
+  ],
+  "search_finished_monotonic": 91633.962543498,
+  "best_screened": {
+    "index": 3,
+    "deletions": [
+      [
+        4,
+        1
+      ]
+    ],
+    "observations": [],
+    "compensation": [
+      [
+        4,
+        "one",
+        null
+      ]
+    ],
+    "proxy_mse": 0.1598685533500703,
+    "compensated_proxy": 0.09487064921703045,
+    "seed": 7042002,
+    "cost": 953.2,
+    "partial_product_count": 92,
+    "screen_evm_db": -57.66061325277264,
+    "validation_evm_db": -57.734325648240635,
+    "shortlisted": true
+  },
+  "final_verification": {
+    "outcome": "verified_parent_retained",
+    "parent": {
+      "gate_cost": 960.2,
+      "evm_db": -57.84158629896105,
+      "partial_product_count": 92
+    },
+    "best_screened_full": {
+      "trial": 3,
+      "gate_cost": 953.2,
+      "evm_db": -57.65402447296011,
+      "partial_product_count": 92,
+      "deletions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        [
+          4,
+          "one",
+          null
+        ]
+      ],
+      "dominates_or_equals_archive_entry": {
+        "gate_cost": 953.2,
+        "evm_db": -57.65402447296011,
+        "partial_product_count": 92
+      }
+    },
+    "population_count": 20,
+    "archive_count": 13,
+    "population_metrics": [
+      [
+        1061.2,
+        -58.34955620145295,
+        101
+      ],
+      [
+        1067.2,
+        -58.34955620145295,
+        101
+      ],
+      [
+        1020.2,
+        -58.291617784559755,
+        99
+      ],
+      [
+        1057,
+        -58.291617784559755,
+        100
+      ],
+      [
+        1049,
+        -58.22801352282732,
+        99
+      ],
+      [
+        1010.6,
+        -58.18330682718984,
+        93
+      ],
+      [
+        970.2,
+        -58.026732013627964,
+        93
+      ],
+      [
+        972.2,
+        -58.026732013627964,
+        93
+      ],
+      [
+        996.8,
+        -57.99331559074916,
+        92
+      ],
+      [
+        1020,
+        -57.99331559074916,
+        92
+      ],
+      [
+        986.2,
+        -57.90019115841574,
+        92
+      ],
+      [
+        973.2,
+        -57.852453944355204,
+        92
+      ],
+      [
+        960.2,
+        -57.84158629896105,
+        92
+      ],
+      [
+        958.2,
+        -57.77611271366918,
+        93
+      ],
+      [
+        970.2,
+        -57.71198998619433,
+        91
+      ],
+      [
+        973,
+        -57.67408989806135,
+        91
+      ],
+      [
+        953.2,
+        -57.65402447296011,
+        92
+      ],
+      [
+        965.2,
+        -57.65277192275167,
+        91
+      ],
+      [
+        959.2,
+        -57.61668813404249,
+        90
+      ],
+      [
+        960.2,
+        -57.61668813404249,
+        90
+      ]
+    ],
+    "archive_metrics": [
+      [
+        1010.6,
+        -58.18330682718984,
+        93.0
+      ],
+      [
+        965.2,
+        -57.65277192275167,
+        91.0
+      ],
+      [
+        958.2,
+        -57.77611271366918,
+        93.0
+      ],
+      [
+        973.2,
+        -57.852453944355204,
+        92.0
+      ],
+      [
+        970.2,
+        -57.71198998619433,
+        91.0
+      ],
+      [
+        953.2,
+        -57.65402447296011,
+        92.0
+      ],
+      [
+        996.8,
+        -57.99331559074916,
+        92.0
+      ],
+      [
+        960.2,
+        -57.84158629896105,
+        92.0
+      ],
+      [
+        986.2,
+        -57.90019115841574,
+        92.0
+      ],
+      [
+        1020.2,
+        -58.291617784559755,
+        99.0
+      ],
+      [
+        1061.2,
+        -58.34955620145295,
+        101.0
+      ],
+      [
+        970.2,
+        -58.026732013627964,
+        93.0
+      ],
+      [
+        959.2,
+        -57.61668813404249,
+        90.0
+      ]
+    ],
+    "decision": "Trial 003 exactly matches existing Pareto member at 953.2/-57.65402447296011/92, thus gives no strict new three-objective trade-off. Retain verified parent.",
+    "source_sha256": "2175cadcfbd7a0226136670a4c1b7a5f26cb71d6da4889fbccf4472f4a98d5c4",
+    "source_checked_no_global_postbuild_rewrite": true
+  }
+}

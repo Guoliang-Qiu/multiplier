@@ -1,0 +1,46 @@
+{
+  "index": 79,
+  "deletions": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "AND",
+      [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      7
+    ]
+  ],
+  "seed": 731008,
+  "tag": "weighted-beam-AND",
+  "proxy": 0.5507224543450149,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_079/candidate.py",
+  "gate_cost": 955.0,
+  "partial_product_count": 91,
+  "screen_evm": -53.392199820189184
+}

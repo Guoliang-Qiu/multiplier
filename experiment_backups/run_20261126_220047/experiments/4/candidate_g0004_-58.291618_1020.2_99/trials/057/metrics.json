@@ -1,0 +1,65 @@
+{
+  "id": 57,
+  "label": "low-contiguous",
+  "deletions": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.9172898228931426,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/057/candidate.py",
+  "gate_cost": 926,
+  "counts": {
+    "AND": 508,
+    "NOT": 244,
+    "OR": 418
+  },
+  "partial_product_count": 88,
+  "screen_evm_db": -50.41480019307113
+}

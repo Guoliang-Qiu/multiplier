@@ -1,0 +1,31 @@
+{
+  "deletions": [
+    [
+      4,
+      0
+    ]
+  ],
+  "compensation": [
+    [
+      4,
+      "self._or(a[4], b[1])"
+    ]
+  ],
+  "observations": [
+    "self._or(a[4], b[1])"
+  ],
+  "cost": 970.2,
+  "slots": 92,
+  "screen": {
+    "evm_db": -57.43944247433858,
+    "rounded_rmse": 0.32008660797108984,
+    "rounded_bias": -0.018417626096491228
+  },
+  "path": "/home/guoliang/multiplier/experiments/7/candidate_g0007_0007/trial_075/candidate.py",
+  "seed": 70407,
+  "proxy": {
+    "mse": 0.09894133450692161,
+    "complexity": 1
+  },
+  "deadline": 94363.038224082
+}

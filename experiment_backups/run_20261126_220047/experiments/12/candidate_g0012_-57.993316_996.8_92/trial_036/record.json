@@ -1,0 +1,10 @@
+{
+  "trial": 36,
+  "deletions": [
+    [
+      7,
+      1
+    ]
+  ],
+  "failure": "TypeError(\"object of type 'NoneType' has no len()\")"
+}

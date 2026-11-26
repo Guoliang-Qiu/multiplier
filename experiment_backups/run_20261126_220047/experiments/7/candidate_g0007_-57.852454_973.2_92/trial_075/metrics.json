@@ -1,0 +1,59 @@
+{
+  "trial": 75,
+  "deletions": [
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      9,
+      9
+    ]
+  ],
+  "compensation": [
+    [
+      9,
+      "ONE",
+      []
+    ],
+    [
+      7,
+      "COPY",
+      [
+        5,
+        5
+      ]
+    ],
+    [
+      6,
+      "COPY",
+      [
+        6,
+        6
+      ]
+    ]
+  ],
+  "observations": [
+    554,
+    549
+  ],
+  "seed": 170007,
+  "budget_seconds": 1800,
+  "proxy": 139853.83471679688,
+  "source": "/home/guoliang/multiplier/experiments/7/candidate_g0007_0006/trial_075/candidate.py",
+  "gate_cost": 927.8,
+  "partial_product_count": 90,
+  "broad_mse": 139847.83471679688
+}

@@ -1,0 +1,499 @@
+[
+  [],
+  [],
+  [],
+  [],
+  [
+    {
+      "position": 0,
+      "node": 683,
+      "kind": "OR"
+    },
+    {
+      "position": 1,
+      "node": 714,
+      "kind": "OR"
+    },
+    {
+      "position": 2,
+      "node": 226,
+      "kind": "AND"
+    },
+    {
+      "position": 3,
+      "node": 413,
+      "kind": "OR"
+    },
+    {
+      "position": 4,
+      "node": 471,
+      "kind": "AND"
+    },
+    {
+      "position": 5,
+      "node": 548,
+      "kind": "AND"
+    },
+    {
+      "position": 6,
+      "node": 1,
+      "kind": "ONE"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 94,
+      "kind": "OR"
+    },
+    {
+      "position": 1,
+      "node": 161,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 225,
+      "kind": "OR"
+    },
+    {
+      "position": 3,
+      "node": 416,
+      "kind": "OR"
+    },
+    {
+      "position": 4,
+      "node": 483,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 5,
+      "node": 547,
+      "kind": "OR"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 95,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 1,
+      "node": 162,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 220,
+      "kind": "OR"
+    },
+    {
+      "position": 3,
+      "node": 296,
+      "kind": "OR"
+    },
+    {
+      "position": 4,
+      "node": 417,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 5,
+      "node": 484,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 6,
+      "node": 542,
+      "kind": "OR"
+    },
+    {
+      "position": 7,
+      "node": 618,
+      "kind": "OR"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 96,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 1,
+      "node": 163,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 230,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 3,
+      "node": 294,
+      "kind": "OR"
+    },
+    {
+      "position": 4,
+      "node": 418,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 5,
+      "node": 485,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 6,
+      "node": 552,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 7,
+      "node": 616,
+      "kind": "OR"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 97,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 1,
+      "node": 164,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 231,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 3,
+      "node": 289,
+      "kind": "OR"
+    },
+    {
+      "position": 4,
+      "node": 333,
+      "kind": "OR"
+    },
+    {
+      "position": 5,
+      "node": 419,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 6,
+      "node": 486,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 7,
+      "node": 553,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 8,
+      "node": 611,
+      "kind": "OR"
+    },
+    {
+      "position": 9,
+      "node": 655,
+      "kind": "OR"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 102,
+      "kind": "NOT"
+    },
+    {
+      "position": 1,
+      "node": 165,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 232,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 3,
+      "node": 300,
+      "kind": "OR"
+    },
+    {
+      "position": 4,
+      "node": 330,
+      "kind": "OR"
+    },
+    {
+      "position": 5,
+      "node": 424,
+      "kind": "NOT"
+    },
+    {
+      "position": 6,
+      "node": 487,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 7,
+      "node": 554,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 8,
+      "node": 622,
+      "kind": "OR"
+    },
+    {
+      "position": 9,
+      "node": 652,
+      "kind": "OR"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 166,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 1,
+      "node": 233,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 303,
+      "kind": "OR"
+    },
+    {
+      "position": 3,
+      "node": 685,
+      "kind": "AND"
+    },
+    {
+      "position": 4,
+      "node": 334,
+      "kind": "AND"
+    },
+    {
+      "position": 5,
+      "node": 488,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 6,
+      "node": 555,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 7,
+      "node": 625,
+      "kind": "OR"
+    },
+    {
+      "position": 8,
+      "node": 700,
+      "kind": "AND"
+    },
+    {
+      "position": 9,
+      "node": 656,
+      "kind": "AND"
+    },
+    {
+      "position": 10,
+      "node": 1,
+      "kind": "ONE"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 171,
+      "kind": "NOT"
+    },
+    {
+      "position": 1,
+      "node": 234,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 2,
+      "node": 306,
+      "kind": "OR"
+    },
+    {
+      "position": 3,
+      "node": 687,
+      "kind": "AND"
+    },
+    {
+      "position": 4,
+      "node": 493,
+      "kind": "NOT"
+    },
+    {
+      "position": 5,
+      "node": 556,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 6,
+      "node": 628,
+      "kind": "OR"
+    },
+    {
+      "position": 7,
+      "node": 702,
+      "kind": "AND"
+    },
+    {
+      "position": 8,
+      "node": 1,
+      "kind": "ONE"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 235,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 1,
+      "node": 309,
+      "kind": "OR"
+    },
+    {
+      "position": 2,
+      "node": 689,
+      "kind": "AND"
+    },
+    {
+      "position": 3,
+      "node": 557,
+      "kind": "MUX_XOR"
+    },
+    {
+      "position": 4,
+      "node": 631,
+      "kind": "OR"
+    },
+    {
+      "position": 5,
+      "node": 704,
+      "kind": "AND"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 240,
+      "kind": "NOT"
+    },
+    {
+      "position": 1,
+      "node": 312,
+      "kind": "OR"
+    },
+    {
+      "position": 2,
+      "node": 691,
+      "kind": "AND"
+    },
+    {
+      "position": 3,
+      "node": 562,
+      "kind": "NOT"
+    },
+    {
+      "position": 4,
+      "node": 634,
+      "kind": "OR"
+    },
+    {
+      "position": 5,
+      "node": 706,
+      "kind": "AND"
+    },
+    {
+      "position": 6,
+      "node": 1,
+      "kind": "ONE"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 315,
+      "kind": "OR"
+    },
+    {
+      "position": 1,
+      "node": 693,
+      "kind": "AND"
+    },
+    {
+      "position": 2,
+      "node": 637,
+      "kind": "OR"
+    },
+    {
+      "position": 3,
+      "node": 708,
+      "kind": "AND"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 319,
+      "kind": "NOT"
+    },
+    {
+      "position": 1,
+      "node": 695,
+      "kind": "AND"
+    },
+    {
+      "position": 2,
+      "node": 641,
+      "kind": "NOT"
+    },
+    {
+      "position": 3,
+      "node": 710,
+      "kind": "AND"
+    },
+    {
+      "position": 4,
+      "node": 1,
+      "kind": "ONE"
+    }
+  ],
+  [
+    {
+      "position": 0,
+      "node": 698,
+      "kind": "NOT"
+    },
+    {
+      "position": 1,
+      "node": 713,
+      "kind": "NOT"
+    }
+  ],
+  [],
+  []
+]

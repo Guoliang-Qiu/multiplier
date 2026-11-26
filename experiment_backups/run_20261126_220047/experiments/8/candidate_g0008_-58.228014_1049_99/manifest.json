@@ -1,0 +1,2787 @@
+{
+  "start": 96047.5121353,
+  "deadline": 97847.5121353,
+  "seed": 803,
+  "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "parent": {
+    "gate_cost": 1049,
+    "evm_db": -58.22801352282732,
+    "partial_product_count": 99
+  },
+  "population": [
+    [
+      1010.6,
+      -58.18330682718984,
+      93.0
+    ],
+    [
+      965.2,
+      -57.65277192275167,
+      91.0
+    ],
+    [
+      958.2,
+      -57.77611271366918,
+      93.0
+    ],
+    [
+      973.2,
+      -57.852453944355204,
+      92.0
+    ],
+    [
+      970.2,
+      -57.71198998619433,
+      91.0
+    ],
+    [
+      953.2,
+      -57.65402447296011,
+      92.0
+    ],
+    [
+      996.8,
+      -57.99331559074916,
+      92.0
+    ],
+    [
+      960.2,
+      -57.84158629896105,
+      92.0
+    ],
+    [
+      986.2,
+      -57.90019115841574,
+      92.0
+    ],
+    [
+      1020.2,
+      -58.291617784559755,
+      99.0
+    ],
+    [
+      1061.2,
+      -58.34955620145295,
+      101.0
+    ],
+    [
+      970.2,
+      -58.026732013627964,
+      93.0
+    ],
+    [
+      959.2,
+      -57.61668813404249,
+      90.0
+    ],
+    [
+      969.2,
+      -57.852783302448394,
+      93.0
+    ],
+    [
+      1021.0,
+      -58.22801352282732,
+      98.0
+    ]
+  ],
+  "trials": [
+    {
+      "id": 0,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.18656759855119015,
+      "gate_cost": 1061,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.09109208551299038,
+        "evm_db": -57.842453169601285
+      },
+      "large": {
+        "mse": 0.08956474170350191,
+        "evm_db": -58.0787291347798
+      }
+    },
+    {
+      "id": 1,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        },
+        {
+          "column": 3,
+          "observation": 420,
+          "expression": "node_420"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 2,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.0961135173277178,
+      "gate_cost": 1062,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1601101167020742,
+        "evm_db": -55.39307188054376
+      }
+    },
+    {
+      "id": 3,
+      "deletion_slots": [
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.21304529055043778,
+      "gate_cost": 1050,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.09760250217965705,
+        "evm_db": -57.54265010559813
+      },
+      "large": {
+        "mse": 0.09599139862357989,
+        "evm_db": -57.777776717296675
+      }
+    },
+    {
+      "id": 4,
+      "deletion_slots": [
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 425,
+          "expression": "node_425"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1065,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16891250461630422,
+        "evm_db": -55.16064160486772
+      }
+    },
+    {
+      "id": 5,
+      "deletion_slots": [
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 425,
+          "expression": "node_425"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622014514482392,
+      "gate_cost": 1060,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.14687607674106054,
+        "evm_db": -55.76774898710773
+      }
+    },
+    {
+      "id": 6,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.21410309504393815,
+      "gate_cost": 1056,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.09247031407049525,
+        "evm_db": -57.7772362943969
+      },
+      "large": {
+        "mse": 0.09138461256120173,
+        "evm_db": -57.99136916331403
+      }
+    },
+    {
+      "id": 7,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09602384883332826,
+      "gate_cost": 1057,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.15562516299837048,
+        "evm_db": -55.51646142818518
+      }
+    },
+    {
+      "id": 8,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09624429972230075,
+      "gate_cost": 1056,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.13070283112702547,
+        "evm_db": -56.27440967283561
+      }
+    },
+    {
+      "id": 9,
+      "deletion_slots": [
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.21624616667851515,
+      "gate_cost": 1051,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.18468218054223015,
+        "evm_db": -54.77300968505374
+      }
+    },
+    {
+      "id": 10,
+      "deletion_slots": [
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 566,
+          "expression": "node_566"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 11,
+      "deletion_slots": [
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 566,
+          "expression": "node_566"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 12,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.2202711516140509,
+      "gate_cost": 1052,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.1834333988658169,
+        "evm_db": -54.80247548883688
+      }
+    },
+    {
+      "id": 13,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 94,
+          "expression": "node_94"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 14,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 94,
+          "expression": "node_94"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 15,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.22445699892319446,
+      "gate_cost": 1047,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.0983715689437896,
+        "evm_db": -57.508563640530596
+      },
+      "large": {
+        "mse": 0.09681186341402824,
+        "evm_db": -57.74081411840544
+      }
+    },
+    {
+      "id": 16,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 152,
+          "expression": "node_152"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 17,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 152,
+          "expression": "node_152"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 18,
+      "deletion_slots": [
+        [
+          6,
+          7
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.22528146752891928,
+      "gate_cost": 1055,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.21068577459681104,
+        "evm_db": -54.20090748887685
+      }
+    },
+    {
+      "id": 19,
+      "deletion_slots": [
+        [
+          6,
+          7
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 643,
+          "expression": "node_643"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 20,
+      "deletion_slots": [
+        [
+          6,
+          7
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 643,
+          "expression": "node_643"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 21,
+      "deletion_slots": [
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.23300934645747848,
+      "gate_cost": 1055,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.22395788716991044,
+        "evm_db": -53.935596004429904
+      }
+    },
+    {
+      "id": 22,
+      "deletion_slots": [
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 97,
+          "expression": "node_97"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09610160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 23,
+      "deletion_slots": [
+        [
+          6,
+          0
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 97,
+          "expression": "node_97"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 24,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.25320269740876833,
+      "gate_cost": 1045,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.09901118882683053,
+        "evm_db": -57.48041687014529
+      },
+      "large": {
+        "mse": 0.0977960404364454,
+        "evm_db": -57.696887198119946
+      }
+    },
+    {
+      "id": 25,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 30,
+          "expression": "node_30"
+        },
+        {
+          "column": 3,
+          "observation": 420,
+          "expression": "node_420"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09619589599693795,
+      "gate_cost": 1060,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.16292748999642118,
+        "evm_db": -55.31731595153189
+      }
+    },
+    {
+      "id": 26,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09624258362352012,
+      "gate_cost": 1055,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.14909190276445236,
+        "evm_db": -55.70271904727086
+      }
+    },
+    {
+      "id": 27,
+      "deletion_slots": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.2807948708182505,
+      "gate_cost": 1041,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.17576557479174282,
+        "evm_db": -54.98792143393564
+      }
+    },
+    {
+      "id": 28,
+      "deletion_slots": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 425,
+          "expression": "node_425"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.0965795932257149,
+      "gate_cost": 1056,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.19280687596133345,
+        "evm_db": -54.58603444290365
+      }
+    },
+    {
+      "id": 29,
+      "deletion_slots": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 425,
+          "expression": "node_425"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09702929111566395,
+      "gate_cost": 1049,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.16767895198472527,
+        "evm_db": -55.19247411213972
+      }
+    },
+    {
+      "id": 30,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.2819149796608573,
+      "gate_cost": 1038,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.1761615299574348,
+        "evm_db": -54.978148886508606
+      }
+    },
+    {
+      "id": 31,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 152,
+          "expression": "node_152"
+        },
+        {
+          "column": 4,
+          "observation": 234,
+          "expression": "node_234"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 32,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 152,
+          "expression": "node_152"
+        },
+        {
+          "column": 4,
+          "observation": 234,
+          "expression": "node_234"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09634014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 33,
+      "deletion_slots": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.29086151880870525,
+      "gate_cost": 1044,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.18495630334924767,
+        "evm_db": -54.766568253792435
+      }
+    },
+    {
+      "id": 34,
+      "deletion_slots": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 497,
+          "expression": "node_497"
+        },
+        {
+          "column": 5,
+          "observation": 566,
+          "expression": "node_566"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 35,
+      "deletion_slots": [
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 497,
+          "expression": "node_497"
+        },
+        {
+          "column": 5,
+          "observation": 566,
+          "expression": "node_566"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09634014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 36,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.29612893321826717,
+      "gate_cost": 1036,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.17395331845646017,
+        "evm_db": -55.03293244057902
+      }
+    },
+    {
+      "id": 37,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        },
+        {
+          "column": 4,
+          "observation": 30,
+          "expression": "node_30"
+        },
+        {
+          "column": 3,
+          "observation": 420,
+          "expression": "node_420"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09631589599693796,
+      "gate_cost": 1056,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.18366183453833151,
+        "evm_db": -54.79707044100074
+      }
+    },
+    {
+      "id": 38,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        },
+        {
+          "column": 4,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09636258362352011,
+      "gate_cost": 1051,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.16457222683852643,
+        "evm_db": -55.273694164805185
+      }
+    },
+    {
+      "id": 39,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.29616924557458574,
+      "gate_cost": 1045,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.18549693444086562,
+        "evm_db": -54.75389225355435
+      }
+    },
+    {
+      "id": 40,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 163,
+          "expression": "node_163"
+        },
+        {
+          "column": 5,
+          "observation": 94,
+          "expression": "node_94"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 41,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 163,
+          "expression": "node_163"
+        },
+        {
+          "column": 5,
+          "observation": 94,
+          "expression": "node_94"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09634014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 42,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.31085184238690033,
+      "gate_cost": 1038,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.18517712449934515,
+        "evm_db": -54.76138626204906
+      }
+    },
+    {
+      "id": 43,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 566,
+          "expression": "node_566"
+        },
+        {
+          "column": 4,
+          "observation": 568,
+          "expression": "node_568"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        },
+        {
+          "column": 3,
+          "observation": 420,
+          "expression": "node_420"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09634160145616757,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 44,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 566,
+          "expression": "node_566"
+        },
+        {
+          "column": 4,
+          "observation": 568,
+          "expression": "node_568"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09635351732771781,
+      "gate_cost": 1062,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1601101167020742,
+        "evm_db": -55.39307188054376
+      }
+    },
+    {
+      "id": 45,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.31620385849442056,
+      "gate_cost": 1034,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.17092273853443288,
+        "evm_db": -55.10926119635745
+      }
+    },
+    {
+      "id": 46,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 30,
+          "expression": "node_30"
+        },
+        {
+          "column": 3,
+          "observation": 420,
+          "expression": "node_420"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09631589599693796,
+      "gate_cost": 1060,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.16292748999642118,
+        "evm_db": -55.31731595153189
+      }
+    },
+    {
+      "id": 47,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09636258362352011,
+      "gate_cost": 1055,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.14909190276445236,
+        "evm_db": -55.70271904727086
+      }
+    },
+    {
+      "id": 48,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.3188984525784502,
+      "gate_cost": 1034,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.1936901605617233,
+        "evm_db": -54.56618402960202
+      }
+    },
+    {
+      "id": 49,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 497,
+          "expression": "node_497"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.17260584060002568,
+      "gate_cost": 1048,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.23792292128297088,
+        "evm_db": -53.672896785315096
+      }
+    },
+    {
+      "id": 50,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "expression": "ONE"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.1746867376661695,
+      "gate_cost": 1035,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.21801855968453035,
+        "evm_db": -54.052324959304876
+      }
+    },
+    {
+      "id": 51,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.31948955163172016,
+      "gate_cost": 1036,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.17956522147790266,
+        "evm_db": -54.895037366064386
+      }
+    },
+    {
+      "id": 52,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 234,
+          "expression": "node_234"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        },
+        {
+          "column": 3,
+          "observation": 420,
+          "expression": "node_420"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09634160145616757,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 53,
+      "deletion_slots": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 234,
+          "expression": "node_234"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09635351732771781,
+      "gate_cost": 1062,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1601101167020742,
+        "evm_db": -55.39307188054376
+      }
+    },
+    {
+      "id": 54,
+      "deletion_slots": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.3238918456082143,
+      "gate_cost": 1030,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.1495335450646473,
+        "evm_db": -55.68987332664115
+      }
+    },
+    {
+      "id": 55,
+      "deletion_slots": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 425,
+          "expression": "node_425"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        },
+        {
+          "column": 4,
+          "observation": 568,
+          "expression": "node_568"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.0966995932257149,
+      "gate_cost": 1056,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.19280687596133345,
+        "evm_db": -54.58603444290365
+      }
+    },
+    {
+      "id": 56,
+      "deletion_slots": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 425,
+          "expression": "node_425"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09711236178128185,
+      "gate_cost": 1048,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.1720268442849202,
+        "evm_db": -55.081297395520785
+      }
+    },
+    {
+      "id": 57,
+      "deletion_slots": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.32554886139654804,
+      "gate_cost": 1027,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.15663789447985196,
+        "evm_db": -55.4882912539935
+      }
+    },
+    {
+      "id": 58,
+      "deletion_slots": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        },
+        {
+          "column": 4,
+          "observation": 234,
+          "expression": "node_234"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09699877259714544,
+      "gate_cost": 1056,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.19227385939213268,
+        "evm_db": -54.598057184181066
+      }
+    },
+    {
+      "id": 59,
+      "deletion_slots": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 91,
+          "expression": "node_91"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09732245783362846,
+      "gate_cost": 1048,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.17099126923618727,
+        "evm_db": -55.10752026119042
+      }
+    },
+    {
+      "id": 60,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.32688993056597915,
+      "gate_cost": 1025,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.1646255284954465,
+        "evm_db": -55.272287799463754
+      }
+    },
+    {
+      "id": 61,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 152,
+          "expression": "node_152"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        },
+        {
+          "column": 4,
+          "observation": 234,
+          "expression": "node_234"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09686307266288266,
+      "gate_cost": 1060,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1723238106591892,
+        "evm_db": -55.07380672356898
+      }
+    },
+    {
+      "id": 62,
+      "deletion_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 152,
+          "expression": "node_152"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09724669346928462,
+      "gate_cost": 1052,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.15168845490870186,
+        "evm_db": -55.62773434475126
+      }
+    },
+    {
+      "id": 63,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.3272196608932593,
+      "gate_cost": 1029,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.16076496562994944,
+        "evm_db": -55.3753455012547
+      }
+    },
+    {
+      "id": 64,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 425,
+          "expression": "node_425"
+        },
+        {
+          "column": 4,
+          "observation": 152,
+          "expression": "node_152"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09652934289987866,
+      "gate_cost": 1047,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.16502909818355568,
+        "evm_db": -55.26165435694642
+      }
+    },
+    {
+      "id": 65,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 425,
+          "expression": "node_425"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09754359974623973,
+      "gate_cost": 1037,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.1473481771309241,
+        "evm_db": -55.75381194639934
+      }
+    },
+    {
+      "id": 66,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.3337475252532333,
+      "gate_cost": 1029,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.16456461231610928,
+        "evm_db": -55.27389511132198
+      }
+    },
+    {
+      "id": 67,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 152,
+          "expression": "node_152"
+        },
+        {
+          "column": 4,
+          "observation": 486,
+          "expression": "node_486"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09673852157973836,
+      "gate_cost": 1053,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.15779530188725938,
+        "evm_db": -55.45631893514283
+      }
+    },
+    {
+      "id": 68,
+      "deletion_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 5,
+          "observation": 152,
+          "expression": "node_152"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09759081302743926,
+      "gate_cost": 1043,
+      "partial_product_count": 99,
+      "small": {
+        "mse": 0.13744168346620675,
+        "evm_db": -56.05607496116224
+      }
+    },
+    {
+      "id": 69,
+      "deletion_slots": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.38970517685733563,
+      "gate_cost": 1029,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.22734634964554398,
+        "evm_db": -53.87037976719765
+      }
+    },
+    {
+      "id": 70,
+      "deletion_slots": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 428,
+          "expression": "node_428"
+        },
+        {
+          "column": 4,
+          "observation": 497,
+          "expression": "node_497"
+        },
+        {
+          "column": 4,
+          "observation": 566,
+          "expression": "node_566"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.1593833051000238,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.2219933403862847,
+        "evm_db": -53.97386015952599
+      }
+    },
+    {
+      "id": 71,
+      "deletion_slots": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 428,
+          "expression": "node_428"
+        },
+        {
+          "column": 4,
+          "observation": 497,
+          "expression": "node_497"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.16121919343033625,
+      "gate_cost": 1055,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.2057439495480781,
+        "evm_db": -54.30398889649452
+      }
+    },
+    {
+      "id": 72,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.38995147725745877,
+      "gate_cost": 1029,
+      "partial_product_count": 97,
+      "small": {
+        "mse": 0.22822963424593384,
+        "evm_db": -53.85353927857971
+      }
+    },
+    {
+      "id": 73,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 163,
+          "expression": "node_163"
+        },
+        {
+          "column": 4,
+          "observation": 94,
+          "expression": "node_94"
+        },
+        {
+          "column": 4,
+          "observation": 232,
+          "expression": "node_232"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.15163888305563406,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.21807947586386756,
+        "evm_db": -54.051111674283604
+      }
+    },
+    {
+      "id": 74,
+      "deletion_slots": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 4,
+          "observation": 163,
+          "expression": "node_163"
+        },
+        {
+          "column": 4,
+          "observation": 94,
+          "expression": "node_94"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.15331274494666225,
+      "gate_cost": 1055,
+      "partial_product_count": 100,
+      "small": {
+        "mse": 0.19851015325178178,
+        "evm_db": -54.4594323748607
+      }
+    },
+    {
+      "id": 75,
+      "deletion_slots": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.4400279781076728,
+      "gate_cost": 1043,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.36693577459681104,
+        "evm_db": -51.79135906539406
+      }
+    },
+    {
+      "id": 76,
+      "deletion_slots": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 561,
+          "expression": "node_561"
+        },
+        {
+          "column": 6,
+          "observation": 643,
+          "expression": "node_643"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    },
+    {
+      "id": 77,
+      "deletion_slots": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 561,
+          "expression": "node_561"
+        },
+        {
+          "column": 6,
+          "observation": 643,
+          "expression": "node_643"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09634014514482392,
+      "gate_cost": 1063,
+      "partial_product_count": 101,
+      "small": {
+        "mse": 0.1443175972088968,
+        "evm_db": -55.84406672582542
+      }
+    },
+    {
+      "id": 78,
+      "deletion_slots": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "compensation": [],
+      "seed": 803,
+      "proxy": 0.4524324125917877,
+      "gate_cost": 1043,
+      "partial_product_count": 98,
+      "small": {
+        "mse": 0.38452532138043677,
+        "evm_db": -51.58801018320051
+      }
+    },
+    {
+      "id": 79,
+      "deletion_slots": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "compensation": [
+        {
+          "column": 6,
+          "observation": 166,
+          "expression": "node_166"
+        },
+        {
+          "column": 6,
+          "observation": 97,
+          "expression": "node_97"
+        },
+        {
+          "column": 5,
+          "observation": null,
+          "expression": "ONE"
+        },
+        {
+          "column": 3,
+          "observation": 30,
+          "expression": "node_30"
+        }
+      ],
+      "seed": 803,
+      "proxy": 0.09622160145616758,
+      "gate_cost": 1068,
+      "partial_product_count": 102,
+      "small": {
+        "mse": 0.16368894223813657,
+        "evm_db": -55.29706619840887
+      }
+    }
+  ],
+  "best": null,
+  "small_cases": 2052,
+  "large_cases": 8208,
+  "search_finished_monotonic": 96478.624911064,
+  "finalization": {
+    "outcome": "verified_parent_no_eligible_improvement",
+    "selected_source": "/home/guoliang/multiplier/experiments/8/candidate_g0008_0003/parent.py",
+    "complete_gate_cost": 1049,
+    "complete_evm_db": -58.22801352282732,
+    "complete_partial_product_count": 99,
+    "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+    "trial_count": 80,
+    "max_evaluated_deletion_size": 3,
+    "note": "80-trial cap reached before wider proposals; no survivor passed deterministic subset funnel; parent restored.",
+    "verified_monotonic": 96559.067428522
+  }
+}

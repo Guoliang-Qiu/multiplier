@@ -1,0 +1,68 @@
+{
+  "number": 15,
+  "deletion_slots": [
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "observations": [
+    [
+      88,
+      706
+    ],
+    [
+      568,
+      707
+    ],
+    []
+  ],
+  "compensation_bits": [
+    [
+      3,
+      "OR",
+      [
+        88,
+        706
+      ]
+    ],
+    [
+      4,
+      "OR",
+      [
+        568,
+        707
+      ]
+    ],
+    [
+      5,
+      "ONE",
+      []
+    ]
+  ],
+  "proxy_score": 0.2979776300043169,
+  "proxy": {
+    "projected_rmse": 0.2968776300043169,
+    "residual_bias": -0.02227438170077973,
+    "residual_variance": 0.08764017911682806,
+    "rounding_boundary_crossings": 0,
+    "removed_slot_count": 4,
+    "compensation_complexity": 3
+  },
+  "gate_cost": 1061,
+  "partial_product_count": 99,
+  "screen_rmse": 0.373308477665824,
+  "source": "/home/guoliang/multiplier/experiments/2/candidate_g0002_0003/trial_015/candidate.py"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "p969_both_row12",
+  "gate_cost": 954.0,
+  "counts": {
+    "AND": 425,
+    "NOT": 230,
+    "OR": 385,
+    "MUX_XOR": 30
+  },
+  "partial_product_count": 91,
+  "evaluation": {
+    "avg_abs_error": 0.28022125868769415,
+    "bias": 0.32470601251018444,
+    "error_cases": 1038609,
+    "error_rate": 0.9885639391447368,
+    "evm_db": -57.0950389109597,
+    "mae": 0.28022125868769415,
+    "max_abs_error": 1.21875,
+    "mse": 0.15107169921635188,
+    "rmse": 0.337200186610678,
+    "runtime_seconds": 34.01852751499973,
+    "total_cases": 1050624
+  }
+}

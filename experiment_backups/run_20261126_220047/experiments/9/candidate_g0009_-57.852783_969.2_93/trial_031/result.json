@@ -1,0 +1,67 @@
+{
+  "trial": 31,
+  "source": "/home/guoliang/multiplier/experiments/9/candidate_g0009_0005/trial_031/candidate.py",
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "one",
+      0
+    ],
+    [
+      5,
+      "input",
+      28
+    ],
+    [
+      4,
+      "input",
+      18
+    ],
+    [
+      4,
+      "slot",
+      [
+        8,
+        6
+      ]
+    ]
+  ],
+  "proxy_mse": 0.1938101926212311,
+  "gate_cost": 903.6,
+  "partial_product_count": 89,
+  "screen_mse": 0.22244897484779358
+}

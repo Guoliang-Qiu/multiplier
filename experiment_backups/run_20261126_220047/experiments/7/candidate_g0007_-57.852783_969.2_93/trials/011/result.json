@@ -1,0 +1,39 @@
+{
+  "id": 11,
+  "deleted_original_slots": [
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "one"
+    ]
+  ],
+  "proxy": 0.1619656940765381,
+  "seed": 70008,
+  "screen_cases": 2048,
+  "gate_cost": 938.4,
+  "partial_product_count": 90,
+  "screen": {
+    "evm_db": -51.52760928936545,
+    "mse": 0.3863198757171631,
+    "bias": -0.4365386962890625,
+    "mae": 0.5011672973632812
+  },
+  "validation": null
+}

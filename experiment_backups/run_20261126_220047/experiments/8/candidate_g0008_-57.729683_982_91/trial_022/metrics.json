@@ -1,0 +1,69 @@
+{
+  "id": 22,
+  "deletions": [
+    [
+      4,
+      1
+    ]
+  ],
+  "compensations": [
+    [
+      4,
+      [
+        "or",
+        [
+          "input",
+          0,
+          0
+        ],
+        [
+          "input",
+          1,
+          3
+        ]
+      ]
+    ]
+  ],
+  "predicate": [
+    "or",
+    [
+      "input",
+      0,
+      0
+    ],
+    [
+      "input",
+      1,
+      3
+    ]
+  ],
+  "observations": [
+    [
+      "input",
+      0,
+      0
+    ],
+    [
+      "input",
+      1,
+      3
+    ]
+  ],
+  "seed": 830008,
+  "proxy": 0.09561406821012497,
+  "bit_error": 0.4071044921875,
+  "small": {
+    "evm_db": -57.56001373697614,
+    "rmse": 0.31700039639658767,
+    "bias": 0.22513866424560547,
+    "boundary_crossings": 8039
+  },
+  "validation": {
+    "evm_db": -57.6820436967169,
+    "rmse": 0.3131565587859063,
+    "bias": 0.223114013671875,
+    "boundary_crossings": 32279
+  },
+  "cost": 992.8,
+  "slots": 92
+}

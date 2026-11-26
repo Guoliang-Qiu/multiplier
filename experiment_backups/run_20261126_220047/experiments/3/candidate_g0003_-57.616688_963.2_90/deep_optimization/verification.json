@@ -1,0 +1,11 @@
+{
+  "stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "subset": "stimulus[::128], 8208 cases, screening only",
+  "mechanism": "Construction-time local compensation carry rewrite: g8 = (g0 | (g1|g2)) & ((g1&g2) | ~(g0&(g1|g2))), reusing the g9=g0&(g1|g2) correction carry. Original g8=(g1&g2)|(g0^(g1|g2)). All eight three-input combinations checked exhaustively. No deletion layout changed.",
+  "parent": {"gate_cost": 963.2, "partial_product_count": 90, "evm_db": -57.61668813404249, "mae": 0.2674444172582199, "rmse": 0.3175450484969813, "max_abs_error": 0.9765625, "error_rate": 0.9884830348440545, "error_cases": 1038524, "bias": 0.2743692602562858, "total_cases": 1050624},
+  "trial_reuse_factored": {"gate_cost": 962.2, "partial_product_count": 90, "evm_db": -57.61668813404249, "mae": 0.2674444172582199, "rmse": 0.3175450484969813, "max_abs_error": 0.9765625, "error_rate": 0.9884830348440545, "error_cases": 1038524, "bias": 0.2743692602562858, "total_cases": 1050624, "raw_sample_equal_to_parent": true, "raw_sample_count": 1050624, "local_truth_table_exact": true},
+  "other_trials": "Screened top-row selector, selective final output OR, compressor order/full-adder constructions, and compensation Boolean variants. No trial screened to a nondominated eligible triple. Exact XOR compensation decomposition also cost 962.2. Output OR at bit 7 gave subset EVM -56.203084 dB; compensation OR(g0,g5) gave subset EVM -57.098887 dB. Prefix node-ID dependent alternatives that could not build were rejected, not scored.",
+  "comparison": "Archive [960.2, -57.61668813404249, 90] dominates the exact trial [962.2, -57.61668813404249, 90] and the parent [963.2, -57.61668813404249, 90]; despite strict EVM compliance, exact trial is not an eligible Pareto improvement or trade-off. Retain original assigned parent.",
+  "decision": "verified_no_improvement_parent_restored",
+  "verification": "Complete gate_cost.py and eval.py --stimulus-file /home/guoliang/multiplier/stimulus.npy were run synchronously on both parent and exact trial. Raw-output equality is a configured-stimulus sample check, not a formal multiplier proof. The local correction identity was exhaustively tested."
+}

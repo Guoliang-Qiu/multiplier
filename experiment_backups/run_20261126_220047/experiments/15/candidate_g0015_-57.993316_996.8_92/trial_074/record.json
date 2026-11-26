@@ -1,0 +1,24 @@
+{
+  "source": "/home/guoliang/multiplier/experiments/15/candidate_g0015_0005/trial_074/candidate.py",
+  "deletions": [
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "observations": [],
+  "compensation": [],
+  "proxy": [
+    0.2607790529727936,
+    0.32239532470703125,
+    0.15684030757984146,
+    0.2939453125
+  ],
+  "short_evm_db": -56.89576999959024,
+  "gate_cost": 976.0,
+  "partial_product_count": 90
+}

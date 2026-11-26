@@ -1,0 +1,28 @@
+{
+  "id": 28,
+  "deletions": [
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      5
+    ]
+  ],
+  "compensation": [],
+  "proxy": [
+    6059.760477582846,
+    -29.380116959064328,
+    1042.087479908348,
+    0.35891812865497075
+  ],
+  "screen": {
+    "mse": 3788.8832846003897,
+    "bias": 33.63474658869396,
+    "mae": 50.029970760233915
+  },
+  "gate_cost": 971.0,
+  "partial_product_count": 90,
+  "source": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0007/trials/t028/candidate.py"
+}

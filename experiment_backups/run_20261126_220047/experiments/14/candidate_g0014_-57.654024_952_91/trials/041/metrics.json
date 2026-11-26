@@ -1,0 +1,41 @@
+{
+  "number": 41,
+  "source": "/home/guoliang/multiplier/experiments/14/candidate_g0014_0006/trials/041/candidate.py",
+  "deletions": [
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "observations": [],
+  "compensation": [
+    [
+      5,
+      "one",
+      null
+    ],
+    [
+      10,
+      "one",
+      null
+    ]
+  ],
+  "proxy_score": 0.1087962962962963,
+  "seed": 140006,
+  "mode": "actual_compressor_local",
+  "gate_cost": 944.0,
+  "partial_product_count": 90,
+  "screen_mse": 7.000476733053405
+}

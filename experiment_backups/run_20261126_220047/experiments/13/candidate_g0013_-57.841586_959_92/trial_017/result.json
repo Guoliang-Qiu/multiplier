@@ -1,0 +1,38 @@
+{
+  "index": 17,
+  "deletions": [
+    [
+      4,
+      3
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "compensation": [
+    [
+      10,
+      "COPY",
+      [
+        [
+          10,
+          10
+        ]
+      ]
+    ]
+  ],
+  "observations": [
+    [
+      10,
+      10
+    ]
+  ],
+  "seed": 731008,
+  "tag": "same-node-copy",
+  "proxy": 0.13999999999999999,
+  "path": "/home/guoliang/multiplier/experiments/13/candidate_g0013_0008/trial_017/candidate.py",
+  "gate_cost": 956.0,
+  "partial_product_count": 91,
+  "screen_evm": -55.06716945690829
+}

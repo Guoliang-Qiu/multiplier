@@ -1,0 +1,64 @@
+{
+  "trial": 25,
+  "source": "/home/guoliang/multiplier/experiments/6/candidate_g0006_0000/trial_025/candidate.py",
+  "tag": "backward_beam",
+  "deletion_slots": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      10,
+      10
+    ]
+  ],
+  "observations": [
+    [
+      10,
+      "one",
+      1
+    ],
+    [
+      6,
+      "one",
+      1
+    ]
+  ],
+  "compensation_bits": 2,
+  "seed": 6000,
+  "budget_seconds": 1800,
+  "proxy": 0.08811332719698009,
+  "proxy_mse": 0.08813632719698009,
+  "elapsed_seconds": 11.343904153007315,
+  "gate_cost": 1005,
+  "partial_product_count": 93,
+  "broad_evm_db": -54.94797397465693
+}

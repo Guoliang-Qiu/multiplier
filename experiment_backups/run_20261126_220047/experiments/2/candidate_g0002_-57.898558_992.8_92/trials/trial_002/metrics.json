@@ -1,0 +1,22 @@
+{
+  "index": 2,
+  "original_deletions": [
+    [
+      6,
+      3
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      [
+        "one"
+      ]
+    ]
+  ],
+  "proxy": 0.16656493446858725,
+  "gate_cost": 987.8,
+  "partial_product_count": 92,
+  "screen_evm_db": -53.37360723299543,
+  "phase": "coordinate-constant"
+}

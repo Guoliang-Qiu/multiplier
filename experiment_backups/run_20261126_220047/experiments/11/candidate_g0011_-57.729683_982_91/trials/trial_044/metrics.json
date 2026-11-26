@@ -1,0 +1,61 @@
+{
+  "index": 44,
+  "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0001/trials/trial_044/candidate.py",
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      10,
+      9
+    ]
+  ],
+  "observations": [
+    [
+      "d",
+      3
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 7,
+      "kind": "one",
+      "features": []
+    },
+    {
+      "column": 4,
+      "kind": "xor",
+      "features": [
+        [
+          "d",
+          3
+        ],
+        [
+          "d",
+          4
+        ]
+      ]
+    }
+  ],
+  "seed": 110001,
+  "proxy": {
+    "mse": 2.2911431392033896,
+    "bias": 0.9005533854166666,
+    "crossing_rate": 0.6110026041666666,
+    "cone_saving": 15.6
+  },
+  "proxy_score": 2.2909261720809937,
+  "compensated_proxy_mse": 1.4626315832138062,
+  "screen_evm_db": -45.81273125141142,
+  "gate_cost": 946.4,
+  "partial_product_count": 89
+}

@@ -1,0 +1,30 @@
+{
+  "index": 22,
+  "deletions": [
+    [
+      5,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      [
+        "one"
+      ]
+    ]
+  ],
+  "observations": [],
+  "seed": 15000,
+  "proxy": [
+    -57.645580774122614,
+    -57.650580774122616,
+    19.87524366471735,
+    240.98248653906805
+  ],
+  "remaining_at_start": 1607.7828043990012,
+  "gate_cost": 955.2,
+  "partial_product_count": 92,
+  "status": "rejected_validation",
+  "screen_evm": -56.37983649462097
+}

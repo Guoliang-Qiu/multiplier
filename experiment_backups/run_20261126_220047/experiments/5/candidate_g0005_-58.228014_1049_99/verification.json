@@ -1,0 +1,48 @@
+{
+  "seed": 501002,
+  "budget_seconds": 1800,
+  "configured_stimulus": "/home/guoliang/multiplier/stimulus.npy",
+  "search_manifest": "search_manifest.jsonl",
+  "followup_manifest": "followup_manifest.jsonl",
+  "configurations_screened": 80,
+  "parent": {
+    "gate_cost": 1049,
+    "evm_db": -58.22801352282732,
+    "partial_product_count": 99
+  },
+  "chosen_trial": 0,
+  "original_deletion_slots": [
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "compensation_bits": [],
+  "observations": [],
+  "trial_proxy_score": 0.0878233950138092,
+  "screen_evm_db": -58.07580207091001,
+  "validation_evm_db": -58.22489123014631,
+  "full_gate_cost": {
+    "gate_cost": 1063,
+    "partial_product_count": 98,
+    "counts": {
+      "AND": 584,
+      "NOT": 275,
+      "OR": 479
+    }
+  },
+  "full_eval": {
+    "evm_db": -58.291617784559755,
+    "mae": 0.25293081034461423,
+    "rmse": 0.2938047836767546,
+    "max_abs_error": 0.671875,
+    "total_cases": 1050624
+  },
+  "archive_records_compared": 13,
+  "nondominated": true,
+  "note": "Original positions refer to frozen parent precompression columns. Column 2 removed two ZERO slots; due approximate compressor order, circuit changes and is not equivalent."
+}

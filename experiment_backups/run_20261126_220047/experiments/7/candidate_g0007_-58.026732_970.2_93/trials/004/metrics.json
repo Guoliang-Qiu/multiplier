@@ -1,0 +1,22 @@
+{
+  "index": 4,
+  "method": "seeded-greedy-backward-beam",
+  "deletions": [
+    [
+      6,
+      0
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "node",
+      97
+    ]
+  ],
+  "proxy": 0.09121296027812958,
+  "screen_evm": -58.00108797710791,
+  "gate_cost": 970.2,
+  "partial_product_count": 93,
+  "validation_evm": -58.06384481419444
+}

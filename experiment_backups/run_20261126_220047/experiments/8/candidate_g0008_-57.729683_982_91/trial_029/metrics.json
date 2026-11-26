@@ -1,0 +1,56 @@
+{
+  "id": 29,
+  "deletions": [
+    [
+      4,
+      2
+    ]
+  ],
+  "compensations": [
+    [
+      4,
+      [
+        "not",
+        [
+          "slot",
+          10,
+          4
+        ],
+        null
+      ]
+    ]
+  ],
+  "predicate": [
+    "not",
+    [
+      "slot",
+      10,
+      4
+    ],
+    null
+  ],
+  "observations": [
+    [
+      "slot",
+      10,
+      4
+    ]
+  ],
+  "seed": 830008,
+  "proxy": 0.10698660727262498,
+  "bit_error": 0.5960693359375,
+  "small": {
+    "evm_db": -57.4165067838932,
+    "rmse": 0.3222813342340382,
+    "bias": 0.21177196502685547,
+    "boundary_crossings": 8039
+  },
+  "validation": {
+    "evm_db": -57.48800753470982,
+    "rmse": 0.32023096209808566,
+    "bias": 0.208648681640625,
+    "boundary_crossings": 32279
+  },
+  "cost": 992.0,
+  "slots": 92
+}

@@ -1,0 +1,43 @@
+{
+  "index": 57,
+  "family": "sparse-beam",
+  "seed": 120001,
+  "deletions": [
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      10,
+      2
+    ]
+  ],
+  "compensation": [],
+  "cost": 915.2,
+  "partial_product_count": 87,
+  "small": {
+    "evm_db": -60.593328785787854,
+    "rmse": 0.31639923276301846,
+    "bias": 0.2701072692871094,
+    "boundary_crossings": 423
+  },
+  "proxy": 11.65,
+  "large": {
+    "evm_db": -60.036700035052576,
+    "rmse": 0.33627609167209654,
+    "bias": 0.31548619270324707,
+    "boundary_crossings": 4561
+  }
+}

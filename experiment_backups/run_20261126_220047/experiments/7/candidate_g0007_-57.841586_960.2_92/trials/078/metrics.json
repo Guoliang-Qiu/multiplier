@@ -1,0 +1,47 @@
+{
+  "index": 78,
+  "deletions": [
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "observations": [
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "compensation": [
+    [
+      5,
+      "not",
+      [
+        5,
+        6
+      ]
+    ],
+    [
+      6,
+      "obs",
+      [
+        5,
+        6
+      ]
+    ]
+  ],
+  "proxy_mse": 0.261646952714218,
+  "compensated_proxy": 0.14039082847846357,
+  "seed": 7042002,
+  "cost": 958.2,
+  "partial_product_count": 92,
+  "screen_evm_db": -56.395708136549686
+}

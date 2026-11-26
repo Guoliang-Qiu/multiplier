@@ -1,0 +1,159 @@
+{
+  "index": 76,
+  "path": "/home/guoliang/multiplier/experiments/11/candidate_g0011_0001/trials/trial_076/candidate.py",
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      10,
+      9
+    ]
+  ],
+  "observations": [
+    [
+      "b",
+      5
+    ],
+    [
+      "d",
+      1
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 9,
+      "kind": "one",
+      "features": []
+    },
+    {
+      "column": 6,
+      "kind": "xor",
+      "features": [
+        [
+          "b",
+          5
+        ],
+        [
+          "b",
+          6
+        ]
+      ]
+    },
+    {
+      "column": 5,
+      "kind": "xor",
+      "features": [
+        [
+          "d",
+          1
+        ],
+        [
+          "d",
+          2
+        ]
+      ]
+    }
+  ],
+  "seed": 110001,
+  "proxy": {
+    "mse": 19.73354121049245,
+    "bias": 4.113118489583333,
+    "crossing_rate": 0.998046875,
+    "cone_saving": 128.2
+  },
+  "proxy_score": 19.72372496016693,
+  "compensated_proxy_mse": 2.750442862510681,
+  "screen_evm_db": -42.96179094005831,
+  "gate_cost": 730.8,
+  "partial_product_count": 70
+}

@@ -1,0 +1,22 @@
+trial 60 ((4, 5),) [(4, 'b[8]'), (4, 'c[0]')] {'gate_cost': 992.2, 'partial_product_count': 93, 'evm_db': -56.89888011987687} remaining 1099
+trial 61 ((5, 4),) [(5, 'b[8]')] {'gate_cost': 981.4, 'partial_product_count': 92, 'evm_db': -56.26792720212315} remaining 1099
+trial 62 ((6, 3),) [(6, 'obs_4_2')] {'gate_cost': 987.2, 'partial_product_count': 92, 'evm_db': -55.36051636018007} remaining 1099
+trial 63 ((5, 5),) [(5, 'b[8]')] {'gate_cost': 982.2, 'partial_product_count': 92, 'evm_db': -56.30107547881068} remaining 1099
+trial 64 ((5, 0),) [(5, 'b[8]')] {'gate_cost': 983.2, 'partial_product_count': 92, 'evm_db': -56.306685895251235} remaining 1099
+trial 65 ((5, 2),) [(5, 'b[8]')] {'gate_cost': 982.2, 'partial_product_count': 92, 'evm_db': -56.387867190148185} remaining 1099
+trial 66 ((5, 1),) [(5, 'b[8]')] {'gate_cost': 981.4, 'partial_product_count': 92, 'evm_db': -56.37284718432837} remaining 1099
+trial 67 ((6, 2),) [(6, 'obs_4_2')] {'gate_cost': 984.2, 'partial_product_count': 92, 'evm_db': -55.102166042550955} remaining 1099
+trial 68 ((6, 1),) [(6, 'obs_4_2')] {'gate_cost': 985.4, 'partial_product_count': 92, 'evm_db': -55.036993974409214} remaining 1099
+trial 69 ((6, 6),) [(6, 'obs_8_7')] {'gate_cost': 980.2, 'partial_product_count': 92, 'evm_db': -55.09071316156092} remaining 1099
+trial 70 ((5, 3),) [(5, 'b[8]')] {'gate_cost': 983.2, 'partial_product_count': 92, 'evm_db': -56.27143646092266} remaining 1099
+trial 71 ((6, 4),) [(6, 'd[0]')] {'gate_cost': 983.2, 'partial_product_count': 92, 'evm_db': -55.020807247473876} remaining 1099
+trial 72 ((4, 4),) [(4, 'b[8]'), (4, 'd[6]')] {'gate_cost': 987.2, 'partial_product_count': 93, 'evm_db': -56.672816125417555} remaining 1099
+trial 73 ((4, 1),) [(4, 'b[8]'), (4, 'd[7]')] {'gate_cost': 987.2, 'partial_product_count': 93, 'evm_db': -56.66724296628857} remaining 1099
+trial 74 ((4, 4), (4, 5)) [(5, 'b[8]'), (4, 'd[7]')] {'gate_cost': 976.2, 'partial_product_count': 92, 'evm_db': -55.614350715998064} remaining 1098
+trial 75 ((4, 1), (4, 5)) [(5, 'b[8]'), (4, 'd[7]')] {'gate_cost': 976.2, 'partial_product_count': 92, 'evm_db': -55.68347350772977} remaining 1098
+trial 76 ((5, 0), (5, 4)) [(5, 'b[8]'), (5, 'obs_8_6')] {'gate_cost': 978.4, 'partial_product_count': 92, 'evm_db': -55.71307270284908} remaining 1098
+trial 77 ((5, 1), (5, 5)) [(5, 'b[8]'), (5, 'obs_4_2')] {'gate_cost': 981.4, 'partial_product_count': 92, 'evm_db': -55.942918940621304} remaining 1098
+trial 78 ((5, 0), (5, 1)) [(5, 'b[8]'), (5, 'obs_10_0')] {'gate_cost': 978.4, 'partial_product_count': 92, 'evm_db': -55.742982202417764} remaining 1098
+trial 79 ((5, 2), (5, 4)) [(5, 'b[8]'), (5, 'obs_10_5')] {'gate_cost': 977.4, 'partial_product_count': 92, 'evm_db': -55.76156548300972} remaining 1098
+trial 80 ((5, 4), (5, 5)) [(5, 'b[8]'), (5, 'obs_9_9')] {'gate_cost': 977.4, 'partial_product_count': 92, 'evm_db': -55.89725438852467} remaining 1098
+survivors 0

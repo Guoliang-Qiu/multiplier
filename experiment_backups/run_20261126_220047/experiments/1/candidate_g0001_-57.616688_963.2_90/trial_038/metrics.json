@@ -1,0 +1,28 @@
+{
+  "id": 38,
+  "deleted_original_slots": [
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ]
+  ],
+  "compensation": [],
+  "observations": [],
+  "proxy": 45.98295105965811,
+  "source": "/home/guoliang/multiplier/experiments/1/candidate_g0001_0004/trial_038/candidate.py",
+  "gate_cost": 917.6,
+  "partial_product_count": 86,
+  "screen_mse": 0.3374205620897676
+}

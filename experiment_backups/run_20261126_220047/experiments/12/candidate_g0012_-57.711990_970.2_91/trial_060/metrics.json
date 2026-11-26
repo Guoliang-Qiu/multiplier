@@ -1,0 +1,33 @@
+{
+  "trial": 60,
+  "deletions": [
+    [
+      6,
+      4
+    ]
+  ],
+  "observations": [
+    [
+      6,
+      4
+    ]
+  ],
+  "compensation": [
+    [
+      6,
+      "signal",
+      [
+        [
+          6,
+          4
+        ]
+      ]
+    ]
+  ],
+  "proxy_evm_db": -57.52595884209083,
+  "gate_cost": 970.2,
+  "partial_product_count": 91,
+  "screen_evm_db": -57.52895884209083,
+  "source": "/home/guoliang/multiplier/experiments/12/candidate_g0012_0007/trial_060/candidate.py",
+  "validation_evm_db": -57.63542471146407
+}

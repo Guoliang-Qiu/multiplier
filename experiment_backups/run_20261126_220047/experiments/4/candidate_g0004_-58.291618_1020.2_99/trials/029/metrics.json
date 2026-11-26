@@ -1,0 +1,41 @@
+{
+  "id": 29,
+  "label": "column-4",
+  "deletions": [
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "compensation": [],
+  "proxy": 0.33958096455574033,
+  "source": "/home/guoliang/multiplier/experiments/4/candidate_g0004_0004/trials/029/candidate.py",
+  "gate_cost": 984,
+  "counts": {
+    "AND": 541,
+    "NOT": 256,
+    "OR": 443
+  },
+  "partial_product_count": 94,
+  "screen_evm_db": -55.2766878736713
+}

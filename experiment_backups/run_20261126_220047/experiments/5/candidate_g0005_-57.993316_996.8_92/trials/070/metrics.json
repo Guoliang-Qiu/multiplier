@@ -1,0 +1,89 @@
+{
+  "width": 16,
+  "deleted": [
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      7
+    ]
+  ],
+  "compensation": [
+    {
+      "column": 9,
+      "observation": "one"
+    },
+    {
+      "column": 6,
+      "observation": "self._or(d[0], d[1])"
+    },
+    {
+      "column": 6,
+      "observation": "b[1]"
+    }
+  ],
+  "proxy_mse": 2.65020315349102,
+  "screen_mse": 2.65020315349102,
+  "screen_evm_db": -43.36866660230508,
+  "gate_cost": 824.2,
+  "partial_product_count": 79,
+  "source": "/home/guoliang/multiplier/experiments/5/candidate_g0005_0007/trials/070/candidate.py"
+}
