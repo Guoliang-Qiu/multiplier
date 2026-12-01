@@ -82,11 +82,13 @@ Constraints:
   not be rounded to integers for acceptance or comparison. Report tool
   incompatibilities rather than changing the allowed component set to hide them.
 - Configured baseline implementations are read-only seeds. Mutations operate on copies under `generations/` only.
-- The search minimizes three objectives: `[gate_cost, evm_db,
-  partial_product_count]`, for the four-input `a*b + c*d` circuit. Count every
-  column slot immediately before compression, including constants, compensation
-  bits, and repeated uses. Respect the active runtime EVM limit and compare
-  complete-circuit trade-offs against the current Pareto population.
+- The search minimizes only `[gate_cost, evm_db]` for the four-input `a*b + c*d`
+  circuit. Record the true `partial_product_count` and column heights as
+  structural diagnostics, not as Pareto, screening, or acceptance objectives.
+  Count every column slot immediately before compression, including constants,
+  compensation bits, and repeated uses. Respect the active runtime EVM limit
+  and compare verified complete-circuit cost/EVM trade-offs against the current
+  Pareto population; a lower partial-product count alone is not an improvement.
 - For equivalence-preserving rewrites, check raw-output bitwise equality on the
   configured stimulus as well as complete gate cost and EVM. Equal EVM alone
   is not equivalence; distinguish sample-based checks from formal proofs.
