@@ -1,8 +1,0 @@
-import importlib.util,sys
-p=sys.argv[1]
-spec=importlib.util.spec_from_file_location('candidate',p); mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
-x=mod.Candidate(); a,b,c,d,z,o=x.setup();cols=x._product_columns_before_compensation(a,b,c,d,z,o)
-for i in [91,420,421,425]:
- n=x.nodes[i]; print('NODE',i,n.kind,n.inputs)
-for col in (2,3,4,5):
- print('COLUMN',col,[(j,n,x.nodes[n].kind,x.nodes[n].inputs) for j,n in enumerate(cols[col])])

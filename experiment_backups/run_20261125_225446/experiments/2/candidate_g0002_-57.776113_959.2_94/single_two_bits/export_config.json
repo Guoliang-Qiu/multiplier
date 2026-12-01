@@ -1,5 +1,0 @@
-{
-  "implementation": "experiments/2/candidate_g0002_0002/parent.py",
-  "error_table": "experiments/2/candidate_g0002_0002/single_two_bits/table.npy",
-  "synthesis_result": "experiments/2/candidate_g0002_0002/single_two_bits/synthesis.json"
-}

@@ -1,8 +1,0 @@
-fusion_drop_g
-{"avg_abs_error": 0.2590682938782095, "bias": 0.27374534532573025, "error_cases": 1038524, "error_rate": 0.9884830348440545, "evm_db": -57.99331559074916, "mae": 0.2590682938782095, "max_abs_error": 0.796875, "mse": 0.10435040251553407, "rmse": 0.30407027879248544, "runtime_seconds": 21.98843582801055, "total_cases": 1050624}
-fusion_keep3
-{"avg_abs_error": 0.2590682938782095, "bias": 0.27374534532573025, "error_cases": 1038524, "error_rate": 0.9884830348440545, "evm_db": -57.99331559074916, "mae": 0.2590682938782095, "max_abs_error": 0.796875, "mse": 0.10435040251553407, "rmse": 0.30407027879248544, "runtime_seconds": 22.224082266999176, "total_cases": 1050624}
-fusion_drop15
-{"avg_abs_error": 257.3147049173277, "bias": 254.5524977819729, "error_cases": 1050624, "error_rate": 1.0, "evm_db": 0.6845431569246807, "mae": 257.3147049173277, "max_abs_error": 1792.625, "mse": 68319.13839873951, "rmse": 261.1360975594755, "runtime_seconds": 23.66588362499897, "total_cases": 1050624}
-fusion_drop13
-{"avg_abs_error": 64.02927756355984, "bias": 64.26789739210936, "error_cases": 1050624, "error_rate": 1.0, "evm_db": -11.513986332176184, "mae": 64.02927756355984, "max_abs_error": 1984.359375, "mse": 4142.369449048653, "rmse": 64.11216388383653, "runtime_seconds": 22.075420394001412, "total_cases": 1050624}

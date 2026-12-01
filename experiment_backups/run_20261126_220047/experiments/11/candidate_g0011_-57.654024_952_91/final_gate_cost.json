@@ -1,1 +1,0 @@
-{"counts": {"AND": 422, "MUX_XOR": 30, "NOT": 231, "OR": 383, "XOR": 1}, "gate_cost": 952.0, "partial_product_count": 91}
